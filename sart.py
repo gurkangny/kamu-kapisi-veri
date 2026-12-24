@@ -7,7 +7,7 @@ uygulama boş bırakılanı uygun saymaz. Çıktı alanları:
  k: KPSS {tür: [en düşük, en yüksek taban]}                      o: ilanda geçen özel şartlar   e: ehliyet sınıfları   c: yalnızca bu cinsiyet   dg: doğum tarihi aralığı
  y: [yaş, 'doldurmamis'|'gun', herkes_için_mi]"""
 import json, os, re
-SURUM = 13
+SURUM = 14
 _CEV = str.maketrans('çğışöüâîû', 'cgisouaiu')
 def nor(s): return s.replace('İ', 'i').replace('I', 'ı').lower().translate(_CEV)
 def _kat():
@@ -133,7 +133,10 @@ def kadrolar(ham, baslik=''):
     if len(bas) >= 2:
         son = re.compile(r'(?<!\S)(?:Ç|D|E|II|III|IV)[.)]\s?' + U + r'{4}|BAŞVURU (?:ŞEKLİ|YERİ|TARİH)|GENEL ŞARTLAR|İSTENİLEN BELGELER')
     else:
-        bas = [(m.start(), m[1], m[2]) for m in re.finditer(r'(?<!\S)\d{1,2}\s(' + U + r'[^\d.:;]{2,45}?)\s' + SINIF + r'\s\d{1,2}\s(\d{1,3})\s(?=[-•]?\s?(?:Lisans|Fakülte|Yüksek|Ön ?[Ll]isans|Herhangi|Ortaöğretim|Mesleki|Lise|Üniversite|En az))', t)]
+        satir = list(re.finditer(r'(?<!\S)\d{1,2}\s(' + U + r'[^\d.:;]{2,45}?)\s' + SINIF + r'\s\d{1,2}\s(\d{1,3})\s', t))
+        # karisik PDF tablosu: adetten sonra nitelik cumlesi baslamiyorsa hic bolme
+        if any(not re.match(r'[-•]|(?!Kadın|Erkek|Bay)[A-ZÇĞİÖŞÜ]', t[m.end():m.end() + 12].strip()) for m in satir): return []
+        bas = [(m.start(), m[1], m[2]) for m in satir]
         son = re.compile(r'BAŞVURU GENEL|GENEL (?:VE ÖZEL )?ŞARTLAR|BAŞVURU ŞARTLARI')
     if not bas: return []
     m = son.search(t, bas[-1][0] + 20)
