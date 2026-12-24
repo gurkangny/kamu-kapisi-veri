@@ -1,0 +1,101 @@
+"""Kamu Kapısı: resmî sitelerden yeni personel ilanlarını toplar ve duyurular.json dosyasını yazar.
+Şartları yorumlamaz; her kayıt 'kontrol_edildi: false' olarak eklenir."""
+import datetime, html, json, os, re, subprocess, sys, tempfile, time, urllib.request, urllib.error
+
+UA = {'User-Agent': 'KamuKapisi/1.0 (+https://github.com/gurkangny/kamu-kapisi-veri)', 'Accept-Language': 'tr'}
+RG = 'https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/%s/%s/'
+BUGUN = (datetime.datetime.utcnow() + datetime.timedelta(hours=3)).date()
+GERIYE, SAKLA = 14, 45
+hatalar = []
+
+def al(u):
+    for d in (1, 2, 3):
+        try:
+            return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=40).read()
+        except urllib.error.HTTPError as e:
+            if e.code == 404: return None
+            son = e
+        except Exception as e:
+            son = e
+        time.sleep(3 * d)
+    hatalar.append('%s: %s' % (u, str(son)[:120]))
+    return None
+
+def duz(x): return ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', x)).split())
+def kucuk(x): return x.replace('İ', 'i').replace('I', 'ı').lower()
+
+ALIM = re.compile(r'sözleşmeli (\w+ ){0,3}(personel|bilişim|uzman)|personel al[ıi]|personel[^.]{0,40}al[ıi]nacakt[ıi]r|memur al[ıi]|memur[^.]{0,40}al[ıi]nacakt[ıi]r|sürekli işçi|uzman yardımcı|müfettiş yardımcı|denetçi yardımcı|kontrolör yardımcı|aday memur')
+AKADEMIK = re.compile(r'öğretim (üyesi|elemanı|görevlisi)|araştırma görevlisi')
+
+def tur_bul(metin):
+    m = kucuk(metin)
+    if 'başvur' not in m: return None
+    if AKADEMIK.search(m[:3000]): return 'akademik'
+    if ALIM.search(m): return 'personel'
+    return None
+
+def pdf_metni(veri):
+    with tempfile.NamedTemporaryFile(suffix='.pdf') as f:
+        f.write(veri); f.flush()
+        return ' '.join(subprocess.run(['pdftotext', '-layout', f.name, '-'], capture_output=True, text=True, timeout=60).stdout.split())
+
+def resmi_gazete(islenen):
+    yeni = []
+    for i in range(GERIYE):
+        g = BUGUN - datetime.timedelta(days=i)
+        kok = RG % (g.year, '%02d' % g.month)
+        for n in (4, 3, 5, 2):
+            sayfa = al(kok + '%s-%d.htm' % (g.strftime('%Y%m%d'), n))
+            if not sayfa: continue
+            s = sayfa.decode('cp1254', 'replace')
+            if 'ÇEŞİTLİ İL' not in duz(s).upper(): continue
+            for m in re.finditer(r'(?is)<a\b[^>]*href="([^"]+\.pdf)"[^>]*>(.*?)</a>', s):
+                u = m[1] if m[1].startswith('http') else kok + m[1]
+                if u in islenen: continue
+                veri = al(u)
+                if not veri: continue
+                metin = pdf_metni(veri)
+                islenen[u] = g.isoformat()
+                tur = tur_bul(metin)
+                if not tur: continue
+                kurum = re.sub(r"(n[dt]an|n[dt]en|[dt]an|[dt]en)?\s*:\s*$", '', duz(m[2])).strip()
+                yeni.append({'tarih': g.isoformat(), 'kaynak': 'Resmî Gazete', 'tur': tur, 'kurum': kurum,
+                             'baslik': 'Akademik personel ilanı' if tur == 'akademik' else 'Personel alımı ilanı',
+                             'ozet': metin[:300], 'url': u, 'kontrol_edildi': False})
+            break
+    return yeni
+
+def osym(islenen):
+    sayfa = al('https://www.osym.gov.tr/')
+    if not sayfa: return []
+    yeni = []
+    for m in re.finditer(r'(?is)<a\b[^>]*href="(/[^"]+)"[^>]*>(.*?)</a>', sayfa.decode('utf8', 'replace')):
+        yol, b = m[1], duz(m[2])
+        k = kucuk(b)
+        if len(b) < 30 or not re.search(r'kpss', k) or not re.search(r'tercih|yerleştirme|atama|başvuru', k): continue
+        u = 'https://www.osym.gov.tr' + yol
+        if u in islenen: continue
+        islenen[u] = BUGUN.isoformat()
+        yeni.append({'tarih': BUGUN.isoformat(), 'kaynak': 'ÖSYM', 'tur': 'kpss', 'kurum': 'ÖSYM', 'baslik': b,
+                     'ozet': '', 'url': u, 'kontrol_edildi': False})
+    return yeni
+
+def oku(ad, bos):
+    return json.load(open(ad, encoding='utf8')) if os.path.exists(ad) else bos
+
+def main():
+    eski = oku('duyurular.json', {'duyurular': []})
+    islenen = oku('islenen.json', {})
+    yeni = resmi_gazete(islenen) + osym(islenen)
+    sinir = (BUGUN - datetime.timedelta(days=SAKLA)).isoformat()
+    tum = sorted([d for d in eski['duyurular'] + yeni if d['tarih'] >= sinir], key=lambda d: (d['tarih'], d['kurum']), reverse=True)
+    islenen = {k: v for k, v in islenen.items() if v >= sinir}
+    if not islenen:
+        sys.exit('Hiçbir kaynak okunamadı: ' + '; '.join(hatalar[:5]))
+    json.dump({'guncelleme': datetime.datetime.utcnow().strftime('%Y-%m-%dT%H:%MZ'), 'hatalar': hatalar[:20], 'duyurular': tum},
+              open('duyurular.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+    json.dump(islenen, open('islenen.json', 'w'), indent=0)
+    print(len(yeni), 'yeni,', len(tum), 'toplam,', len(hatalar), 'hata')
+
+if __name__ == '__main__':
+    main()
