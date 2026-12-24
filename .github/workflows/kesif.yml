@@ -7,12 +7,14 @@ permissions:
 jobs:
   dene:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - run: python3 kesif/dene.py
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - run: python3 -u kesif/dene.py
       - run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add kesif/sonuc
-          git commit -m "kesif sonucu"
+          git add kesif/metin
+          git commit -m "metinler"
           git push

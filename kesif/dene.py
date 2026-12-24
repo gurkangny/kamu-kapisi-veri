@@ -1,8 +1,12 @@
-import urllib.request, os
-os.makedirs('kesif/sonuc', exist_ok=True)
-for ad, u in [('tg', 'https://t.me/s/kariyerhaberleri'), ('tgrobots', 'https://t.me/robots.txt')]:
+import json, os, urllib.request, subprocess, time
+os.makedirs('kesif/metin', exist_ok=True)
+L = [d for d in json.load(open('kesif/liste.json'))['duyurular'] if d['tur'] == 'personel']
+for d in L:
+    ad = d['url'].rsplit('/', 1)[1][:-4]
     try:
-        r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'KamuKapisi/1.0'}), timeout=30)
-        open('kesif/sonuc/%s.txt' % ad, 'wb').write(r.read(2000000))
+        b = urllib.request.urlopen(urllib.request.Request(d['url'], headers={'User-Agent': 'KamuKapisi/1.0'}), timeout=30).read()
+        open('/tmp/a.pdf', 'wb').write(b)
+        subprocess.run(['pdftotext', '-layout', '/tmp/a.pdf', 'kesif/metin/%s.txt' % ad], check=True)
     except Exception as e:
-        open('kesif/sonuc/%s.txt' % ad, 'w').write('HATA ' + repr(e))
+        print(ad, e)
+    time.sleep(1)
