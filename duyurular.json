@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-24T19:13Z",
+ "guncelleme": "2026-12-24T19:25Z",
  "hatalar": [],
  "duyurular": [
   {
@@ -10,7 +10,8 @@
    "baslik": "Akademik personel ilanı",
    "ozet": "İstanbul Beykent Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemize 2547 sayılı Yükseköğretim Kanunu ve “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği” ile “İstanbul Beykent Üniversitesi Öğretim Üyeliğine Yükseltme ve Atama Yönergesi” (https://www.beykent.edu.tr/yonetmelikler",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4-11.pdf",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "metin": "eb377f2c0b32"
   },
   {
    "tarih": "2026-12-24",
@@ -74,7 +75,8 @@
    "ozel_baslik": true,
    "bas": "2026-12-24",
    "bit": "2026-12-31",
-   "ilan_no": "2336853"
+   "ilan_no": "2336853",
+   "metin": "0f6a4f900e96"
   },
   {
    "tarih": "2026-12-24",
@@ -193,6 +195,18 @@
    "goruldu": true,
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
+   "kurum": "TCDD",
+   "baslik": "Müfettiş Yardımcılığı Giriş Sınavı Duyurusu",
+   "ozel_baslik": true,
+   "ozet": "",
+   "url": "https://www.ilan.gov.tr/ilan/2318538/ilan",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-24",
+   "goruldu": true,
+   "kaynak": "ilan.gov.tr",
+   "tur": "personel",
    "kurum": "T.C. Devlet Demiryolları İşletmesi Genel Müdürlüğü",
    "baslik": "3 Müfettiş Yardımcısı Alacak",
    "ozel_baslik": true,
@@ -204,25 +218,14 @@
   },
   {
    "tarih": "2026-12-24",
-   "goruldu": true,
-   "kaynak": "ilan.gov.tr",
-   "tur": "personel",
-   "kurum": "TCDD",
-   "baslik": "Müfettiş Yardımcılığı Giriş Sınavı Duyurusu",
-   "ozel_baslik": true,
-   "ozet": "",
-   "url": "https://www.ilan.gov.tr/ilan/2318538/ilan",
-   "kontrol_edildi": false
-  },
-  {
-   "tarih": "2026-12-24",
    "kaynak": "Resmî Gazete",
    "tur": "akademik",
    "kurum": "Siirt Üniversitesi Rektörlüğü",
    "baslik": "Akademik personel ilanı",
    "ozet": "Siirt Üniversitesi Rektörlüğünden: DÜZELTME İLANI Üniversitemizin Akademik Birimlerinde ihtiyaç duyulan Öğretim Elemanı alımı ile ilgili olarak hazırlanan ilan metni, 22.12.2026 tarih ve 33468 sayılı Resmî Gazete'de aslına uygun olarak yayımlanmıştır. Ancak 2026 - 14 ve 15 ile 2026-56-57 ve 58 ilan ",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4-12.pdf",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "metin": "805b8cf50917"
   },
   {
    "tarih": "2026-12-24",
@@ -301,7 +304,8 @@
    "ozel_baslik": true,
    "bas": "2026-12-24",
    "bit": "2027-01-07",
-   "ilan_no": "2336844"
+   "ilan_no": "2336844",
+   "metin": "f21bc830bf22"
   },
   {
    "tarih": "2026-12-24",
@@ -328,20 +332,6 @@
    "kontrol_edildi": false,
    "bas": "2027-01-25",
    "bit": "2027-01-27"
-  },
-  {
-   "tarih": "2026-12-24",
-   "goruldu": true,
-   "kaynak": "ilan.gov.tr",
-   "tur": "personel",
-   "kurum": "Emniyet Genel Müdürlüğü",
-   "baslik": "75 Komiser Yardımcısı Alacak",
-   "ozel_baslik": true,
-   "ozet": "",
-   "url": "https://www.ilan.gov.tr/ilan/2332353/ilan",
-   "kontrol_edildi": false,
-   "bas": "2026-12-23",
-   "bit": "2026-12-28"
   },
   {
    "tarih": "2026-12-24",
@@ -543,7 +533,8 @@
    "kontrol_edildi": false,
    "bas": "2026-12-24",
    "bit": "2027-01-08",
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "metin": "ddaf42014034"
   },
   {
    "tarih": "2026-12-24",
@@ -610,6 +601,20 @@
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2274512/ilan",
    "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-24",
+   "goruldu": true,
+   "kaynak": "ilan.gov.tr",
+   "tur": "personel",
+   "kurum": "Emniyet Genel Müdürlüğü",
+   "baslik": "75 Komiser Yardımcısı Alacak",
+   "ozel_baslik": true,
+   "ozet": "",
+   "url": "https://www.ilan.gov.tr/ilan/2332353/ilan",
+   "kontrol_edildi": false,
+   "bas": "2026-12-23",
+   "bit": "2026-12-28"
   },
   {
    "tarih": "2026-12-24",
@@ -831,7 +836,8 @@
    "kontrol_edildi": false,
    "bas": "2026-12-23",
    "bit": "2027-01-06",
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "metin": "ca807b59e36c"
   },
   {
    "tarih": "2026-12-23",
@@ -893,7 +899,8 @@
    "baslik": "Akademik personel ilanı",
    "ozet": "Nuh Naci Yazgan Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI 2547 sayılı Yükseköğretim Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliğinin ilgili hükümleri ile Nuh Naci Yazgan Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Kriterlerine İlişkin Usul ve Esaslardaki aranan koş",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-2.pdf",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "metin": "a2201caf2c76"
   },
   {
    "tarih": "2026-12-23",
@@ -906,7 +913,8 @@
    "kontrol_edildi": false,
    "bas": "2026-12-21",
    "bit": "2027-01-05",
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "metin": "92fb21a7b5ac"
   },
   {
    "tarih": "2026-12-23",
@@ -916,7 +924,8 @@
    "baslik": "Akademik personel ilanı",
    "ozet": "Mersin Üniversitesi Rektörlüğünden: İPTAL İLANI 03.12.2026 tarihli ve 33449 sayılı Resmî Gazete’de yayımlanan aşağıdaki tablolarda bilgileri yer alan kadro ilanlarımız iptal edilmiştir. İLAN ANABİLİM YABANCI BAŞVURU BİRİM BÖLÜM ÜNVAN DERECE ADET NİTELİK ALES NO DALI DİL YERİ Anamur Pazarlama Halkla ",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-3.pdf",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "metin": "d27f2120ea34"
   },
   {
    "tarih": "2026-12-23",
@@ -943,7 +952,8 @@
    "ozel_baslik": true,
    "bas": "2026-12-23",
    "bit": "2027-01-06",
-   "ilan_no": "2335309"
+   "ilan_no": "2335309",
+   "metin": "6e57114554c4"
   },
   {
    "tarih": "2026-12-22",
@@ -970,7 +980,8 @@
    "ozel_baslik": true,
    "bas": "2026-12-22",
    "bit": "2026-12-28",
-   "ilan_no": "2333795"
+   "ilan_no": "2333795",
+   "metin": "a4bca940127b"
   },
   {
    "tarih": "2026-12-22",
@@ -995,7 +1006,8 @@
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-5.pdf",
    "kontrol_edildi": false,
    "ozel_baslik": true,
-   "ilan_no": "2333787"
+   "ilan_no": "2333787",
+   "metin": "17ba03971569"
   },
   {
    "tarih": "2026-12-22",
@@ -1047,7 +1059,8 @@
    "kontrol_edildi": false,
    "bas": "2026-12-22",
    "bit": "2027-01-06",
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "metin": "b741f38f4593"
   },
   {
    "tarih": "2026-12-22",
@@ -1096,7 +1109,8 @@
    "baslik": "Akademik personel ilanı",
    "ozet": "İzmir Ekonomi Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI İlan Tarihi : 21.12.2026 Son Başvuru Tarihi : 04.01.2027 1- 2547 sayılı Yüksek Öğretim Kanunu Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği hükümlerinde ve İzmir Ekonomi Üniversitesi Öğretim Üyesi Ve Görevlisi Atama ve Yükselt",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-3.pdf",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "metin": "5bb5f0ce10cc"
   },
   {
    "tarih": "2026-12-21",
@@ -1109,7 +1123,8 @@
    "kontrol_edildi": false,
    "bas": "2026-12-21",
    "bit": "2027-01-04",
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "metin": "3df989a1fbae"
   },
   {
    "tarih": "2026-12-21",
@@ -1132,7 +1147,8 @@
    "baslik": "Akademik personel ilanı",
    "ozet": "İstanbul Medipol Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen akademik birimlerine; 2547 sayılı Yükseköğretim Kanunu, aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu’nun ilgili maddeleri, Üniversitemiz Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmel",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-2.pdf",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "metin": "f7ba86871dd1"
   },
   {
    "tarih": "2026-12-21",
@@ -1142,7 +1158,8 @@
    "baslik": "Akademik personel ilanı",
    "ozet": "Yaşar Üniversitesi Rektörlüğünden: ÖĞRETİM GÖREVLİSİ ALIM İLANI Üniversitemiz ilgili Birimlerine 2547 sayılı Yükseköğretim Kanunu’nun 31. maddesi ile “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav İle Giriş Sınavlarına İlişkin Usul ve Esaslar Hakk",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-14.pdf",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "metin": "2b38c80b3423"
   },
   {
    "tarih": "2026-12-21",
@@ -1168,7 +1185,8 @@
    "kontrol_edildi": false,
    "bas": "2026-12-23",
    "bit": "2027-01-07",
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "metin": "24c3d3e22030"
   },
   {
    "tarih": "2026-12-21",
@@ -1182,7 +1200,8 @@
    "ozel_baslik": true,
    "bas": "2026-12-21",
    "bit": "2026-12-25",
-   "ilan_no": "2332288"
+   "ilan_no": "2332288",
+   "metin": "50c481269d7f"
   },
   {
    "tarih": "2026-12-21",
@@ -1209,7 +1228,8 @@
    "ozel_baslik": true,
    "bas": "2026-12-28",
    "bit": "2027-01-11",
-   "ilan_no": "2332240"
+   "ilan_no": "2332240",
+   "metin": "268446b4c495"
   },
   {
    "tarih": "2026-12-21",
@@ -1223,7 +1243,8 @@
    "ozel_baslik": true,
    "bas": "2026-12-21",
    "bit": "2027-01-04",
-   "ilan_no": "2332293"
+   "ilan_no": "2332293",
+   "metin": "39d2ce36811e"
   },
   {
    "tarih": "2026-12-21",
@@ -1236,7 +1257,8 @@
    "kontrol_edildi": false,
    "bas": "2026-12-21",
    "bit": "2027-01-05",
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "metin": "8bb45bad5500"
   },
   {
    "tarih": "2026-12-20",
@@ -1250,7 +1272,8 @@
    "ozel_baslik": true,
    "bas": "2027-03-15",
    "bit": "2027-03-19",
-   "ilan_no": "2332389"
+   "ilan_no": "2332389",
+   "metin": "df2401e16d18"
   },
   {
    "tarih": "2026-12-20",
@@ -1263,7 +1286,8 @@
    "kontrol_edildi": false,
    "bas": "2026-12-20",
    "bit": "2027-01-04",
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "metin": "e1d0947dfc4d"
   },
   {
    "tarih": "2026-12-19",
@@ -1290,7 +1314,8 @@
    "ozel_baslik": true,
    "bas": "2027-02-09",
    "bit": "2027-02-11",
-   "ilan_no": "2332225"
+   "ilan_no": "2332225",
+   "metin": "c2a68ffad630"
   },
   {
    "tarih": "2026-12-19",
@@ -1302,7 +1327,8 @@
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-11.pdf",
    "kontrol_edildi": false,
    "ozel_baslik": true,
-   "ilan_no": "2332197"
+   "ilan_no": "2332197",
+   "metin": "18147ae21153"
   },
   {
    "tarih": "2026-12-18",
@@ -1315,7 +1341,8 @@
    "kontrol_edildi": false,
    "bas": "2026-12-18",
    "bit": "2027-01-01",
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "metin": "65016c8eadbd"
   },
   {
    "tarih": "2026-12-18",
@@ -1329,7 +1356,8 @@
    "ozel_baslik": true,
    "bas": "2027-02-15",
    "bit": "2027-02-19",
-   "ilan_no": "2330442"
+   "ilan_no": "2330442",
+   "metin": "db448352997f"
   },
   {
    "tarih": "2026-12-18",
@@ -1339,7 +1367,8 @@
    "baslik": "Akademik personel ilanı",
    "ozet": "Kadir Has Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemiz İktisadi, İdari ve Sosyal Bilimler Fakültesi, Ekonomi Bölümü Öğretim Üyesi kadrolarına 2547 sayılı Kanun ile “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği” nde öngörülen koşullara ek olarak, Üniversitemiz web sayfas",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-7.pdf",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "metin": "b05de28725c1"
   },
   {
    "tarih": "2026-12-18",
@@ -1353,7 +1382,8 @@
    "ozel_baslik": true,
    "bas": "2027-01-04",
    "bit": "2027-01-15",
-   "ilan_no": "2330529"
+   "ilan_no": "2330529",
+   "metin": "8addcd1fbd11"
   },
   {
    "tarih": "2026-12-18",
@@ -1392,7 +1422,8 @@
    "kontrol_edildi": false,
    "bas": "2026-12-18",
    "bit": "2027-01-01",
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "metin": "7c5362e19a66"
   },
   {
    "tarih": "2026-12-18",
@@ -1402,7 +1433,8 @@
    "baslik": "Akademik personel ilanı",
    "ozet": "Atılım Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ/ÖĞRETİM GÖREVLİSİ/ ARAŞTIRMA GÖREVLİSİ ALIM İLANI 2547 sayılı Yükseköğretim Kanunu ve ilgili yönetmeliklere göre öğretim üyesi/öğretim görevlisi/araştırma görevlisi alınacaktır. Adayların, 657 sayılı Devlet Memurları Kanunu’nun 48. maddesindeki şartl",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-5.pdf",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "metin": "441359581f96"
   },
   {
    "tarih": "2026-12-18",
@@ -1416,7 +1448,8 @@
    "ozel_baslik": true,
    "bas": "2027-01-25",
    "bit": "2027-01-27",
-   "ilan_no": "2330446"
+   "ilan_no": "2330446",
+   "metin": "3a6b8f4396f1"
   },
   {
    "tarih": "2026-12-17",
@@ -1426,7 +1459,8 @@
    "baslik": "Akademik personel ilanı",
    "ozet": "İstanbul Gelişim Üniversitesi Rektörlüğünden: AKADEMİK PERSONEL ALIM İLANI (PROFESÖR, DOÇENT, DOKTOR ÖĞRETİM ÜYESİ) Üniversitemize; 2547 sayılı Yükseköğretim Kanunu \"Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği” ve “İstanbul Gelişim Üniversitesi Öğretim Üyeliğine Atama ve Yükseltilme Ölçütler",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-10.pdf",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "metin": "eb7230b3f9d3"
   },
   {
    "tarih": "2026-12-17",
@@ -1440,7 +1474,8 @@
    "ozel_baslik": true,
    "bas": "2026-12-17",
    "bit": "2027-01-04",
-   "ilan_no": "2329288"
+   "ilan_no": "2329288",
+   "metin": "51c99e4c42fd"
   },
   {
    "tarih": "2026-12-17",
@@ -1453,7 +1488,8 @@
    "kontrol_edildi": false,
    "bas": "2026-12-17",
    "bit": "2026-12-31",
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "metin": "40a9ecf17e24"
   },
   {
    "tarih": "2026-12-17",
@@ -1493,7 +1529,8 @@
    "ozel_baslik": true,
    "bas": "2027-03-01",
    "bit": "2027-03-12",
-   "ilan_no": "2329129"
+   "ilan_no": "2329129",
+   "metin": "ec64900a387c"
   },
   {
    "tarih": "2026-12-17",
