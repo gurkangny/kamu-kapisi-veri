@@ -1,13 +1,8 @@
 import json, os, urllib.request, ssl, datetime
 UA = {'User-Agent': 'Mozilla/5.0 (KamuKapisi veri toplayici; github.com/gurkangny/kamu-kapisi-veri)', 'Accept-Language': 'tr'}
 d = datetime.date.today()
-U = {
- 'infra': 'https://kariyerkapisi.gov.tr/js/Infrastructure.ncmia0gyd4.js',
- 'kk': 'https://kariyerkapisi.gov.tr/isealim',
-}
-P = {}
-for n, t in [('ilan_a', {'txv': [9]}), ('ilan_b', {'aci': [3]}), ('ilan_c', {})]:
-    P[n] = ('https://www.ilan.gov.tr/api/api/services/app/Ad/AdsByFilter', {'keys': t, 'skipCount': 0, 'maxResultCount': 12})
+U = {'robots': 'https://api.kariyerkapisi.gov.tr/robots.txt'}
+P = {'kkapi': ('https://api.kariyerkapisi.gov.tr/api/ilan/GetIseAlimPage', {'krM_ID': 0, 'searchText': '', 'il': '0', 'ilanTuru': '0'})}
 os.makedirs('kesif/sonuc', exist_ok=True)
 oz = {}
 for k, u in U.items():
