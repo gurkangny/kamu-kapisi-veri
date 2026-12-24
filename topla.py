@@ -126,7 +126,7 @@ def main():
     islenen = {k: v for k, v in islenen.items() if v >= sinir}
     if not islenen:
         sys.exit('Hiçbir kaynak okunamadı: ' + '; '.join(hatalar[:5]))
-    json.dump({'guncelleme': datetime.datetime.utcnow().strftime('%Y-%m-%dT%H:%MZ'), 'hatalar': hatalar[:20], 'duyurular': tum},
+    json.dump({'guncelleme': datetime.datetime.utcnow().strftime('%Y-%m-%dT%H:%MZ'), 'hatalar': hatalar[:20], 'gizli': eski.get('gizli', []), 'duyurular': tum},
               open('duyurular.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     json.dump(islenen, open('islenen.json', 'w'), indent=0)
     print(len(yeni), 'yeni,', len(tum), 'toplam,', len(hatalar), 'hata')
