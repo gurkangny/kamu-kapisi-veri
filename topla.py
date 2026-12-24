@@ -1,6 +1,7 @@
 """Kamu Kapısı: resmî sitelerden yeni personel ilanlarını toplar ve duyurular.json dosyasını yazar.
 Şartları yorumlamaz; her kayıt 'kontrol_edildi: false' olarak eklenir."""
 import datetime, hashlib, html, json, os, re, subprocess, sys, tempfile, time, urllib.request, urllib.error
+import sart
 
 UA = {'User-Agent': 'KamuKapisi/1.0 (+https://github.com/gurkangny/kamu-kapisi-veri)', 'Accept-Language': 'tr'}
 RG = 'https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/%s/%s/'
@@ -62,6 +63,11 @@ def eksik_metinler(duyurular):
         veri = al(d['url'])
         if veri: d['metin'] = metin_yaz(d['url'], pdf_satirli(veri))
 
+def metin_temizle(duyurular):
+    kalan = {d['metin'] + '.txt' for d in duyurular if d.get('metin')}
+    for f in (os.listdir('metinler') if os.path.isdir('metinler') else []):
+        if f not in kalan: os.remove('metinler/' + f)
+
 def resmi_gazete(islenen):
     yeni = []
     for i in range(GERIYE):
@@ -115,6 +121,8 @@ def main():
     sinir = (BUGUN - datetime.timedelta(days=SAKLA)).isoformat()
     tum = sorted([d for d in eski['duyurular'] + yeni if d['tarih'] >= sinir or d.get('bit', '') >= BUGUN.isoformat()], key=lambda d: (d['tarih'], d['kurum']), reverse=True)
     eksik_metinler(tum)
+    sart.isle(tum)
+    metin_temizle(tum)
     islenen = {k: v for k, v in islenen.items() if v >= sinir}
     if not islenen:
         sys.exit('Hiçbir kaynak okunamadı: ' + '; '.join(hatalar[:5]))
@@ -124,4 +132,8 @@ def main():
     print(len(yeni), 'yeni,', len(tum), 'toplam,', len(hatalar), 'hata')
 
 if __name__ == '__main__':
-    main()
+    if '--sart' in sys.argv:   # yalnızca yüklenen metinlerden şart çıkar
+        d = oku('duyurular.json', {'duyurular': []})
+        sart.isle(d['duyurular'])
+        json.dump(d, open('duyurular.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+    else: main()

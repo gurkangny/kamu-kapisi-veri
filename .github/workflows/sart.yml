@@ -1,0 +1,26 @@
+name: sart-cikar
+on:
+  push:
+    branches: [main]
+    paths: ['metinler/**', sart.py, bolumler.json]
+permissions:
+  contents: write
+concurrency: sart
+jobs:
+  sart:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          for i in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 topla.py --sart
+            git add duyurular.json
+            git diff --cached --quiet && exit 0
+            git commit -qm "sartlar cikarildi"
+            git push -q origin HEAD:main && exit 0
+          done
+          exit 1
