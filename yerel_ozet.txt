@@ -1,7 +1,4 @@
 ilan.gov.tr 68 ilan okundu
 SBB 123 ilan okundu
-98 ilanin sartlari okunacak
-20 / 98
-40 / 98
-60 / 98
-80 / 98
+0 ilanin PDF metni eksik
+60 ilanin yazili metni ilan.gov.tr sayfasindan okunacak
