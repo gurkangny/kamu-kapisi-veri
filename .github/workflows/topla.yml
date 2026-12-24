@@ -1,0 +1,25 @@
+name: ilan-topla
+on:
+  schedule:
+    - cron: "17 5 * * *"
+    - cron: "17 14 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [topla.py, .github/workflows/topla.yml]
+permissions:
+  contents: write
+concurrency: topla
+jobs:
+  topla:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - run: python3 topla.py
+      - run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add duyurular.json islenen.json
+          git diff --cached --quiet || git commit -m "ilanlar guncellendi"
+          git push
