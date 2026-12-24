@@ -96,7 +96,7 @@ def main():
     islenen = oku('islenen.json', {})
     yeni = resmi_gazete(islenen) + osym(islenen)
     sinir = (BUGUN - datetime.timedelta(days=SAKLA)).isoformat()
-    tum = sorted([d for d in eski['duyurular'] + yeni if d['tarih'] >= sinir], key=lambda d: (d['tarih'], d['kurum']), reverse=True)
+    tum = sorted([d for d in eski['duyurular'] + yeni if d['tarih'] >= sinir or d.get('bit', '') >= BUGUN.isoformat()], key=lambda d: (d['tarih'], d['kurum']), reverse=True)
     islenen = {k: v for k, v in islenen.items() if v >= sinir}
     if not islenen:
         sys.exit('Hiçbir kaynak okunamadı: ' + '; '.join(hatalar[:5]))

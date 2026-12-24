@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-24T19:15Z",
+ "guncelleme": "2026-12-24T19:30Z",
  "hatalar": [],
  "duyurular": [
   {
@@ -18,11 +18,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "İpekyolu Kalkınma Ajansı",
-   "baslik": "Personel Alım İlanı",
+   "baslik": "2 Sözleşmeli Personel Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2324522/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2027-01-06",
+   "bit": "2027-01-20"
   },
   {
    "tarih": "2026-12-24",
@@ -30,11 +32,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "İSKİ Genel Müdürlüğü",
-   "baslik": "Müfettiş Yardımcısı Alım İlanı",
+   "baslik": "5 Müfettiş Yardımcısı Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2308661/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-21",
+   "bit": "2026-12-28"
   },
   {
    "tarih": "2026-12-24",
@@ -63,11 +67,13 @@
    "kaynak": "Resmî Gazete",
    "tur": "personel",
    "kurum": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
-   "baslik": "Çevre ve Şehircilik Uzman Yardımcısı Alım İlanı",
+   "baslik": "30 Çevre ve Şehircilik Uzman Yardımcısı Alacak",
    "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığından: ÇEVRE VE ŞEHİRCİLİK UZMAN YARDIMCISI ALIM İLANI Çevre, Şehircilik ve İklim Değişikliği Bakanlığı merkez teşkilatı kadrolarında istihdam edilmek üzere, 22/12/2011 tarihli ve 28150 sayılı Resmî Gazete’de yayımlanan Çevre ve Şehircilik Uzmanlığı Yön",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4-1.pdf",
    "kontrol_edildi": false,
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "bas": "2026-12-24",
+   "bit": "2026-12-31"
   },
   {
    "tarih": "2026-12-24",
@@ -75,11 +81,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Çanakkale Onsekiz Mart Üniversitesi",
-   "baslik": "Sözleşmeli Personel Alım İlanı",
+   "baslik": "2 Sözleşmeli Personel Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2322487/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-11",
+   "bit": "2026-12-25"
   },
   {
    "tarih": "2026-12-24",
@@ -87,11 +95,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Zeytinburnu Belediye Başkanlığı",
-   "baslik": "Zabıta Memuru Alım İlanı",
+   "baslik": "30 Zabıta Memuru Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2319321/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2027-01-11",
+   "bit": "2027-01-13"
   },
   {
    "tarih": "2026-12-24",
@@ -99,11 +109,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı",
-   "baslik": "Alan Uzmanı Alım İlanı",
+   "baslik": "11 Sözleşmeli Alan Uzmanı Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2310991/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-02",
+   "bit": "2026-12-25"
   },
   {
    "tarih": "2026-12-24",
@@ -111,11 +123,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Vakıflar Genel Müdürlüğü",
-   "baslik": "Müfettiş Yardımcılığı Giriş Sınavı İlanı (2)",
+   "baslik": "8 Müfettiş Yardımcısı Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2333779/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-28",
+   "bit": "2027-01-15"
   },
   {
    "tarih": "2026-12-24",
@@ -123,11 +137,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Türkiye Su Enstitüsü",
-   "baslik": "Sözleşmeli Personel Alım İlanı",
+   "baslik": "1 Personel Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2304234/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-11-26",
+   "bit": "2026-12-25"
   },
   {
    "tarih": "2026-12-24",
@@ -135,11 +151,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Trabzon Üniversitesi",
-   "baslik": "Sözleşmeli Personel Alım İlanı",
+   "baslik": "4 Sözleşmeli Personel Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2332192/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-21",
+   "bit": "2027-01-04"
   },
   {
    "tarih": "2026-12-24",
@@ -147,11 +165,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Tarım ve Orman Bakanlığı",
-   "baslik": "Uzman Yardımcısı Alım İlanı",
+   "baslik": "2 Sözleşmeli Gemi Adamı Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2316149/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-21",
+   "bit": "2026-12-27"
   },
   {
    "tarih": "2026-12-24",
@@ -159,11 +179,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "TCDD İşletmesi Genel Müdürlüğü",
-   "baslik": "İşçi Alım İlanı",
+   "baslik": "77 Sürekli İşçi Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2332292/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-21",
+   "bit": "2026-12-25"
   },
   {
    "tarih": "2026-12-24",
@@ -171,11 +193,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "TCDD İşletmesi Genel Müdürlüğü",
-   "baslik": "Müfettiş Yardımcısı Alım İlanı",
+   "baslik": "3 Müfettiş Yardımcısı Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2317794/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-08",
+   "bit": "2027-01-08"
   },
   {
    "tarih": "2026-12-24",
@@ -201,14 +225,15 @@
   },
   {
    "tarih": "2026-12-24",
-   "goruldu": true,
-   "kaynak": "ilan.gov.tr",
+   "kaynak": "kamuilan (SBB)",
    "tur": "personel",
-   "kurum": "Siber Güvenlik Başkanlığı",
-   "baslik": "Sözleşmeli Personel Alım İlanı",
+   "kurum": "Siirt Üniversitesi",
+   "baslik": "Düzeltme İlanı",
    "ozel_baslik": true,
+   "bas": "2026-12-24",
+   "bit": "2027-01-05",
    "ozet": "",
-   "url": "https://www.ilan.gov.tr/ilan/2324575/ilan",
+   "url": "https://kamuilan.sbb.gov.tr/",
    "kontrol_edildi": false
   },
   {
@@ -216,12 +241,28 @@
    "goruldu": true,
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
+   "kurum": "Siber Güvenlik Başkanlığı",
+   "baslik": "Sözleşmeli (4/B) Personel Alımı",
+   "ozel_baslik": true,
+   "ozet": "",
+   "url": "https://www.ilan.gov.tr/ilan/2324575/ilan",
+   "kontrol_edildi": false,
+   "bas": "2026-12-14",
+   "bit": "2026-12-25"
+  },
+  {
+   "tarih": "2026-12-24",
+   "goruldu": true,
+   "kaynak": "ilan.gov.tr",
+   "tur": "personel",
    "kurum": "Sağlık Bakanlığı Teftiş Kurulu",
-   "baslik": "Müfettiş Yardımcılığı Giriş Sınavı İlanı",
+   "baslik": "35 Müfettiş Yardımcısı Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2307844/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-21",
+   "bit": "2026-12-31"
   },
   {
    "tarih": "2026-12-24",
@@ -252,11 +293,13 @@
    "kaynak": "Resmî Gazete",
    "tur": "personel",
    "kurum": "Samsun Üniversitesi Rektörlüğü",
-   "baslik": "Sözleşmeli Personel Alım İlanı",
+   "baslik": "1 Sözleşmeli Personel Alacak",
    "ozet": "Samsun Üniversitesi Rektörlüğünden: 4/B (SÖZLEŞMELİ PERSONEL) ALIM İLANI Üniversitemiz birimlerinde 657 sayılı Devlet Memurları Kanununun 4 üncü maddesinin (B) fıkrasına göre istihdam edilmek üzere, 06.06.1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan “Sözleşmeli Persone",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4-13.pdf",
    "kontrol_edildi": false,
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "bas": "2026-12-24",
+   "bit": "2027-01-07"
   },
   {
    "tarih": "2026-12-24",
@@ -276,11 +319,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Safranbolu Belediye Başkanlığı",
-   "baslik": "Sözleşmeli Personel Alım İlanı",
+   "baslik": "1 Sözleşmeli Personel Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2320918/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2027-01-25",
+   "bit": "2027-01-27"
   },
   {
    "tarih": "2026-12-24",
@@ -288,11 +333,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Polis Akademisi Başkanlığı",
-   "baslik": "8. Dönem PAEM Sivil Kaynaklı Adayların Giriş Sınavı",
+   "baslik": "75 Komiser Yardımcısı Alacak (Emniyet Genel Müdürlüğü)",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2332353/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-23",
+   "bit": "2026-12-28"
   },
   {
    "tarih": "2026-12-24",
@@ -300,11 +347,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Orman Genel Müdürlüğü",
-   "baslik": "Koruma ve Güvenlik Görevlisi Alım İlanı",
+   "baslik": "76 Sözleşmeli Personel Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2324482/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-14",
+   "bit": "2026-12-28"
   },
   {
    "tarih": "2026-12-24",
@@ -312,11 +361,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Nükleer Düzenleme Kurumu",
-   "baslik": "Personel Alım İlanı",
+   "baslik": "7 Veri Hazırlama ve Kontrol İşletmeni Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2320958/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-21",
+   "bit": "2026-12-31"
   },
   {
    "tarih": "2026-12-24",
@@ -336,11 +387,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Mucur Belediye Başkanlığı",
-   "baslik": "İlk Defa Atanmak Üzere Memur Alım İlanı",
+   "baslik": "1 Memur Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2315317/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2027-01-18",
+   "bit": "2027-01-20"
   },
   {
    "tarih": "2026-12-24",
@@ -372,11 +425,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Marmara Üniversitesi",
-   "baslik": "Sözleşmeli Personel Alım İlanı",
+   "baslik": "3 Sözleşmeli Personel Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2322540/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-11",
+   "bit": "2026-12-25"
   },
   {
    "tarih": "2026-12-24",
@@ -384,11 +439,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Mardin Artuklu Üniversitesi",
-   "baslik": "Sözleşmeli Personel Alım İlanı",
+   "baslik": "2 Sözleşmeli Personel Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2326068/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-15",
+   "bit": "2026-12-29"
   },
   {
    "tarih": "2026-12-24",
@@ -396,11 +453,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Kültür ve Turizm Bakanlığı",
-   "baslik": "Sözleşmeli Restoratör Alım İlanı",
+   "baslik": "6 Sözleşmeli Restoratör Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2317758/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-16",
+   "bit": "2026-12-30"
   },
   {
    "tarih": "2026-12-24",
@@ -408,11 +467,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Kuzey Anadolu Kalkınma Ajansı",
-   "baslik": "Personel Alım İlanı",
+   "baslik": "4 Personel Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2314171/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-24",
+   "bit": "2027-01-14"
   },
   {
    "tarih": "2026-12-24",
@@ -420,10 +481,25 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Konya Büyükşehir Belediye Başkanlığı",
-   "baslik": "İtfaiye Eri Alım İlanı",
+   "baslik": "100 İtfaiye Eri Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2332299/ilan",
+   "kontrol_edildi": false,
+   "bas": "2027-01-25",
+   "bit": "2027-01-29"
+  },
+  {
+   "tarih": "2026-12-24",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Iğdır Üniversitesi",
+   "baslik": "39 Öğretim Üyesi Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-24",
+   "bit": "2027-01-08",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
    "kontrol_edildi": false
   },
   {
@@ -432,11 +508,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Hacettepe Üniversitesi",
-   "baslik": "Sözleşmeli Bilişim Personeli Alım İlanı",
+   "baslik": "3 Sözleşmeli Bilişim Personeli Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2326128/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-15",
+   "bit": "2026-12-30"
   },
   {
    "tarih": "2026-12-24",
@@ -444,21 +522,26 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Gündoğmuş Belediye Başkanlığı",
-   "baslik": "Memur Alım İlanı",
+   "baslik": "4 Memur Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2283105/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-21",
+   "bit": "2027-01-05"
   },
   {
    "tarih": "2026-12-24",
    "kaynak": "Resmî Gazete",
    "tur": "akademik",
    "kurum": "Giresun Üniversitesi Rektörlüğü",
-   "baslik": "Akademik personel ilanı",
+   "baslik": "23 Öğretim Üyesi Alacak",
    "ozet": "Giresun Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemiz birimlerine 2547 sayılı Yükseköğretim Kanunu, 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesi, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ve Giresun Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Yönerg",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4-14.pdf",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-24",
+   "bit": "2027-01-08",
+   "ozel_baslik": true
   },
   {
    "tarih": "2026-12-24",
@@ -466,11 +549,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Gerede Belediye Başkanlığı",
-   "baslik": "Zabıta Memuru Alım İlanı",
+   "baslik": "1 Memur Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2316160/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2027-01-06",
+   "bit": "2027-01-08"
   },
   {
    "tarih": "2026-12-24",
@@ -478,11 +563,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Gelir İdaresi Başkanlığı",
-   "baslik": "Devlet Gelir Uzman Yardımcısı Alım İlanı",
+   "baslik": "40 Devlet Gelir Uzman Yardımcısı Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2308476/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2027-01-13",
+   "bit": "2027-01-20"
   },
   {
    "tarih": "2026-12-24",
@@ -502,11 +589,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Gazi Üniversitesi",
-   "baslik": "Sözleşmeli Personel Alım İlanı",
+   "baslik": "20 Sözleşmeli Personel Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2324500/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-14",
+   "bit": "2026-12-29"
   },
   {
    "tarih": "2026-12-24",
@@ -526,11 +615,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Diyanet İşleri Başkanlığı",
-   "baslik": "Diyanet İşleri Uzman Yardımcısı Alım İlanı",
+   "baslik": "10 Diyanet İşleri Uzman Yardımcısı Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2329060/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-18",
+   "bit": "2026-12-28"
   },
   {
    "tarih": "2026-12-24",
@@ -538,11 +629,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Diyanet İşleri Başkanlığı",
-   "baslik": "Din İşleri Yüksek Kurulu Uzman Yardımcısı Alım İlanı",
+   "baslik": "7 Din İşleri Yüksek Kurulu Uzman Yardımcısı Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2329053/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-18",
+   "bit": "2026-12-28"
   },
   {
    "tarih": "2026-12-24",
@@ -550,11 +643,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Diyanet İşleri Başkanlığı",
-   "baslik": "Personel Alım İlanı",
+   "baslik": "3 Muhasebeci Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2329050/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-18",
+   "bit": "2026-12-28"
   },
   {
    "tarih": "2026-12-24",
@@ -566,7 +661,9 @@
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2332189/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-21",
+   "bit": "2026-12-31"
   },
   {
    "tarih": "2026-12-24",
@@ -574,11 +671,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Bursa Teknik Üniversitesi",
-   "baslik": "Sözleşmeli Personel Alım İlanı",
+   "baslik": "2 Sözleşmeli Destek Personeli Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2320896/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-10",
+   "bit": "2026-12-28"
   },
   {
    "tarih": "2026-12-24",
@@ -586,11 +685,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Bursa Büyükşehir Belediye Başkanlığı",
-   "baslik": "Zabıta Memuru Alım İlanı",
+   "baslik": "90 Memur Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2307835/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2027-01-04",
+   "bit": "2027-01-08"
   },
   {
    "tarih": "2026-12-24",
@@ -598,11 +699,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Bozköy Belediye Başkanlığı",
-   "baslik": "Zabıta Memuru Alım İlanı",
+   "baslik": "1 Zabıta Memuru Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2320946/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2027-01-18",
+   "bit": "2027-01-20"
   },
   {
    "tarih": "2026-12-24",
@@ -610,11 +713,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Başyayla Belediye Başkanlığı",
-   "baslik": "Memur Alım İlanı",
+   "baslik": "1 Sözleşmeli Personel Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2307820/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2027-01-06",
+   "bit": "2027-01-08"
   },
   {
    "tarih": "2026-12-24",
@@ -622,11 +727,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Atatürk Üniversitesi",
-   "baslik": "Sözleşmeli Personel Alım İlanı",
+   "baslik": "5 Sözleşmeli Personel Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2324484/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-14",
+   "bit": "2026-12-28"
   },
   {
    "tarih": "2026-12-24",
@@ -634,11 +741,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Ankara Kalkınma Ajansı",
-   "baslik": "Personel Alım İlanı",
+   "baslik": "2 Sürekli İşçi Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2316148/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-25",
+   "bit": "2027-01-11"
   },
   {
    "tarih": "2026-12-24",
@@ -646,11 +755,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Ankara Hacı Bayram Veli Üniversitesi",
-   "baslik": "Sözleşmeli Personel Alım İlanı",
+   "baslik": "13 Sözleşmeli Personel Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2336848/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-24",
+   "bit": "2027-01-07"
   },
   {
    "tarih": "2026-12-24",
@@ -658,11 +769,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Akseki Belediye Başkanlığı",
-   "baslik": "Memur Alım İlanı",
+   "baslik": "1 Memur Alacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2283081/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-21",
+   "bit": "2026-12-25"
   },
   {
    "tarih": "2026-12-24",
@@ -670,11 +783,13 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Adalet Bakanlığı",
-   "baslik": "Sözleşmeli Bilişim Personeli Alım İlanı",
+   "baslik": "22 Sözleşmeli Bilişim Personeli Alınacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2326086/ilan",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-15",
+   "bit": "2026-12-29"
   },
   {
    "tarih": "2026-12-24",
@@ -682,10 +797,25 @@
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Adalet Bakanlığı",
-   "baslik": "Sözleşmeli Mühendis Alım İlanı",
+   "baslik": "18 Sözleşmeli Mühendis Alınacak",
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2326061/ilan",
+   "kontrol_edildi": false,
+   "bas": "2026-12-15",
+   "bit": "2026-12-29"
+  },
+  {
+   "tarih": "2026-12-23",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Tekirdağ Büyükşehir Belediye Başkanlığı",
+   "baslik": "12 Memur Alacak",
+   "ozel_baslik": true,
+   "bas": "2027-02-01",
+   "bit": "2027-02-05",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
    "kontrol_edildi": false
   },
   {
@@ -693,9 +823,64 @@
    "kaynak": "Resmî Gazete",
    "tur": "akademik",
    "kurum": "Sağlık Bilimleri Üniversitesi Rektörlüğü",
-   "baslik": "Akademik personel ilanı",
+   "baslik": "Öğretim Üyesi Alımı İlanı",
    "ozet": "Sağlık Bilimleri Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 2547 sayılı Yükseköğretim Kanunu, 02.11.2018 tarih ve 30583 sayılı Resmî Gazete'de yayımlanan Devlet Yükseköğretim Kurumlarında Öğretim Elemanı Norm Kadrolarının Belirlenmesine ve K",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-12.pdf",
+   "kontrol_edildi": false,
+   "bas": "2026-12-23",
+   "bit": "2027-01-06",
+   "ozel_baslik": true
+  },
+  {
+   "tarih": "2026-12-23",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Saraykent Belediye Başkanlığı",
+   "baslik": "5 İtfaiye Eri Alacak",
+   "ozel_baslik": true,
+   "bas": "2027-02-01",
+   "bit": "2027-02-03",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-23",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Pazaryolu Belediye Başkanlığı",
+   "baslik": "1 Memur Alacak",
+   "ozel_baslik": true,
+   "bas": "2027-02-01",
+   "bit": "2027-02-03",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-23",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Pazar (Rize) Belediye Başkanlığı",
+   "baslik": "4 Memur Alacak",
+   "ozel_baslik": true,
+   "bas": "2027-01-27",
+   "bit": "2027-01-29",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-23",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Pazar (Rize) Belediye Başkanlığı",
+   "baslik": "1 Sözleşmeli Personel Alacak",
+   "ozel_baslik": true,
+   "bas": "2027-02-15",
+   "bit": "2027-02-17",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
    "kontrol_edildi": false
   },
   {
@@ -713,10 +898,13 @@
    "kaynak": "Resmî Gazete",
    "tur": "akademik",
    "kurum": "Necmettin Erbakan Üniversitesi Rektörlüğü",
-   "baslik": "Akademik personel ilanı",
+   "baslik": "1 Araştırma Görevlisi Alacak",
    "ozet": "Necmettin Erbakan Üniversitesi Rektörlüğünden: Üniversitemizin aşağıda belirtilen birimlerinde boş bulunan kadrolarına 2547 sayılı Yükseköğretim Kanunu ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği’nin ilgili maddeleri ile Üniversitemiz Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesi’nde ",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-10.pdf",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-21",
+   "bit": "2027-01-05",
+   "ozel_baslik": true
   },
   {
    "tarih": "2026-12-23",
@@ -730,25 +918,55 @@
   },
   {
    "tarih": "2026-12-23",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Dikili (İzmir) Belediye Başkanlığı",
+   "baslik": "3 Memur Alacak",
+   "ozel_baslik": true,
+   "bas": "2027-02-08",
+   "bit": "2027-02-10",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-23",
    "kaynak": "Resmî Gazete",
    "tur": "personel",
    "kurum": "Balıkesir Üniversitesi Rektörlüğü",
-   "baslik": "Sözleşmeli Personel Alım İlanı",
+   "baslik": "2 Sözleşmeli Personel Alacak",
    "ozet": "Balıkesir Üniversitesi Rektörlüğünden: SÖZLEŞMELİ (4/B) PERSONEL ALIM İLANI Üniversitemiz Hastanesinde istihdam edilmek üzere (giderleri özel bütçeden karşılanacaktır.) 657 Sayılı Devlet Memurları Kanununun 4. maddesinin (B) fıkrası ile 06.06.1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı ile",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-11.pdf",
    "kontrol_edildi": false,
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "bas": "2026-12-23",
+   "bit": "2027-01-06"
+  },
+  {
+   "tarih": "2026-12-22",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Siirt Üniversitesi",
+   "baslik": "58 Öğretim Elemanı Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-22",
+   "bit": "2027-01-05",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
   },
   {
    "tarih": "2026-12-22",
    "kaynak": "Resmî Gazete",
    "tur": "personel",
    "kurum": "Sağlık Bakanlığı",
-   "baslik": "8.939 Sürekli İşçi Alacak",
+   "baslik": "8939 Sürekli İşçi Alacak",
    "ozet": "Sağlık Bakanlığından: SÜREKLİ İŞÇİ ALIM İLANI 1. 4857 sayılı İş Kanunu ile mezkûr Kanuna dayanılarak çıkarılan, Kamu Kurum ve Kuruluşlarına İşçi Alınmasında Uygulanacak Usul ve Esaslar Hakkında Yönetmelik hükümleri uyarınca Bakanlığımız taşra teşkilatında istihdam edilmek üzere 8.939 sürekli işçi al",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-3.pdf",
    "kontrol_edildi": false,
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "bas": "2026-12-22",
+   "bit": "2026-12-28"
   },
   {
    "tarih": "2026-12-22",
@@ -763,12 +981,93 @@
   },
   {
    "tarih": "2026-12-22",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Kafkas Üniversitesi",
+   "baslik": "Düzeltme İlanı",
+   "ozel_baslik": true,
+   "bas": "2026-12-22",
+   "bit": "2026-12-28",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-22",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Eskişehir Teknik Üniversitesi",
+   "baslik": "2 Öğretim Elemanı Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-22",
+   "bit": "2027-01-06",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-22",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Eskişehir Teknik Üniversitesi",
+   "baslik": "17 Öğretim Üyesi Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-22",
+   "bit": "2027-01-05",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-22",
    "kaynak": "Resmî Gazete",
    "tur": "akademik",
    "kurum": "Ağrı İbrahim Çeçen Üniversitesi Rektörlüğü",
-   "baslik": "Akademik personel ilanı",
+   "baslik": "44 Öğretim Üyesi Alacak",
    "ozet": "Ağrı İbrahim Çeçen Üniversitesi Rektörlüğünden: AKADEMİK PERSONEL ALIM İLANI (PROFESÖR, DOÇENT VE DOKTOR ÖĞRETİM ÜYESİ) Üniversitemize bağlı birimlerde istihdam edilmek üzere, 2547 sayılı Yükseköğretim Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği, Üniversitemiz web sayfasında yayınlan",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-13.pdf",
+   "kontrol_edildi": false,
+   "bas": "2026-12-22",
+   "bit": "2027-01-06",
+   "ozel_baslik": true
+  },
+  {
+   "tarih": "2026-12-22",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Ağrı İbrahim Çeçen Üniversitesi",
+   "baslik": "8 Öğretim Elemanı Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-22",
+   "bit": "2027-01-06",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-22",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Ağrı İbrahim Çeçen Üniversitesi",
+   "baslik": "1 Öğretim Elemanı Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-22",
+   "bit": "2027-01-06",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-22",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Anadolu Üniversitesi",
+   "baslik": "30 Öğretim Üyesi Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-22",
+   "bit": "2027-01-05",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
    "kontrol_edildi": false
   },
   {
@@ -786,9 +1085,25 @@
    "kaynak": "Resmî Gazete",
    "tur": "akademik",
    "kurum": "İzmir Demokrasi Üniversitesi Rektörlüğü",
-   "baslik": "Akademik personel ilanı",
+   "baslik": "6 Öğretim Üyesi Alacak",
    "ozet": "İzmir Demokrasi Üniversitesi Rektörlüğünden: ÖE2026/3 ARAŞTIRMA GÖREVLİSİ VE ÖĞRETİM GÖREVLİSİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanunu'nun 50/d maddesi ile 31. maddesi kapsamında “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamala",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-8.pdf",
+   "kontrol_edildi": false,
+   "bas": "2026-12-21",
+   "bit": "2027-01-04",
+   "ozel_baslik": true
+  },
+  {
+   "tarih": "2026-12-21",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "İzmir Demokrasi Üniversitesi",
+   "baslik": "6 Öğretim Elemanı Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-21",
+   "bit": "2027-01-04",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
    "kontrol_edildi": false
   },
   {
@@ -813,76 +1128,132 @@
   },
   {
    "tarih": "2026-12-21",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Tarsus Üniversitesi",
+   "baslik": "7 Öğretim Üyesi Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-21",
+   "bit": "2027-01-05",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-21",
    "kaynak": "Resmî Gazete",
    "tur": "akademik",
    "kurum": "Necmettin Erbakan Üniversitesi Rektörlüğü",
-   "baslik": "Akademik personel ilanı",
+   "baslik": "22 Öğretim Üyesi Alacak",
    "ozet": "Necmettin Erbakan Üniversitesi Rektörlüğünden: ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanunu ile Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esasl",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-5.pdf",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-23",
+   "bit": "2027-01-07",
+   "ozel_baslik": true
   },
   {
    "tarih": "2026-12-21",
    "kaynak": "Resmî Gazete",
    "tur": "personel",
    "kurum": "Kıyı Emniyeti Genel Müdürlüğü",
-   "baslik": "Daimi İşçi Alım İlanı",
+   "baslik": "10 Sürekli İşçi Alacak",
    "ozet": "Kıyı Emniyeti Genel Müdürlüğünden: 12 KİŞİLİK DAİMİ İŞÇİ STATÜSÜNDE PERSONEL ALIM İLANI İlanlara Başvurular Türkiye İş Kurumu Üzerinden Yapılacaktır. İlanlar, Türkiye İş Kurumunun https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx internet adresinde yayınlanacaktır. TALEP ÖĞRENİM KPSS PUAN ÜNVAN",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-9.pdf",
    "kontrol_edildi": false,
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "bas": "2026-12-21",
+   "bit": "2026-12-25"
+  },
+  {
+   "tarih": "2026-12-21",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Kıyı Emniyeti Genel Müdürlüğü",
+   "baslik": "2 Sürekli İşçi Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-21",
+   "bit": "2026-12-25",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
   },
   {
    "tarih": "2026-12-21",
    "kaynak": "Resmî Gazete",
    "tur": "personel",
    "kurum": "Kültür ve Turizm Bakanlığı Kapadokya Alan Başkanlığı",
-   "baslik": "Personel Alım İlanı",
+   "baslik": "15 Sürekli İşçi Alacak",
    "ozet": "Kültür ve Turizm Bakanlığı Kapadokya Alan Başkanlığından: PERSONEL ALIM İLANI Merkezi Kapadokya Alan sınırları içerisinde bulunan Kapadokya Alan Başkanlığında, 375 sayılı Kanun Hükmünde Kararnamenin ek 28'inci maddesi uyarınca iş mevzuatı kapsamında istihdam edilmek üzere, Kapadokya Alan Başkanlığı ",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-4.pdf",
    "kontrol_edildi": false,
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "bas": "2026-12-28",
+   "bit": "2027-01-11"
   },
   {
    "tarih": "2026-12-21",
    "kaynak": "Resmî Gazete",
    "tur": "personel",
    "kurum": "Kültür ve Turizm Bakanlığı Devlet Tiyatroları Genel Müdürlüğü",
-   "baslik": "Sözleşmeli Personel Alım İlanı",
+   "baslik": "3 Sözleşmeli Personel Alacak",
    "ozet": "Kültür ve Turizm Bakanlığı Devlet Tiyatroları Genel Müdürlüğünden: 4/B SÖZLEŞMELİ PERSONEL ALIM İLANI 657 sayılı Devlet Memurları Kanunu’nun 4 üncü maddesinin (B) fıkrası kapsamında Genel Müdürlüğümüz merkez ve taşra teşkilatı birimlerinde istihdam edilmek üzere, 6/6/1978 tarih ve 7/15754 sayılı Bak",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-10.pdf",
    "kontrol_edildi": false,
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "bas": "2026-12-21",
+   "bit": "2027-01-04"
   },
   {
    "tarih": "2026-12-21",
    "kaynak": "Resmî Gazete",
    "tur": "akademik",
    "kurum": "Gebze Teknik Üniversitesi Rektörlüğü",
-   "baslik": "Akademik personel ilanı",
+   "baslik": "5 Öğretim Üyesi Alacak",
    "ozet": "Gebze Teknik Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerinde açık bulunan kadrolarda istihdam edilmek üzere, 2547 sayılı Yükseköğretim Kanunu uyarınca, Öğretim Üyesi alımı yapılacaktır. İlgili kanunun 24.ve 26. maddelerinde belirtilen şartlar içi",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-7.pdf",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-21",
+   "bit": "2027-01-05",
+   "ozel_baslik": true
   },
   {
    "tarih": "2026-12-20",
    "kaynak": "Resmî Gazete",
    "tur": "personel",
    "kurum": "İstanbul İli Kadıköy Belediye Başkanlığı",
-   "baslik": "Zabıta Memuru Alım İlanı",
+   "baslik": "31 Zabıta Memuru Alacak",
    "ozet": "İstanbul İli Kadıköy Belediye Başkanlığından: İLK DEFA ATANMAK ÜZERE ZABITA MEMURU ALIM İLANI İstanbul ili Kadıköy Belediye Başkanlığı bünyesinde, 657 sayılı Devlet Memurları Kanununa tabi olarak istihdam edilmek üzere; Belediye Zabıta Yönetmeliği hükümlerine göre aşağıda unvanı, sınıfı, derecesi, a",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4-2.pdf",
    "kontrol_edildi": false,
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "bas": "2027-03-15",
+   "bit": "2027-03-19"
   },
   {
    "tarih": "2026-12-20",
    "kaynak": "Resmî Gazete",
    "tur": "akademik",
    "kurum": "Zonguldak Bülent Ecevit Üniversitesi Rektörlüğü",
-   "baslik": "Akademik personel ilanı",
+   "baslik": "95 Öğretim Üyesi Alacak",
    "ozet": "Zonguldak Bülent Ecevit Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Aşağıda Anabilim Dalı itibariyle ünvan ve atanma şartları belirtilen, Üniversitemiz Fakülte, Yüksekokul ve Meslek Yüksekokullarında açık bulunan kadrolara 2547 sayılı Yükseköğretim Kanunu'nun ilgili maddelerine göre öğreti",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4-3.pdf",
+   "kontrol_edildi": false,
+   "bas": "2026-12-20",
+   "bit": "2027-01-04",
+   "ozel_baslik": true
+  },
+  {
+   "tarih": "2026-12-19",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Necmettin Erbakan Üniversitesi",
+   "baslik": "Araştırma Görevlisi Kadrosu İlan İptali",
+   "ozel_baslik": true,
+   "bas": "2026-12-19",
+   "bit": "2027-01-04",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
    "kontrol_edildi": false
   },
   {
@@ -890,43 +1261,52 @@
    "kaynak": "Resmî Gazete",
    "tur": "personel",
    "kurum": "Konya Büyükşehir Belediye Başkanlığı",
-   "baslik": "Memur Alım İlanı",
+   "baslik": "146 Memur Alacak",
    "ozet": "Konya Büyükşehir Belediye Başkanlığından: İLK DEFA ATANMAK ÜZERE MEMUR ALIM İLANI Konya Büyükşehir Belediye Başkanlığı bünyesinde, 657 sayılı Devlet Memurları Kanununa tabi olarak istihdam edilmek üzere; Mahalli İdarelere İlk Defa Atanacaklara Dair Sınav ve Atama Yönetmeliği hükümlerine göre aşağıda",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-12.pdf",
    "kontrol_edildi": false,
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "bas": "2027-02-09",
+   "bit": "2027-02-11"
   },
   {
    "tarih": "2026-12-19",
    "kaynak": "Resmî Gazete",
    "tur": "personel",
    "kurum": "Afyonkarahisar İli Emirdağ Belediye Başkanlığı",
-   "baslik": "Sözleşmeli Personel Alım İlanı",
+   "baslik": "2 Sözleşmeli Personel Alacak",
    "ozet": "Afyonkarahisar İli Emirdağ Belediye Başkanlığından: İLK DEFA ATANMAK ÜZERE SÖZLEŞMELİ PERSONEL ALIM İLANI Afyonkarahisar ili Emirdağ Belediye Başkanlığı bünyesinde, 5393 sayılı Belediye Kanununun 49 uncu maddesi ile Mahalli İdarelere İlk Defa Atanacaklara Dair Sınav ve Atama Yönetmeliği hükümlerine ",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-11.pdf",
    "kontrol_edildi": false,
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "bas": "2027-01-20",
+   "bit": "2027-01-22"
   },
   {
    "tarih": "2026-12-18",
    "kaynak": "Resmî Gazete",
    "tur": "akademik",
    "kurum": "İzmir Yüksek Teknoloji Enstitüsü Rektörlüğü",
-   "baslik": "Akademik personel ilanı",
+   "baslik": "6 Öğretim Üyesi Alacak",
    "ozet": "İzmir Yüksek Teknoloji Enstitüsü Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Aşağıda anabilim dalı itibariyle ünvan ve şartları belirtilen, Enstitümüz birimlerinde açık bulunan kadrolara 2547 sayılı Yükseköğretim Kanunu’nun, 12/06/2018 tarihli Resmî Gazete’de yayımlanan \"Öğretim Üyeliğine Yükseltilme v",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-2.pdf",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-18",
+   "bit": "2027-01-01",
+   "ozel_baslik": true
   },
   {
    "tarih": "2026-12-18",
    "kaynak": "Resmî Gazete",
    "tur": "personel",
    "kurum": "Mersin Büyükşehir Belediye Başkanlığı",
-   "baslik": "40 Zabıta Memuru Alım İlanı",
+   "baslik": "İptal İlanı",
    "ozet": "Mersin Büyükşehir Belediye Başkanlığından: İLK DEFA ATANMAK ÜZERE İTFAİYE ERİ ALIM İLANI Mersin Büyükşehir Belediye Başkanlığı bünyesinde 657 sayılı Devlet Memurları Kanununa tabi olarak istihdam edilmek üzere; Belediye İtfaiye Yönetmeliği hükümlerine göre aşağıda unvanı, sınıfı, derecesi, adedi, ni",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-8.pdf",
    "kontrol_edildi": false,
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "bas": "2026-12-22",
+   "bit": "2026-12-29"
   },
   {
    "tarih": "2026-12-18",
@@ -943,21 +1323,52 @@
    "kaynak": "Resmî Gazete",
    "tur": "personel",
    "kurum": "Hazine ve Maliye Bakanlığı Teftiş Başkanlığı",
-   "baslik": "Teftiş Başkanlığı Müfettiş Yardımcılığı Giriş Sınavı",
+   "baslik": "6 Hazine ve Maliye Müfettiş Yardımcısı Alacak (Teftiş)",
    "ozet": "Hazine ve Maliye Bakanlığı Teftiş Başkanlığından: HAZİNE VE MALİYE MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI 1. SINAVA İLİŞKİN BİLGİLER Hazine ve Maliye Bakanlığı Teftiş Başkanlığında istihdam edilmek üzere 6 (altı) Hazine ve Maliye Müfettiş Yardımcısı alımı amacıyla giriş sınavı yapılacaktır. Giriş ",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-1.pdf",
    "kontrol_edildi": false,
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "bas": "2027-01-04",
+   "bit": "2027-01-15"
+  },
+  {
+   "tarih": "2026-12-18",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Gaziantep Üniversitesi",
+   "baslik": "40 Öğretim Üyesi Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-18",
+   "bit": "2027-01-04",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-18",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Erzincan Binali Yıldırım Üniversitesi",
+   "baslik": "18 Öğretim Üyesi Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-18",
+   "bit": "2027-01-04",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
   },
   {
    "tarih": "2026-12-18",
    "kaynak": "Resmî Gazete",
    "tur": "akademik",
    "kurum": "Bursa Teknik Üniversitesi Rektörlüğü",
-   "baslik": "Akademik personel ilanı",
+   "baslik": "1 Öğretim Üyesi Alacak",
    "ozet": "Bursa Teknik Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 657 sayılı Devlet Memurları Kanunu’nun 48. maddesi, 2547 ve 2914 sayılı Kanun ve bu Kanunlara dayalı olarak çıkarılan ilgili yönetmelik hükümleri ile“Bursa Teknik Üniversitesi Öğretim Ü",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-11.pdf",
-   "kontrol_edildi": false
+   "kontrol_edildi": false,
+   "bas": "2026-12-18",
+   "bit": "2027-01-01",
+   "ozel_baslik": true
   },
   {
    "tarih": "2026-12-18",
@@ -974,11 +1385,13 @@
    "kaynak": "Resmî Gazete",
    "tur": "personel",
    "kurum": "Adıyaman Belediye Başkanlığı",
-   "baslik": "Memur Alım İlanı",
+   "baslik": "3 Mimar Alacak",
    "ozet": "Adıyaman Belediye Başkanlığından: İLK DEFA ATANMAK ÜZERE MEMUR ALIM İLANI Adıyaman Belediye Başkanlığı bünyesinde, 657 sayılı Devlet Memurları Kanununa tabi olarak istihdam edilmek üzere; Mahalli İdarelere İlk Defa Atanacaklara Dair Sınav ve Atama Yönetmeliği hükümlerine göre aşağıda unvanı, sınıfı,",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-4.pdf",
    "kontrol_edildi": false,
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "bas": "2027-01-25",
+   "bit": "2027-01-27"
   },
   {
    "tarih": "2026-12-17",
@@ -995,20 +1408,51 @@
    "kaynak": "Resmî Gazete",
    "tur": "personel",
    "kurum": "Sağlık Bakanlığı Sağlık Bilgi Sistemleri Genel Müdürlüğü",
-   "baslik": "Sözleşmeli Bilişim Personeli Alım İlanı",
+   "baslik": "9 Sözleşmeli Bilişim Personeli Alacak",
    "ozet": "Sağlık Bakanlığı Sağlık Bilgi Sistemleri Genel Müdürlüğünden: SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIM İLANI Sağlık Bilgi Sistemleri Genel Müdürlüğü emrinde istihdam edilmek üzere 375 sayılı Kanun Hükmünde Kararnamenin Ek 6’ncı maddesi ile 31/12/2008 tarihli ve 27097 sayılı Resmi Gazete'de yayımlanan Kamu ",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-4.pdf",
    "kontrol_edildi": false,
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "bas": "2026-12-17",
+   "bit": "2027-01-04"
   },
   {
    "tarih": "2026-12-17",
    "kaynak": "Resmî Gazete",
    "tur": "akademik",
    "kurum": "Samsun Üniversitesi Rektörlüğü",
-   "baslik": "Akademik personel ilanı",
+   "baslik": "8 Öğretim Üyesi Alacak",
    "ozet": "Samsun Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemiz akademik birimlerine 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesi, 2547 sayılı Yükseköğretim Kanunu ve bu kanuna dayalı olarak çıkartılan ilgili Yönetmelik ile Samsun Üniversitesi Akademik Yükseltme ve Atama Ölçütle",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-11.pdf",
+   "kontrol_edildi": false,
+   "bas": "2026-12-17",
+   "bit": "2026-12-31",
+   "ozel_baslik": true
+  },
+  {
+   "tarih": "2026-12-17",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Samsun Üniversitesi",
+   "baslik": "2 Araştırma Görevlisi Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-17",
+   "bit": "2026-12-31",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-17",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Pamukkale Üniversitesi",
+   "baslik": "24 Sözleşmeli Personel Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-17",
+   "bit": "2026-12-24",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
    "kontrol_edildi": false
   },
   {
@@ -1020,7 +1464,425 @@
    "ozet": "Hazine ve Maliye Bakanlığı Vergi Denetim Kurulu Başkanlığından: VERGİ MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI 1- SINAVA İLİŞKİN BİLGİLER: - Sınavı Açan Birim: Hazine ve Maliye Bakanlığı Vergi Denetim Kurulu Başkanlığı - Atama Yapılacak Kadro Ünvanı ve Sayısı: Vergi Müfettiş Yardımcısı, 100 (yüz). (",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-3.pdf",
    "kontrol_edildi": false,
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "bas": "2027-03-01",
+   "bit": "2027-03-12"
+  },
+  {
+   "tarih": "2026-12-17",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Ege Üniversitesi",
+   "baslik": "273 Sözleşmeli Personel Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-17",
+   "bit": "2026-12-24",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-17",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+   "baslik": "8 Sözleşmeli Bilişim Personeli Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-17",
+   "bit": "2026-12-27",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-17",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Ankara Yıldırım Beyazıt Üniversitesi",
+   "baslik": "15 Sözleşmeli Personel Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-17",
+   "bit": "2026-12-24",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-16",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi",
+   "baslik": "1 Öğretim Elemanı Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-16",
+   "bit": "2026-12-30",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-16",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Ondokuz Mayıs Üniversitesi",
+   "baslik": "Öğretim Görevlisi İlanı İptali",
+   "ozel_baslik": true,
+   "bas": "2026-12-16",
+   "bit": "2026-12-26",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-16",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Mersin Büyükşehir Belediye Başkanlığı",
+   "baslik": "40 İtfaiye Eri Alacak",
+   "ozel_baslik": true,
+   "bas": "2027-02-15",
+   "bit": "2027-02-19",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-16",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Boğaziçi Üniversitesi",
+   "baslik": "2 Öğretim Elemanı Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-16",
+   "bit": "2026-12-30",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-16",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Bolu Abant İzzet Baysal Üniversitesi",
+   "baslik": "64 Öğretim Üyesi Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-16",
+   "bit": "2026-12-30",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-15",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Orta Doğu Teknik Üniversitesi",
+   "baslik": "30 Araştırma Görevlisi Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-15",
+   "bit": "2026-12-29",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-15",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Orta Doğu Teknik Üniversitesi",
+   "baslik": "5 Uygulamalı Birim Öğretim Elemanı Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-15",
+   "bit": "2026-12-29",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-15",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Orta Doğu Teknik Üniversitesi",
+   "baslik": "4 Öğretim Üyesi Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-15",
+   "bit": "2026-12-29",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-15",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Giresun Üniversitesi",
+   "baslik": "16 Öğretim Üyesi Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-15",
+   "bit": "2026-12-29",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-14",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Şırnak Üniversitesi",
+   "baslik": "6 Öğretim Üyesi Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-14",
+   "bit": "2026-12-28",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-14",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Süleyman Demirel Üniversitesi",
+   "baslik": "6 Öğretim Üyesi Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-14",
+   "bit": "2026-12-28",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-14",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Süleyman Demirel Üniversitesi",
+   "baslik": "7 Öğretim Elemanı Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-14",
+   "bit": "2026-12-28",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-14",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Milli Savunma Bakanlığı",
+   "baslik": "Hava Kuvvetleri 2026 Pilot Sınıfı Muvazzaf Subay Adayı Temini",
+   "ozel_baslik": true,
+   "bas": "2026-12-14",
+   "bit": "2026-12-28",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-14",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Kafkas Üniversitesi",
+   "baslik": "24 Öğretim Elemanı Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-14",
+   "bit": "2026-12-28",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-14",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Balıkesir Üniversitesi",
+   "baslik": "5 Öğretim Üyesi Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-14",
+   "bit": "2026-12-28",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-12",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "İçişleri Bakanlığı",
+   "baslik": "Süre Uzatım İlanı",
+   "ozel_baslik": true,
+   "bas": "2026-12-14",
+   "bit": "2026-12-24",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-12",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Kırklareli Üniversitesi",
+   "baslik": "25 Öğretim Elemanı Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-12",
+   "bit": "2026-12-26",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-12",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Aydın Adnan Menderes Üniversitesi",
+   "baslik": "Araştırma Görevlisi İlanı İptali",
+   "ozel_baslik": true,
+   "bas": "2026-12-12",
+   "bit": "2026-12-26",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-11",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Hazine ve Maliye Bakanlığı",
+   "baslik": "10 Stajyer Muhasebat Kontrolörü Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-28",
+   "bit": "2027-01-08",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-11",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Boğaziçi Üniversitesi",
+   "baslik": "5 Öğretim Üyesi Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-11",
+   "bit": "2026-12-25",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-10",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Sinop Üniversitesi",
+   "baslik": "7 Öğretim Üyesi Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-10",
+   "bit": "2026-12-24",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-10",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Sinop Üniversitesi",
+   "baslik": "7 Öğretim Elemanı Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-10",
+   "bit": "2026-12-24",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-10",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Ankara Hacı Bayram Veli Üniversitesi",
+   "baslik": "İptal İlanı",
+   "ozel_baslik": true,
+   "bas": "2026-12-10",
+   "bit": "2026-12-24",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-10",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Alanya Alaaddin Keykubat Üniversitesi",
+   "baslik": "16 Öğretim Üyesi Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-10",
+   "bit": "2026-12-24",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-10",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Alanya Alaaddin Keykubat Üniversitesi",
+   "baslik": "3 Öğretim Elemanı Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-10",
+   "bit": "2026-12-24",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-09",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Milli Savunma Bakanlığı",
+   "baslik": "Kara Kuvvetleri 2026/5 Uzman Erbaş Temini",
+   "ozel_baslik": true,
+   "bas": "2026-12-09",
+   "bit": "2026-12-29",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-09",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Milli Savunma Bakanlığı",
+   "baslik": "Kara Kuvvetleri 2026/3 Sözleşmeli Er Temini",
+   "ozel_baslik": true,
+   "bas": "2026-12-09",
+   "bit": "2026-12-29",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-07",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Tarım ve Orman Bakanlığı",
+   "baslik": "24 Tarım ve Orman Uzman Yardımcısı Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-14",
+   "bit": "2026-12-31",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-11-17",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Mudurnu Belediye Başkanlığı",
+   "baslik": "1 Sözleşmeli Personel Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-14",
+   "bit": "2026-12-25",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
   }
  ]
 }
