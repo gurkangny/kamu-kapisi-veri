@@ -2,11 +2,12 @@
 uygulama boş bırakılanı uygun saymaz. Çıktı alanları:
  b: ilanda aranan bölümler {ad: alıntı}   g: 'herhangi bir ... mezunu' kabul eden düzeyler {düzey: alıntı}
  f: İİBF/siyasal fakülte alıntısı          bk: bölüm mü belli olmayan genel sözcükler
+ ek: o bölümün satırında geçen özel şartlar ('zi': yalnızca zabıta/itfaiye)   m: ÖSYM yerleştirmesi   dis: şart metinde yok
  l: bölüm yazmadan 'lise/lisans mezunu' geçiyor (belirsiz)
  k: KPSS {tür: [en düşük, en yüksek taban]}                      o: ilanda geçen özel şartlar   e: ehliyet sınıfları   c: yalnızca bu cinsiyet   dg: doğum tarihi aralığı
  y: [yaş, 'doldurmamis'|'gun', herkes_için_mi]"""
 import json, os, re
-SURUM = 4
+SURUM = 7
 _CEV = str.maketrans('çğışöüâîû', 'cgisouaiu')
 def nor(s): return s.replace('İ', 'i').replace('I', 'ı').lower().translate(_CEV)
 def _kat():
@@ -16,7 +17,7 @@ def _kat():
     return dict(sorted(d.items(), key=lambda x: -len(x[0])))
 KAT = _kat()
 _RE = re.compile(r'\b(' + '|'.join(re.escape(k).replace(r'\ ', r'[\s\-/,]*\s?') for k in KAT) + r')(?=\b|l[ie]g|y[ei]|n[ie])')
-GENIS = {'Diğer', 'Personel', 'Eğitim', 'Tarih', 'Dil Bilgisi', 'Sosyal Güvenlik', 'İletişim', 'Güvenlik', 'Motor', 'Fotoğraf', 'Edebiyat', 'Çevre', 'Endüstri', 'Makine', 'Haberleşme', 'Bilgisayar', 'Yönetim', 'Sağlık'}  # metinde bölüm dışında da geçen sözcükler: tek başına karar verdirmez
+GENIS = {'Diğer', 'Personel', 'Eğitim', 'Tarih', 'Dil Bilgisi', 'Sosyal Güvenlik', 'İletişim', 'Güvenlik', 'Motor', 'Fotoğraf', 'Edebiyat', 'Çevre', 'Endüstri', 'Makine', 'Haberleşme', 'Bilgisayar', 'Yönetim', 'Sağlık', 'Elektronik', 'Enerji', 'Finans', 'Muhasebe', 'Sanat', 'Sosyal', 'Toprak', 'Tarım', 'Medya ve İletişim', 'Sosyal Politika', 'Çevre Koruma'}  # metinde bölüm dışında da geçen sözcükler: tek başına karar verdirmez
 SAY = r'(?<![p\d])(\d{2})(?:[.,]\d+)?\s*(?:\([^)]{0,20}\)\s*)?'
 
 OZEL = {   # ilanın bir yerinde istenen özel şartlar
@@ -34,28 +35,38 @@ def cikar(ham, baslik=''):
     if len(re.findall(r'[a-z]{3,}', n)) < 80: return {'v': SURUM, 'bos': 1}
     al = lambda a, b, p=60, q=60: t[max(0, a - p):b + q].strip()
     s = {'v': SURUM, 'b': {}, 'g': {}, 'k': {}}
-    for m in _RE.finditer(n):
+    YER = []
+    HEP = list(_RE.finditer(n))
+    for i, m in enumerate(HEP):
         sonra = n[m.end():m.end() + 420]
-        if not re.search(r'mezun|bolum|program|lisans|dalin', sonra): continue
-        if len(m[0].split()) == 1 and not re.search(r'bolum|program|mezun|fakulte|lisans', n[max(0, m.start() - 160):m.start()] + sonra[:160]): continue
+        # yan yana sayilan bolum adlari (tablo) ya da ardindan 'mezun/bolum/program' gecen adlar
+        liste = sum(1 for q in HEP[max(0, i - 3):i + 4] if q is not m and abs(q.start() - m.start()) < 130) >= 2
+        if not liste and not re.search(r'mezun|bolum|program|lisans|dalin', sonra): continue
+        if re.match(r'\S*\s+(?:kural|mevzuat|kanun|tedbir|onlem|egitim|belge|uzman|hizmet|konu|yonetmelik|sertifika)', sonra): continue
+        if not liste and len(m[0].split()) == 1 and not re.search(r'bolum|program|mezun|fakulte|lisans', n[max(0, m.start() - 160):m.start()] + sonra[:160]): continue
         if re.match(r'\s*(fakulte|bakan|mudurlu|baskanl|daire|kurul)', sonra): continue
         k = ' '.join(re.sub(r'[^a-z0-9 ]', ' ', m[1]).split())
         ad = KAT.get(k) or next((v for q, v in KAT.items() if q.replace(' ', '') == k.replace(' ', '')), None)
+        if ad == 'Kamu Yönetimi' and re.search(r'siyaset (?:\S+ ){0,2}bilimi ve $', n[max(0, m.start() - 40):m.start()]): ad = 'Siyaset Bilimi ve Kamu Yönetimi'
         if ad in GENIS:
             if ad != 'Diğer' and ad not in s.setdefault('bk', []): s['bk'].append(ad)
-        elif ad and ad not in s['b'] and len(s['b']) < 120: s['b'][ad] = al(m.start(), m.end(), 40, 50)
+        elif ad:
+            if ad not in s['b'] and len(s['b']) < 120: s['b'][ad] = al(m.start(), m.end(), 40, 50)
+            if ad in s['b']: YER.append(('b', ad, m.start(), m.end()))
     DZ = {'onlisans': r'on ?lisans', 'lisans': r'(?<!on )(?<!yuksek )\blisans', 'ortaogretim': r'(?:lise|ortaogretim|meslek lise)'}
     for d, r in DZ.items():
         m = re.search(r'herhangi bir\s+(?:\S+\s+){0,3}?' + r + r'\S*(?:\s+\S+){0,5}?\s+mezun', n) or (
             re.search(r'(?:on ?lisans)\S* (?:duzeyinde egitim veren \S+ )?herhangi bir (?:bolum|program)\S*', n) if d == 'onlisans' else
             re.search(r'(?<!on )(?<!yuksek )\blisans (?:duzeyinde egitim veren \S+ )?(?:programlarinin )?herhangi bir (?:bolum|program)\S*', n) if d == 'lisans' else
             re.search(r'(?:lise|ortaogretim)\S*[^.]{0,60}herhangi bir (?:alan|bolum)\S*', n))
-        if m: s['g'][d] = al(m.start(), m.end(), 20, 60)
+        if not m and d == 'onlisans': m = re.search(r'herhangi bir on ?lisans (?:program|bolum)\S*', n)
+        if not m and d == 'lisans': m = re.search(r'(?<!on )lisans duzeyinde egitim veren bolumlerinden mezun', n)
+        if m: s['g'][d] = al(m.start(), m.end(), 20, 60); YER.append(('g', d, m.start(), m.end()))
     m = re.search(r'(?:iktisadi ve idari bilimler|siyasal bilgiler)[^.;]{0,160}?fakulte', n)
-    if m: s['f'] = al(m.start(), m.end(), 60, 80)
+    if m: s['f'] = al(m.start(), m.end(), 60, 80); YER.append(('f', '', m.start(), m.end()))
     m = re.search(r'\b(?:lise|ortaogretim|ilkokul|ilkogretim|lisans)(?: veya dengi okul\S*)? mezunu|okuryazar', n)
     if m: s['l'] = al(m.start(), m.end())
-    genel = re.search(r'kpss[^.]{0,200}?(?:en az|asgari)\s*' + SAY, n)
+    genel = re.search(r'kpss[^.]{0,200}?(?:en az|asgari)\s*' + SAY, n) or re.search(r'puan tur\w* (?:\S+ ){0,3}?(?:en az|asgari)\s*' + SAY, n)
     for m in re.finditer(r'(?:kpss|\b)[\s/(\-]*p\s?-?(\d{1,3})\b', n):
         p = int(m[1])
         if not 1 <= p <= 120: continue
@@ -66,21 +77,40 @@ def cikar(ham, baslik=''):
         e = s['k'].get('P%d' % p)   # [en düşük, en yüksek] taban: kadrolar arasında değişebilir
         s['k']['P%d' % p] = [v, v] if not e or not e[0] else [min(e[0], v), max(e[1], v)] if v else e
     if 'kpss puani aranmaksizin' in n: s['ks'] = 1
-    ys = [(int(m[1]), 'gun' if 'gun' in m[0] else 'doldurmamis', m.start()) for m in re.finditer(r'(\d{2})\s*(?:\([^)]{0,20}\)\s*)?yasin\w*\s+(?:gun almamis|doldurmamis)', n)]
+    ny = n
+    for a, b in (('otuz bes', '35'), ('otuz alti', '36'), ('otuz', '30'), ('kirk bes', '45'), ('kirk', '40')): ny = re.sub(r'\b%s\b(?= (?:\(\d\d\) )?yas)' % a, b, ny)
+    ys = [(int(m[1]), 'gun' if 'gun' in m[0] else 'doldurmamis', m.start()) for m in re.finditer(r'(\d{2})\s*(?:\([^)]{0,20}\)\s*)?yasin\w*\s+(?:gun almamis|doldurmamis|bitirmemis)', ny)]
     if ys:
         ust = max(ys)
-        kad = re.search(r'zabita|itfaiye|mufettis|uzman yardimci|uzmani yardimci|kontrolor|denetmen|denetci|komiser', nor(baslik))
-        once = n[max(0, ust[2] - 1800):ust[2]]
+        kad = re.search(r'zabita|itfaiye|mufettis|uzman yardimci|uzmani yardimci|kontrolor|denetmen|denetci|komiser|uzman erbas|sozlesmeli er|subay|astsubay', nor(baslik))
+        once = ny[max(0, ust[2] - 1800):ust[2]]
+        yakin = ny[max(0, ust[2] - 600):ust[2] + 600]
         gnl = max(once.rfind('genel sart'), once.rfind('genel kosul'), once.rfind('basvuru sartlari'))
         ozl = max(once.rfind('ozel sart'), once.rfind('ozel kosul'))
         s['y'] = [ust[0], ust[1], 1 if kad or gnl > ozl or 'tum unvanlar' in once[-120:] else 0]
+        if not kad and re.search(r'zabita|itfaiye', n) and re.search(r'tartilma|\bboy|kapali mekan|fobi', yakin): s['y'][2] = 0; s['y'].append(1)   # yaş yalnızca zabıta/itfaiye için
     m = re.search(r'(\d\d)[./](\d\d)[./](\d{4})\s*(?:-|–|ile|ila)\s*(\d\d)[./](\d\d)[./](\d{4}) tarihleri arasinda dog', n)
     if m: s['dg'] = ['%s-%s-%s' % (m[3], m[2], m[1]), '%s-%s-%s' % (m[6], m[5], m[4])]
     if 'cinsiyet' in n:   # 'erkek adaylar için askerlik' cümleleri sayılmaz
         er = [m for m in re.finditer(r'\berkek\b', n) if 'asker' not in n[max(0, m.start() - 150):m.end() + 150]]
         ka = re.search(r'\b(?:kadin|bayan|kiz)', n)
-        if er and not ka: s['c'] = 'erkek'
+        if er and not ka and not re.search(r'/ ?erkek|erkek ?/|erkek ve', n): s['c'] = 'erkek'
         elif ka and 'erkek' not in n: s['c'] = 'kadin'
+    elif re.search(r'\berkek olmak', n) and not re.search(r'\b(?:kadin|bayan|kiz)\b', n): s['c'] = 'erkek'
+    if not s.get('y') and not s.get('dg') and not re.search(r'zabita|itfaiye', n):
+        m = re.search(r'(\d\d)[./](\d\d)[./](\d{4}) tarihinde (?:ve|veya) (?:bu tarihten|daha) sonra\w* (?:tarihlerde )?dog', n)
+        if m: s['dg'] = ['%s-%s-%s' % (m[3], m[2], m[1]), '9999-12-31']
+    if re.search(r'osym tarafindan (?:merkezi )?yerlestirme|merkezi yerlestirme', n) and not s['b'] and not s['g'] and not s.get('f'): s['m'] = 1
+    if len(n) < 3500 and not s['b'] and not s['g'] and not s.get('f') and not s['k']: s['dis'] = 1
+    # her bolum/duzey icin: yanindaki satirda gecen ozel sartlar ve yalnizca zabita/itfaiye kadrosu mu
+    son = {}
+    for tip, ad, a, b in YER:
+        w = n[max(0, a - 110):b + 270]
+        ek = {q for q in ('guvenlik', 'ehliyet', 'boy', 'sertifika') if re.search(OZEL[q], w)}
+        zi = bool(re.search(r'zabita|itfaiye', w))
+        e = son.get(tip + ad)
+        son[tip + ad] = (ek, zi) if e is None else (e[0] & ek, e[1] and zi)
+    s['ek'] = {q: sorted(v[0]) + (['zi'] if v[1] else []) for q, v in son.items() if v[0] or v[1]}
     s['e'] = sorted(set(re.findall(r'\(?\b([a-e][12]?e?)\)?\s*sinifi surucu', n)))
     s['o'] = [a for a, r in OZEL.items() if re.search(r, n)]
     return {a: b for a, b in s.items() if b or a == 'v'}
