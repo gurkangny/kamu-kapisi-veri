@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-24T19:30Z",
+ "guncelleme": "2026-12-24T19:13Z",
  "hatalar": [],
  "duyurular": [
   {
@@ -73,7 +73,21 @@
    "kontrol_edildi": false,
    "ozel_baslik": true,
    "bas": "2026-12-24",
-   "bit": "2026-12-31"
+   "bit": "2026-12-31",
+   "ilan_no": "2336853"
+  },
+  {
+   "tarih": "2026-12-24",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+   "baslik": "30 Çevre ve Şehircilik Uzmanı Yardımcısı Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-24",
+   "bit": "2026-12-31",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
   },
   {
    "tarih": "2026-12-24",
@@ -147,6 +161,19 @@
   },
   {
    "tarih": "2026-12-24",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Türkiye Su Enstitüsü",
+   "baslik": "1 Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-11-26",
+   "bit": "2026-12-25",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-24",
    "goruldu": true,
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
@@ -215,6 +242,19 @@
   },
   {
    "tarih": "2026-12-24",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "T.C. DEVLET Demiryolları İşletmesi Genel Müdürlüğü",
+   "baslik": "3 Müfettiş Yardımcısı Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-08",
+   "bit": "2027-01-08",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-24",
    "kaynak": "Resmî Gazete",
    "tur": "akademik",
    "kurum": "Siirt Üniversitesi Rektörlüğü",
@@ -249,6 +289,19 @@
    "kontrol_edildi": false,
    "bas": "2026-12-14",
    "bit": "2026-12-25"
+  },
+  {
+   "tarih": "2026-12-24",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Siber Güvenlik Başkanlığı",
+   "baslik": "Sözleşmeli (4/B) Personel Alımı İlanı",
+   "ozel_baslik": true,
+   "bas": "2026-12-14",
+   "bit": "2026-12-25",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
   },
   {
    "tarih": "2026-12-24",
@@ -299,7 +352,8 @@
    "kontrol_edildi": false,
    "ozel_baslik": true,
    "bas": "2026-12-24",
-   "bit": "2027-01-07"
+   "bit": "2027-01-07",
+   "ilan_no": "2336844"
   },
   {
    "tarih": "2026-12-24",
@@ -421,6 +475,45 @@
   },
   {
    "tarih": "2026-12-24",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Milli Savunma Bakanlığı",
+   "baslik": "Hava Kuvvetleri Komutanlığına En Az Dört Yıl Süreli Fakülte Veya Yüksekokul Mezunlarından 2026 Yılı Pilot Sınıfı Muvazzaf Subay Adayı Temini",
+   "ozel_baslik": true,
+   "bas": "2026-12-14",
+   "bit": "2026-12-28",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-24",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Milli Savunma Bakanlığı",
+   "baslik": "Kara Kuvvetleri Komutanlığı 2026 Yılı (2026/5 Dönem) Uzman Erbaş Temini",
+   "ozel_baslik": true,
+   "bas": "2026-12-09",
+   "bit": "2026-12-29",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-24",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Milli Savunma Bakanlığı",
+   "baslik": "Kara Kuvvetleri Komutanlığı 2026 Yılı (2026/3 Dönem) Sözleşmeli Er Temini",
+   "ozel_baslik": true,
+   "bas": "2026-12-09",
+   "bit": "2026-12-29",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-24",
    "goruldu": true,
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
@@ -477,6 +570,19 @@
   },
   {
    "tarih": "2026-12-24",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Kuzey Anadolu Kalkınma Ajansı",
+   "baslik": "4 Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-24",
+   "bit": "2027-01-14",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-24",
    "goruldu": true,
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
@@ -491,6 +597,19 @@
   },
   {
    "tarih": "2026-12-24",
+   "goruldu": true,
+   "kaynak": "ilan.gov.tr",
+   "tur": "personel",
+   "kurum": "Kadıköy Belediyesi",
+   "baslik": "Kadıköy Belediye Başkanlığı Zabıta Memur Alım İlanı",
+   "ozel_baslik": true,
+   "ozet": "",
+   "url": "https://www.ilan.gov.tr/ilan/2332389/ilan",
+   "ilan_no": "2332389",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-24",
    "kaynak": "kamuilan (SBB)",
    "tur": "akademik",
    "kurum": "Iğdır Üniversitesi",
@@ -498,6 +617,19 @@
    "ozel_baslik": true,
    "bas": "2026-12-24",
    "bit": "2027-01-08",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-24",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Hazine ve Maliye Bakanlığı",
+   "baslik": "6 Hazine ve Maliye Müfettiş Yardımcısı Alacaktır",
+   "ozel_baslik": true,
+   "bas": "2027-01-04",
+   "bit": "2027-01-15",
    "ozet": "",
    "url": "https://kamuilan.sbb.gov.tr/",
    "kontrol_edildi": false
@@ -607,6 +739,19 @@
    "ozel_baslik": true,
    "ozet": "",
    "url": "https://www.ilan.gov.tr/ilan/2274512/ilan",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-24",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Emniyet Genel Müdürlüğü",
+   "baslik": "75 Komiser Yardımcısı Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-23",
+   "bit": "2026-12-28",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
    "kontrol_edildi": false
   },
   {
@@ -806,6 +951,32 @@
    "bit": "2026-12-29"
   },
   {
+   "tarih": "2026-12-24",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Adalet Bakanlığı",
+   "baslik": "18 Sözleşmeli Mühendis Alınacaktır.",
+   "ozel_baslik": true,
+   "bas": "2026-12-15",
+   "bit": "2026-12-29",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-24",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Adalet Bakanlığı",
+   "baslik": "22 Sözleşmeli Bilişim Personeli Alınacaktır.",
+   "ozel_baslik": true,
+   "bas": "2026-12-15",
+   "bit": "2026-12-29",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kontrol_edildi": false
+  },
+  {
    "tarih": "2026-12-23",
    "kaynak": "kamuilan (SBB)",
    "tur": "personel",
@@ -940,7 +1111,8 @@
    "kontrol_edildi": false,
    "ozel_baslik": true,
    "bas": "2026-12-23",
-   "bit": "2027-01-06"
+   "bit": "2027-01-06",
+   "ilan_no": "2335309"
   },
   {
    "tarih": "2026-12-22",
@@ -966,7 +1138,8 @@
    "kontrol_edildi": false,
    "ozel_baslik": true,
    "bas": "2026-12-22",
-   "bit": "2026-12-28"
+   "bit": "2026-12-28",
+   "ilan_no": "2333795"
   },
   {
    "tarih": "2026-12-22",
@@ -990,7 +1163,8 @@
    "ozet": "Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğünden: MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI Vakıflar Genel Müdürlüğü Rehberlik ve Teftiş Başkanlığında istihdam edilmek üzere, Genel İdare Hizmetleri sınıfında boş bulunan Müfettiş Yardımcılığı kadrolarına, 657 sayılı Devlet Memurları Kanununun i",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-5.pdf",
    "kontrol_edildi": false,
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "ilan_no": "2333787"
   },
   {
    "tarih": "2026-12-22",
@@ -1176,7 +1350,8 @@
    "kontrol_edildi": false,
    "ozel_baslik": true,
    "bas": "2026-12-21",
-   "bit": "2026-12-25"
+   "bit": "2026-12-25",
+   "ilan_no": "2332288"
   },
   {
    "tarih": "2026-12-21",
@@ -1202,7 +1377,8 @@
    "kontrol_edildi": false,
    "ozel_baslik": true,
    "bas": "2026-12-28",
-   "bit": "2027-01-11"
+   "bit": "2027-01-11",
+   "ilan_no": "2332240"
   },
   {
    "tarih": "2026-12-21",
@@ -1215,7 +1391,8 @@
    "kontrol_edildi": false,
    "ozel_baslik": true,
    "bas": "2026-12-21",
-   "bit": "2027-01-04"
+   "bit": "2027-01-04",
+   "ilan_no": "2332293"
   },
   {
    "tarih": "2026-12-21",
@@ -1280,7 +1457,8 @@
    "kontrol_edildi": false,
    "ozel_baslik": true,
    "bas": "2027-02-09",
-   "bit": "2027-02-11"
+   "bit": "2027-02-11",
+   "ilan_no": "2332225"
   },
   {
    "tarih": "2026-12-19",
@@ -1291,7 +1469,8 @@
    "ozet": "Afyonkarahisar İli Emirdağ Belediye Başkanlığından: İLK DEFA ATANMAK ÜZERE SÖZLEŞMELİ PERSONEL ALIM İLANI Afyonkarahisar ili Emirdağ Belediye Başkanlığı bünyesinde, 5393 sayılı Belediye Kanununun 49 uncu maddesi ile Mahalli İdarelere İlk Defa Atanacaklara Dair Sınav ve Atama Yönetmeliği hükümlerine ",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-11.pdf",
    "kontrol_edildi": false,
-   "ozel_baslik": true
+   "ozel_baslik": true,
+   "ilan_no": "2332197"
   },
   {
    "tarih": "2026-12-18",
@@ -1317,7 +1496,8 @@
    "kontrol_edildi": false,
    "ozel_baslik": true,
    "bas": "2027-02-15",
-   "bit": "2027-02-19"
+   "bit": "2027-02-19",
+   "ilan_no": "2330442"
   },
   {
    "tarih": "2026-12-18",
@@ -1340,7 +1520,8 @@
    "kontrol_edildi": false,
    "ozel_baslik": true,
    "bas": "2027-01-04",
-   "bit": "2027-01-15"
+   "bit": "2027-01-15",
+   "ilan_no": "2330529"
   },
   {
    "tarih": "2026-12-18",
@@ -1402,7 +1583,8 @@
    "kontrol_edildi": false,
    "ozel_baslik": true,
    "bas": "2027-01-25",
-   "bit": "2027-01-27"
+   "bit": "2027-01-27",
+   "ilan_no": "2330446"
   },
   {
    "tarih": "2026-12-17",
@@ -1425,7 +1607,8 @@
    "kontrol_edildi": false,
    "ozel_baslik": true,
    "bas": "2026-12-17",
-   "bit": "2027-01-04"
+   "bit": "2027-01-04",
+   "ilan_no": "2329288"
   },
   {
    "tarih": "2026-12-17",
@@ -1477,7 +1660,8 @@
    "kontrol_edildi": false,
    "ozel_baslik": true,
    "bas": "2027-03-01",
-   "bit": "2027-03-12"
+   "bit": "2027-03-12",
+   "ilan_no": "2329129"
   },
   {
    "tarih": "2026-12-17",
