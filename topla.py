@@ -5,19 +5,25 @@ import datetime, html, json, os, re, subprocess, sys, tempfile, time, urllib.req
 UA = {'User-Agent': 'KamuKapisi/1.0 (+https://github.com/gurkangny/kamu-kapisi-veri)', 'Accept-Language': 'tr'}
 RG = 'https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/%s/%s/'
 BUGUN = (datetime.datetime.utcnow() + datetime.timedelta(hours=3)).date()
-GERIYE, SAKLA = 14, 45
+GERIYE, SAKLA = 8, 45
+BASLA = time.time()
 hatalar = []
 
 def al(u):
-    for d in (1, 2, 3):
+    for d in (1, 2):
         try:
-            return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=40).read()
+            t = time.time()
+            veri = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=20).read()
+            print('ok %.1fs %s' % (time.time() - t, u), flush=True)
+            return veri
         except urllib.error.HTTPError as e:
-            if e.code == 404: return None
+            if e.code == 404:
+                print('yok', u, flush=True); return None
             son = e
         except Exception as e:
             son = e
-        time.sleep(3 * d)
+        print('hata %.1fs %s %s' % (time.time() - t, u, str(son)[:80]), flush=True)
+        time.sleep(2)
     hatalar.append('%s: %s' % (u, str(son)[:120]))
     return None
 
@@ -42,6 +48,7 @@ def pdf_metni(veri):
 def resmi_gazete(islenen):
     yeni = []
     for i in range(GERIYE):
+        if time.time() - BASLA > 420: break
         g = BUGUN - datetime.timedelta(days=i)
         kok = RG % (g.year, '%02d' % g.month)
         for n in (4, 3, 5, 2):
@@ -52,6 +59,7 @@ def resmi_gazete(islenen):
             for m in re.finditer(r'(?is)<a\b[^>]*href="([^"]+\.pdf)"[^>]*>(.*?)</a>', s):
                 u = m[1] if m[1].startswith('http') else kok + m[1]
                 if u in islenen: continue
+                if time.time() - BASLA > 420: break
                 veri = al(u)
                 if not veri: continue
                 metin = pdf_metni(veri)
