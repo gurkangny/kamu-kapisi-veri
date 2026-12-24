@@ -1,25 +1,9 @@
 {
- "infra": {
-  "url": "https://kariyerkapisi.gov.tr/js/Infrastructure.ncmia0gyd4.js",
-  "son_url": "https://kariyerkapisi.gov.tr/js/Infrastructure.ncmia0gyd4.js",
-  "durum": 200,
-  "boyut": 30168,
-  "tur": "text/javascript"
+ "robots": {
+  "url": "https://api.kariyerkapisi.gov.tr/robots.txt",
+  "hata": "URLError(TimeoutError('timed out'))"
  },
- "kk": {
-  "url": "https://kariyerkapisi.gov.tr/isealim",
-  "son_url": "https://kariyerkapisi.gov.tr/isealim",
-  "durum": 200,
-  "boyut": 18907,
-  "tur": "text/html; charset=utf-8"
- },
- "ilan_a": {
-  "hata": "<HTTPError 403: 'Forbidden'>"
- },
- "ilan_b": {
-  "hata": "<HTTPError 403: 'Forbidden'>"
- },
- "ilan_c": {
-  "hata": "<HTTPError 403: 'Forbidden'>"
+ "kkapi": {
+  "hata": "URLError(TimeoutError('timed out'))"
  }
 }
