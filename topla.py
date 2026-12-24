@@ -1,6 +1,6 @@
 """Kamu Kapısı: resmî sitelerden yeni personel ilanlarını toplar ve duyurular.json dosyasını yazar.
 Şartları yorumlamaz; her kayıt 'kontrol_edildi: false' olarak eklenir."""
-import datetime, html, json, os, re, subprocess, sys, tempfile, time, urllib.request, urllib.error
+import datetime, hashlib, html, json, os, re, subprocess, sys, tempfile, time, urllib.request, urllib.error
 
 UA = {'User-Agent': 'KamuKapisi/1.0 (+https://github.com/gurkangny/kamu-kapisi-veri)', 'Accept-Language': 'tr'}
 RG = 'https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/%s/%s/'
@@ -40,10 +40,27 @@ def tur_bul(metin):
     if ALIM.search(m): return 'personel'
     return None
 
+def pdf_satirli(veri):
+    with tempfile.NamedTemporaryFile(suffix='.pdf') as f:
+        f.write(veri); f.flush()
+        return subprocess.run(['pdftotext', '-layout', f.name, '-'], capture_output=True, text=True, timeout=60).stdout
+
 def pdf_metni(veri):
     with tempfile.NamedTemporaryFile(suffix='.pdf') as f:
         f.write(veri); f.flush()
         return ' '.join(subprocess.run(['pdftotext', '-layout', f.name, '-'], capture_output=True, text=True, timeout=60).stdout.split())
+
+def metin_yaz(u, metin):
+    ad = hashlib.sha1(u.encode()).hexdigest()[:12]
+    os.makedirs('metinler', exist_ok=True)
+    open('metinler/%s.txt' % ad, 'w', encoding='utf8').write(metin)
+    return ad
+
+def eksik_metinler(duyurular):
+    for d in duyurular:
+        if d['kaynak'] != 'Resmî Gazete' or d.get('metin') or time.time() - BASLA > 600: continue
+        veri = al(d['url'])
+        if veri: d['metin'] = metin_yaz(d['url'], pdf_satirli(veri))
 
 def resmi_gazete(islenen):
     yeni = []
@@ -97,6 +114,7 @@ def main():
     yeni = resmi_gazete(islenen) + osym(islenen)
     sinir = (BUGUN - datetime.timedelta(days=SAKLA)).isoformat()
     tum = sorted([d for d in eski['duyurular'] + yeni if d['tarih'] >= sinir or d.get('bit', '') >= BUGUN.isoformat()], key=lambda d: (d['tarih'], d['kurum']), reverse=True)
+    eksik_metinler(tum)
     islenen = {k: v for k, v in islenen.items() if v >= sinir}
     if not islenen:
         sys.exit('Hiçbir kaynak okunamadı: ' + '; '.join(hatalar[:5]))
