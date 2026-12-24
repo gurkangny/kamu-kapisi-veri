@@ -289,7 +289,7 @@
                 <div id="uyegiris" class="dropdown p-0 mt-0">
 
 
-                    <a style="background-color: #d0011b; color: #ffffff; display: inline-block; border-radius: 6px; padding-right: 9px; padding-left: 3px; font-size: 12px; font-weight: 600;" href="https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&amp;client_id=887456ea-c32d-446f-8b10-6167e55eaf36&amp;state=05694623D9CD6AF05F64121C90DFE2BD0CF31100C9C5ABF09AD970C43A0DD2AC42D22AB6CC9D5EBD945248BB3D604940E51082714CDD495D5AF24C78CA4E8F17&amp;scope=Kimlik-Dogrula&amp;redirect_uri=https://kariyerkapisi.gov.tr/elogin">
+                    <a style="background-color: #d0011b; color: #ffffff; display: inline-block; border-radius: 6px; padding-right: 9px; padding-left: 3px; font-size: 12px; font-weight: 600;" href="https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&amp;client_id=887456ea-c32d-446f-8b10-6167e55eaf36&amp;state=863F04BF5F3FF663F1DAD2B058D218B735548F774C973A2296608AE93812B2705190699E31B560B8A6766309FF4C12FE8D98D889BA6A01198A72794D8B892E24&amp;scope=Kimlik-Dogrula&amp;redirect_uri=https://kariyerkapisi.gov.tr/elogin">
                         <img style="height: 33px; border-radius: 10px/10px;" src="/img/e-devlet_logo.ba0gcob1dk.png" />e-Devlet ile Giriş
                     </a>
                     <a href="sss" class="btn iframe cboxElement" style="background-color: #033980; color: #fff; font-size: 12px; font-weight: 600; border-radius: 6px; padding: 7px 9px 7px 9px; display: inline-block;">

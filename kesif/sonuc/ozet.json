@@ -1,23 +1,25 @@
 {
- "kkjs": {
-  "url": "https://kariyerkapisi.gov.tr/js/Index/Main.dit3odhcc9.js",
-  "son_url": "https://kariyerkapisi.gov.tr/js/Index/Main.dit3odhcc9.js",
+ "infra": {
+  "url": "https://kariyerkapisi.gov.tr/js/Infrastructure.ncmia0gyd4.js",
+  "son_url": "https://kariyerkapisi.gov.tr/js/Infrastructure.ncmia0gyd4.js",
   "durum": 200,
-  "boyut": 10712,
+  "boyut": 30168,
   "tur": "text/javascript"
  },
- "ilanjs": {
-  "url": "https://www.ilan.gov.tr/main-es2015.cbf38031e623f595be7a.js",
-  "son_url": "https://www.ilan.gov.tr/main-es2015.cbf38031e623f595be7a.js",
+ "kk": {
+  "url": "https://kariyerkapisi.gov.tr/isealim",
+  "son_url": "https://kariyerkapisi.gov.tr/isealim",
   "durum": 200,
-  "boyut": 1607117,
-  "tur": "application/javascript; charset=UTF-8"
+  "boyut": 18907,
+  "tur": "text/html; charset=utf-8"
  },
- "rg4": {
-  "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4.htm",
-  "son_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4.htm",
-  "durum": 200,
-  "boyut": 63056,
-  "tur": "text/html"
+ "ilan_a": {
+  "hata": "<HTTPError 403: 'Forbidden'>"
+ },
+ "ilan_b": {
+  "hata": "<HTTPError 403: 'Forbidden'>"
+ },
+ "ilan_c": {
+  "hata": "<HTTPError 403: 'Forbidden'>"
  }
 }
