@@ -1,0 +1,38 @@
+{
+ "sbb": {
+  "url": "https://kamuilan.sbb.gov.tr/",
+  "hata": "<HTTPError 403: 'Forbidden'>"
+ },
+ "kk": {
+  "url": "https://kariyerkapisi.gov.tr/isealim",
+  "son_url": "https://kariyerkapisi.gov.tr/isealim",
+  "durum": 200,
+  "boyut": 18907,
+  "tur": "text/html; charset=utf-8"
+ },
+ "kk2": {
+  "url": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+  "hata": "URLError(gaierror(-2, 'Name or service not known'))"
+ },
+ "ilangov": {
+  "url": "https://www.ilan.gov.tr/ilan/kategori/8/personel-alimi",
+  "son_url": "https://www.ilan.gov.tr/ilan/kategori/8/personel-alimi",
+  "durum": 200,
+  "boyut": 7966,
+  "tur": "text/html; charset=UTF-8"
+ },
+ "rg": {
+  "url": "https://www.resmigazete.gov.tr/",
+  "son_url": "https://www.resmigazete.gov.tr/",
+  "durum": 200,
+  "boyut": 205347,
+  "tur": "text/html; charset=utf-8"
+ },
+ "osym": {
+  "url": "https://www.osym.gov.tr/",
+  "son_url": "https://www.osym.gov.tr/",
+  "durum": 200,
+  "boyut": 400000,
+  "tur": "text/html; charset=utf-8"
+ }
+}
