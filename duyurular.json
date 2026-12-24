@@ -27,7 +27,7 @@
    "metin": "ef0571acbec6",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Hukuk": "ı taşımak. 2. BAŞVURU ÖZEL ŞARTLARI: 1. Hukuk, Siyasal Bilgiler, İktisat, İşletme, İktisadi ve",
      "İktisat": "L ŞARTLARI: 1. Hukuk, Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri",
@@ -65,7 +65,7 @@
    "kontrol_edildi": false,
    "metin": "eb377f2c0b32",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Psikoloji": "llar Sayısı Enstitü/Birim Anabilim Dalı Psikoloji alanında lisans mezunu olup, Klinik Psikoloji, Uy",
      "Bilgisayar Mühendisliği": "da en az 1 (bir) yıl ders vermiş olmak. Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar ve Öğretim Tekn",
@@ -111,7 +111,7 @@
    "metin": "b980450022e1",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "İşletme": "SI Mühendislik Bölümleri P1, P2,P3 80 1 İşletme, İktisat, İstatistik, Ekonometri, Çalışma Ekonomi",
      "İktisat": "islik Bölümleri P1, P2,P3 80 1 İşletme, İktisat, İstatistik, Ekonometri, Çalışma Ekonomisi ve End",
@@ -129,76 +129,76 @@
     },
     "k": {
      "P1": [
-      80,
+      70,
       80
      ],
      "P2": [
-      80,
+      70,
       80
      ],
      "P3": [
-      80,
+      70,
       80
      ],
      "P12": [
-      80,
+      70,
       80
      ],
      "P13": [
-      80,
+      70,
       80
      ],
      "P14": [
-      80,
+      70,
       80
      ],
      "P19": [
-      80,
+      70,
       80
      ],
      "P24": [
-      80,
+      70,
       80
      ],
      "P25": [
-      80,
+      70,
       80
      ],
      "P26": [
-      80,
+      70,
       80
      ],
      "P29": [
-      80,
+      70,
       80
      ],
      "P34": [
-      80,
+      70,
       80
      ],
      "P39": [
-      80,
+      70,
       80
      ],
      "P15": [
-      80,
-      80
+      70,
+      70
      ],
      "P16": [
-      80,
-      80
+      70,
+      70
      ],
      "P20": [
-      80,
-      80
+      70,
+      70
      ],
      "P21": [
-      80,
-      80
+      70,
+      70
      ],
      "P30": [
-      80,
-      80
+      70,
+      70
      ],
      "P31": [
       70,
@@ -218,7 +218,168 @@
      "deneyim",
      "dil"
     ],
-    "kk": 1
+    "mh": 1,
+    "kk": 1,
+    "kd": [
+     {
+      "ad": "Uzman",
+      "n": 1,
+      "s": {
+       "mh": 1,
+       "b": {
+        "İşletme": "",
+        "İktisat": "",
+        "İstatistik": "",
+        "Ekonometri": "",
+        "Çalışma Ekonomisi ve Endüstri İlişkileri": "",
+        "Hukuk": "",
+        "Maliye": "",
+        "Kamu Yönetimi": "",
+        "Siyaset Bilimi ve Kamu Yönetimi": "",
+        "Uluslararası İlişkiler": "",
+        "Siyaset Bilimi ve Uluslararası İlişkiler": ""
+       },
+       "k": {
+        "P1": [
+         80,
+         80
+        ],
+        "P2": [
+         80,
+         80
+        ],
+        "P3": [
+         80,
+         80
+        ],
+        "P12": [
+         80,
+         80
+        ],
+        "P13": [
+         80,
+         80
+        ],
+        "P14": [
+         80,
+         80
+        ],
+        "P19": [
+         80,
+         80
+        ],
+        "P24": [
+         80,
+         80
+        ],
+        "P25": [
+         80,
+         80
+        ],
+        "P26": [
+         80,
+         80
+        ],
+        "P29": [
+         80,
+         80
+        ],
+        "P34": [
+         80,
+         80
+        ],
+        "P39": [
+         80,
+         80
+        ]
+       },
+       "sr": [
+        {
+         "k": "yds",
+         "a": "Yabancı dil",
+         "t": "YDS en az C düzeyi",
+         "q": "İlanda istenen İngilizce sınav puanın var mı? (YDS en az C düzeyi)"
+        }
+       ]
+      }
+     },
+     {
+      "ad": "Destek Personeli (Büro Görevlisi)",
+      "n": 1,
+      "s": {
+       "b": {
+        "İşletme": "ALAN: İşletme, İktisat, Ekonometri, Maliye, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi. Taban puanı 70",
+        "İktisat": "ALAN: İşletme, İktisat, Ekonometri, Maliye, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi. Taban puanı 70",
+        "Ekonometri": "ALAN: İşletme, İktisat, Ekonometri, Maliye, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi. Taban puanı 70",
+        "Maliye": "ALAN: İşletme, İktisat, Ekonometri, Maliye, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi. Taban puanı 70",
+        "Kamu Yönetimi": "ALAN: İşletme, İktisat, Ekonometri, Maliye, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi. Taban puanı 70",
+        "Siyaset Bilimi ve Kamu Yönetimi": "ALAN: İşletme, İktisat, Ekonometri, Maliye, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi. Taban puanı 70"
+       },
+       "k": {
+        "P1": [
+         70,
+         70
+        ],
+        "P2": [
+         70,
+         70
+        ],
+        "P3": [
+         70,
+         70
+        ],
+        "P14": [
+         70,
+         70
+        ],
+        "P15": [
+         70,
+         70
+        ],
+        "P16": [
+         70,
+         70
+        ],
+        "P19": [
+         70,
+         70
+        ],
+        "P20": [
+         70,
+         70
+        ],
+        "P21": [
+         70,
+         70
+        ],
+        "P24": [
+         70,
+         70
+        ],
+        "P25": [
+         70,
+         70
+        ],
+        "P26": [
+         70,
+         70
+        ],
+        "P29": [
+         70,
+         70
+        ],
+        "P30": [
+         70,
+         70
+        ],
+        "P31": [
+         70,
+         70
+        ]
+       }
+      }
+     }
+    ]
    }
   },
   {
@@ -248,7 +409,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=TNUOvcQ7tt%2bGOLaw7J5OAHH8xYpiu5PH%2bFmERQYFkA6O1knZTIOFbtcMxC0evI1AMXeEN6kuz1JLemwJ0MDKFUMsAE9RggmEPyqyaSsA3cNHJe%2fWqrYPgZ7FjNYUcZnb",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Çevre Mühendisliği": "rına göre dağılımı aşağıdaki gibidir: • Çevre Mühendisliği mezunu 7 (yedi) adet, • İnşaat Mühendisliği mezun",
      "İnşaat Mühendisliği": "re Mühendisliği mezunu 7 (yedi) adet, • İnşaat Mühendisliği mezunu 5 (beş) adet, • Mimarlık mezunu 3 (üç) ade",
@@ -338,7 +499,7 @@
    "metin": "9bf3a53c35d5",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Psikoloji": "Psikolog 2 KPSS P3 (LİSANS) REKTÖRLÜK ●Psikoloji lisans programından mezun olmak. ●Belgelendirmek"
     },
@@ -373,7 +534,7 @@
    "metin": "c8fd10365076",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Mahalli İdareler": "hi, 657 sayılı Devlet Memurları Kanunu, Mahalli İdareler ile İlgili Temel Mevzuat konularında 25’er puan o"
     },
@@ -425,6 +586,7 @@
         "boy",
         "ehliyet"
        ],
+       "c": "erkek",
        "y": [
         30,
         "doldurmamis",
@@ -445,6 +607,7 @@
          70
         ]
        },
+       "c": "kadin",
        "y": [
         30,
         "doldurmamis",
@@ -475,7 +638,7 @@
    "metin": "28ae19f26fd5",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "İstatistik": "sahip olmak Veya c) Medya ve iletişim, istatistik, veri analizi, stratejik yönetim ve planlama alan",
      "Arnavutça": "tecrübesine sahip olmak. Almanca Arapça Arnavutça Boşnakça Bulgarca Danca Felemenkçe Fince Fransızc",
@@ -526,7 +689,7 @@
    "metin": "0e7bccf034a1",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Hukuk": "en az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadî ve",
      "İktisat": "eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadî ve idarî bilimler fakültelerin",
@@ -574,7 +737,7 @@
    "metin": "b76e8960ffa0",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Bilgisayar Mühendisliği": "ilgisayar Mühendisi) 1) Üniversitelerin Bilgisayar Mühendisliği lisans programından mezun olmak. 2) KPSS (P3) pua"
     },
@@ -612,7 +775,7 @@
    "metin": "d3c5c64dae21",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "g": {
      "onlisans": "ğretim Kurumlarının herhangi bir ön lisans programından mezun olup ilk başvuru tarihi itibarıyla geçerlilik süresi dolmam"
     },
@@ -642,105 +805,21 @@
   {
    "tarih": "2026-12-24",
    "goruldu": true,
-   "kaynak": "ilan.gov.tr",
+   "kaynak": "kamuilan (SBB)",
    "tur": "personel",
    "kurum": "Tarım ve Orman Bakanlığı",
    "baslik": "2 Sözleşmeli Gemi Adamı Alacak",
    "ozel_baslik": true,
    "ozet": "",
-   "url": "https://www.ilan.gov.tr/ilan/2316149/ilan",
+   "url": "https://kamuilan.sbb.gov.tr/",
    "kontrol_edildi": false,
    "bas": "2026-12-21",
    "bit": "2026-12-27",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=mK47yxN4ywWhESN6SE%2fz%2f%2bDMjAUY%2fHYVQAYUckENNpJ2hX1euywB6kCYEWdK5TiT213dujPPMjI%2fTD3gu1U7AO16JmFPyX6qUa09ksTSyfkjwf04y2KrA3ID94YB1%2bvT",
    "metin": "81f37baf3dc2",
-   "mk": "ilan",
+   "mk": "pdf",
    "sart": {
-    "v": 14,
-    "b": {
-     "Genel Kültür": "gerçekleştirilecektir. Yazılı sınav; a. Genel kültür ve genel yetenek (yüzde on), b. Bakanlığın yapısı",
-     "Tarım": "gililere yazılı olarak bildirilecektir. TARIM VE ORMAN UZMAN YARDIMCISI NİTELİK TABLOSU SIRA NO",
-     "Ziraat Mühendisliği": "ARIŞMA SINAVI KONULARI (MESLEKİ ALAN) 1 Ziraat Mühendisliği Lisans Programından mezun olmak. 6 KPSS-P3 Botani",
-     "Ekoloji": "amından mezun olmak. 6 KPSS-P3 Botanik, Ekoloji, Zooloji, Toprak Bilimi, Bitki Besleme, Bahçe Bit",
-     "Bahçe Bitkileri": "Zooloji, Toprak Bilimi, Bitki Besleme, Bahçe Bitkileri (Meyvecilik, Sebzecilik, Bağcılık), Tarla Bitkile",
-     "Bağcılık": "ahçe Bitkileri (Meyvecilik, Sebzecilik, Bağcılık), Tarla Bitkileri (Baklagiller, Tahıllar, Endüstr",
-     "Tarla Bitkileri": "eri (Meyvecilik, Sebzecilik, Bağcılık), Tarla Bitkileri (Baklagiller, Tahıllar, Endüstri Bitkileri, Çayır",
-     "Bitki Koruma": "ri Bitkileri, Çayır ve Mera Bitkileri), Bitki Koruma (Bitki Mikolojisi, Bitki Bakteriyolojisi, Bitki V",
-     "Tarım Ekonomisi": "tki Bakteriyolojisi, Bitki Virolojisi), Tarım Ekonomisi, Genel Zootekni, Tarım Makinaları, Tarımsal Yapıl",
-     "Zootekni": "tki Virolojisi), Tarım Ekonomisi, Genel Zootekni, Tarım Makinaları, Tarımsal Yapılar ve Sulama 2 G",
-     "Tarım Makinaları": "jisi), Tarım Ekonomisi, Genel Zootekni, Tarım Makinaları, Tarımsal Yapılar ve Sulama 2 Gıda Mühendisliği L",
-     "Tarımsal Yapılar ve Sulama": "misi, Genel Zootekni, Tarım Makinaları, Tarımsal Yapılar ve Sulama 2 Gıda Mühendisliği Lisans Programından mezun olm",
-     "Gıda Mühendisliği": "akinaları, Tarımsal Yapılar ve Sulama 2 Gıda Mühendisliği Lisans Programından mezun olmak. 2 KPSS-P3 Gıda H",
-     "Gıda Teknolojisi": "olojisi, Gıda Analizleri, Gıda Kimyası, Gıda Teknolojisi, Gıda Kalite Kontrolü, Gıda Muhafaza Teknikleri 3",
-     "Veteriner": "te Kontrolü, Gıda Muhafaza Teknikleri 3 Veteriner Lisans Programından mezun olmak. 6 KPSS-P3 Anatom",
-     "Beslenme": "tekni, Epidemiyoloji, Hayvan Besleme ve Beslenme Hastalıkları, Hayvan Islahı, Et Hijyeni/Muayenesi",
-     "İstatistik": "ojisi, Enfeksiyöz Hayvan Hastalıkları 4 İstatistik Lisans Programından mezun olmak. 4 KPSS-P12 Temel",
-     "Kamu Yönetimi": "tiksel Deney Tasarımı, Zaman Serileri 5 Kamu Yönetimi, İktisat, Maliye, İşletme, Çalışma Ekonomisi ve E",
-     "İktisat": "sarımı, Zaman Serileri 5 Kamu Yönetimi, İktisat, Maliye, İşletme, Çalışma Ekonomisi ve Endüstri İ",
-     "Maliye": "aman Serileri 5 Kamu Yönetimi, İktisat, Maliye, İşletme, Çalışma Ekonomisi ve Endüstri İlişkiler",
-     "İşletme": "ileri 5 Kamu Yönetimi, İktisat, Maliye, İşletme, Çalışma Ekonomisi ve Endüstri İlişkileri, Siyase",
-     "Çalışma Ekonomisi ve Endüstri İlişkileri": "amu Yönetimi, İktisat, Maliye, İşletme, Çalışma Ekonomisi ve Endüstri İlişkileri, Siyaset Bilimi ve Kamu Yönetimi Lisans Programla",
-     "Siyaset Bilimi ve Kamu Yönetimi": "lışma Ekonomisi ve Endüstri İlişkileri, Siyaset Bilimi ve Kamu Yönetimi Lisans Programlarının birinden mezun olmak. 3 KPS",
-     "Muhasebe": "sadı ve Güncel İktisadi Sorunlar, Genel Muhasebe, Mali Tablolar Analizi 6 Matematik Lisans Program",
-     "Matematik": "Genel Muhasebe, Mali Tablolar Analizi 6 Matematik Lisans Programından mezun olmak. 1 KPSS-P1 Difera",
-     "Bilgisayar Mühendisliği": "Olasılık Hesapları, Analitik Geometri 7 Bilgisayar Mühendisliği Lisans Programından mezun olmak. 2 KPSS-P3 Veri T",
-     "Yazılım Mühendisliği": "ar Ağları, İnternet ve Bilgi Güvenliği, Yazılım Mühendisliği, Yapısal Programlama ve Nesne Tabanlı Programlama",
-     "Yazılım Geliştirme": "maları, Yazılım Test Süreçleri, Güvenli Yazılım Geliştirme, İş ve Sistem Analizi İletişim Bilgileri Tarım ve"
-    },
-    "k": {
-     "P3": [
-      70,
-      70
-     ],
-     "P12": [
-      70,
-      70
-     ],
-     "P14": [
-      70,
-      70
-     ],
-     "P19": [
-      70,
-      70
-     ],
-     "P24": [
-      70,
-      70
-     ],
-     "P29": [
-      70,
-      70
-     ],
-     "P39": [
-      70,
-      70
-     ],
-     "P1": [
-      70,
-      70
-     ]
-    },
-    "bk": [
-     "Tarım",
-     "İngilizce",
-     "Yabancı Dil",
-     "Elektronik",
-     "Eğitim",
-     "Personel",
-     "Toprak",
-     "Endüstri",
-     "Bilgisayar",
-     "İletişim"
-    ],
-    "y": [
-     35,
-     "doldurmamis",
-     1
-    ],
-    "o": [
-     "dil"
-    ],
+    "v": 19,
     "kk": 1
    }
   },
@@ -761,7 +840,7 @@
    "metin": "3b9662ab38b2",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Elektrik-Elektronik Teknolojisi": "6) Tren Teşkil İşçisi 2 MYO PROGRAMLARI Elektrik Elektronik Teknolojisi Elektrik Elektronik Makine Mekatronik Otomotiv Te",
      "Elektrik-Elektronik": "RAMLARI Elektrik Elektronik Teknolojisi Elektrik Elektronik Makine Mekatronik Otomotiv Teknolojisi Metalurji",
@@ -795,7 +874,8 @@
      31,
      "gun",
      0
-    ]
+    ],
+    "isk": 1
    }
   },
   {
@@ -815,7 +895,7 @@
    "metin": "2ca043790290",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Hukuk": "e daha sonraki tarihlerde doğanlar), 3) Hukuk, Siyasal, İktisat, İşletme, İktisadi ve İdari Bil",
      "İktisat": "arihlerde doğanlar), 3) Hukuk, Siyasal, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri",
@@ -857,7 +937,7 @@
    "kontrol_edildi": false,
    "metin": "805b8cf50917",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Sosyoloji": "ÜNVAN DERECE ADET AÇIKLAMA (YENİ HALİ) Sosyoloji alanında doktora İKTİSADİ yapmış olmak; Tepkisel",
      "İlahiyat": "ilgili alanda almış olmak; Haçlı İSLAM İLAHİYAT seferlerinde Almanlar ve Onlar 2026-15 TARİHİ VE",
@@ -896,7 +976,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=xh8tdPRFW%2fkNxPU2CP2RoIa0cdEOyA8pBtLWI9cmiKw1BLeXWz%2fRbbHncP1%2bN6cGm4jGbeg%2bRAITZgN0hkhYmWByWg4Qfd9zraYQ1h7gGT5%2bLxy9RqxzpER0dvCeYaY3",
    "metin": "6faa9b6e6e47",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Sosyoloji": "ÜNVAN DERECE ADET AÇIKLAMA (YENİ HALİ) Sosyoloji alanında doktora İKTİSADİ yapmış olmak; Tepkisel",
      "İlahiyat": "ilgili alanda almış olmak; Haçlı İSLAM İLAHİYAT seferlerinde Almanlar ve Onlar 2026-15 TARİHİ VE",
@@ -937,7 +1017,7 @@
    "metin": "c41f06178991",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Elektrik": "lciliği Avukat 2026 P3 70 4 - Mühendis (Elektrik) 2026 P3 70 1 - Mühendis (Makine) 2026 P3 70 1 -",
      "Hukuk": "el Şartlar 1) Avukat pozisyonu için: a) Hukuk lisans programından ya da buna denkliği Yükseköğr",
@@ -1695,7 +1775,7 @@
    "metin": "89b28dd82514",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "İdari Bilimler": "enel şartları taşımak, 1.2. İktisadi ve idari bilimler, siyasal bilgiler, iktisat, işletme, hukuk fakült",
      "İktisat": "di ve idari bilimler, siyasal bilgiler, iktisat, işletme, hukuk fakültelerinden veya bunlara denk",
@@ -1705,12 +1785,12 @@
     },
     "k": {
      "P48": [
-      0,
-      0
+      80,
+      80
      ],
      "P4": [
-      0,
-      0
+      80,
+      80
      ]
     },
     "bk": [
@@ -1745,7 +1825,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=cpCxrVwkwM%2fcKyTwhVRkiyVybXvlWbpSmV05LTzjH4ZrpF3MaHIFdcbPvxuCbgcHpL9GuzqRWb%2fjWkGCTYvwAZFQTyBIuyEGAv8kBAYl%2byx8a3dl3T5Tz%2ftOqDr%2b%2fIf0",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Büro Yönetimi": "o Personeli 1 2026 KPSS (P93) Ön lisans Büro Yönetimi, Büro Yönetimi ve Sekreterlik, Büro Yönetimi ve Y",
      "Büro Yönetimi ve Sekreterlik": "026 KPSS (P93) Ön lisans Büro Yönetimi, Büro Yönetimi ve Sekreterlik, Büro Yönetimi ve Yönetici Asistanlığı, Büro Hizm",
@@ -1786,7 +1866,7 @@
    "bit": "2026-12-31",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "İşletme": "En az dört yıllık lisans eğitimi veren İşletme, İktisat, Maliye Muhasebe, Uluslararası İlişkiler",
      "İktisat": "rt yıllık lisans eğitimi veren İşletme, İktisat, Maliye Muhasebe, Uluslararası İlişkiler fakültes",
@@ -1819,7 +1899,7 @@
    "metin": "2181347e50cb",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Şehir ve Bölge Planlama": "SS Taban Puanı 1 Şehir Plancısı TH 8 1 -Şehir ve Bölge Planlama lisans programından mezun olmak. -En az (B) sınıf"
     },
@@ -1843,6 +1923,29 @@
     ],
     "o": [
      "ehliyet"
+    ],
+    "kd": [
+     {
+      "ad": "Şehir Plancısı",
+      "n": 1,
+      "s": {
+       "b": {
+        "Şehir ve Bölge Planlama": "1 Şehir Plancısı TH 8 1 -Şehir ve Bölge Planlama lisans programından mezun olmak. -En az (B) sınıf"
+       },
+       "k": {
+        "P3": [
+         70,
+         70
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     }
     ]
    }
   },
@@ -1863,7 +1966,7 @@
    "metin": "ccc5290a7b96",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "g": {
      "ortaogretim": "B. ÖZEL ŞARTLAR 1. Ortaöğretim kurumlarının (lise ve dengi) herhangi bir alanından mezun olmak. 2. Son başvuru tarihi itibarıyla yükseköğretim"
     },
@@ -1886,6 +1989,7 @@
      "guvenlik",
      "boy"
     ],
+    "ust": 1,
     "kk": 1
    }
   },
@@ -1906,7 +2010,7 @@
    "metin": "b5615dbba7ac",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "İşletme": "k Aday Sayısı Veri Hazırlama ve Kontrol İşletmeni En az dört yıllık eğitim veren İktisadi ve İdar"
     },
@@ -1946,7 +2050,7 @@
    "metin": "d750b1c4dad3",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "İşletme": "ns düzeyinde eğitim veren fakültelerin; İşletme, İstatistik, İktisat programlarının birinden mezu",
      "İstatistik": "nde eğitim veren fakültelerin; İşletme, İstatistik, İktisat programlarının birinden mezun olmak-En a",
@@ -2021,7 +2125,7 @@
    "metin": "6e3e761eec8a",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "dis": 1
    }
   },
@@ -2042,7 +2146,7 @@
    "metin": "ec6661549da6",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "g": {
      "ortaogretim": "PERSONELİ (Şoför) 3 ORTAÖĞRETİM (P94) ERKEK 1- Ortaöğretim kurumlarının herhangi bir alanından mezun olmak. 2- B veya E sınıfı sürücü belgesine veya Karay"
     },
@@ -2075,6 +2179,7 @@
      "ehliyet",
      "deneyim"
     ],
+    "ust": 1,
     "kk": 1
    }
   },
@@ -2095,7 +2200,7 @@
    "metin": "e1fe1a72b3ef",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "g": {
      "ortaogretim": "k iş ve görevler; 1.Herhangi bir ortaöğretim mezunu olmak (KPSS P94) 2.Tespihçilik Ustalık Yeterlilik Belgesin"
     },
@@ -2133,7 +2238,7 @@
    "metin": "71172a23d1e3",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Kültür Varlıklarını Koruma ve Onarım": "gili ön lisans ve lisans programlarının Kültür Varlıklarını Koruma ve Onarım, Restorasyon ve Konservasyon, Taşınabilir Kültür",
      "Restorasyon ve Konservasyon": "n Kültür Varlıklarını Koruma ve Onarım, Restorasyon ve Konservasyon, Taşınabilir Kültür Varlıklarını Koruma ve Onarım",
@@ -2167,7 +2272,7 @@
    "metin": "6b752ee97b36",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "İşletme": "Mülakata Çağrılacak Aday Sayısı (Azami) İşletme, İktisat, Maliye, Kamu Yönetimi, Uluslararası Tic",
      "İktisat": "Çağrılacak Aday Sayısı (Azami) İşletme, İktisat, Maliye, Kamu Yönetimi, Uluslararası Ticaret ve İ",
@@ -2271,7 +2376,7 @@
    "metin": "560348755d8c",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "İtfaiyecilik ve Yangın Güvenliği": "SS Taban Puanı 1 İtfaiye Eri GİH 10 91 -İtfaiyecilik ve Yangın Güvenliği, İtfaiyecilik ve Sivil Savunma, Sivil Savunma ve",
      "İtfaiyecilik ve Sivil Savunma": "0 91 -İtfaiyecilik ve Yangın Güvenliği, İtfaiyecilik ve Sivil Savunma, Sivil Savunma ve İtfaiyecilik ön lisans programl",
@@ -2372,6 +2477,7 @@
         "boy",
         "ehliyet"
        ],
+       "c": "erkek",
        "y": [
         30,
         "doldurmamis",
@@ -2404,6 +2510,7 @@
         "boy",
         "ehliyet"
        ],
+       "c": "erkek",
        "y": [
         30,
         "doldurmamis",
@@ -2434,6 +2541,7 @@
         "boy",
         "ehliyet"
        ],
+       "c": "erkek",
        "y": [
         30,
         "doldurmamis",
@@ -2459,7 +2567,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=SjQxXEiUqg7GbgicILpb5Bbl5WJlygBHhqLSziiUwJQvtGrsB0iY9U5W%2fWvu0qPjYfhwjrNPA7CsCh0XCq5rk7VE36iHFAu0uowo0znfUYT1qBKfoVSo44tcXCe4Zh39",
    "metin": "c7d05bb4989c",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Biyokimya": "a No. Dalı/Prog. 1 Prof. 1 Fen Edebiyat Biyokimya Bölümü Biyokimya Doçentliğini Kimya bilim alanınd",
      "Kimya": "Biyokimya Bölümü Biyokimya Doçentliğini Kimya bilim alanında almış olmak, Anabilim Fakültesi Da",
@@ -2546,7 +2654,7 @@
    "metin": "ff91cbb233ac",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Bilgisayar Mühendisliği": "rı taşımak, b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, ele",
      "Yazılım Mühendisliği": "in dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği,",
@@ -2584,6 +2692,8 @@
      "deneyim",
      "dil"
     ],
+    "mh": 1,
+    "kv": 1,
     "kk": 1
    }
   },
@@ -2604,7 +2714,7 @@
    "metin": "747888d1200e",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "İnşaat Mühendisliği": "ans düzeyinde eğitim veren fakültelerin inşaat mühendisliği programından mezun olmak. -En az (B) sınıfı sürüc",
      "Mimarlık": "ans düzeyinde eğitim veren fakültelerin mimarlık programından mezun olmak. -En az (B) sınıfı sürüc",
@@ -2783,7 +2893,7 @@
    "ozel_baslik": true,
    "metin": "ddaf42014034",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Orman Mühendisliği": "NABİLİM DALI ÜNVANI DER. AD. İLAN ŞARTI Orman mühendisliği alanında doçent unvanı almış olmak, orman inşaatı",
      "Ormancılık": "nt unvanı almış olmak, orman inşaatı ve Ormancılık ve Dereli Meslek Ormancılık transportu, ormancılı",
@@ -2853,7 +2963,7 @@
    "metin": "0827cbbb7e07",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Halkla İlişkiler": "muru GİH 11 1 -Ortaöğretim kurumlarının Halkla İlişkiler, Halkla İlişkiler ve Organizasyon Hizmetleri, Kim",
      "Halkla İlişkiler ve Organizasyon Hizmetleri": "aöğretim kurumlarının Halkla İlişkiler, Halkla İlişkiler ve Organizasyon Hizmetleri, Kimya Teknolojisi alanlarının herhangi birinden",
@@ -2943,7 +3053,7 @@
    "metin": "07081e894c97",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Hukuk": "En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve",
      "İktisat": "eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri",
@@ -3021,9 +3131,8 @@
    "metin": "82ec5e6de050",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
-     "Diğer": "diğer iş ve işlemleri yürütecektir. 3 3 Diğer Sağlık Personeli (Perfüzyonist) Kadın/ Erkek KPSS",
      "Perfüzyon": "i (Perfüzyonist) Kadın/ Erkek KPSS/P3 - Perfüzyon lisans programından mezun olmak. - Vardiyalı sist",
      "Bilgisayar Mühendisliği": "dis (Bilgisayar) Kadın/ Erkek KPSS/P3 - Bilgisayar Mühendisliği, Bilgisayar Bilimleri Mühendisliği, Bilgisayar Bi",
      "Bilgisayar Bilimleri Mühendisliği": "rkek KPSS/P3 - Bilgisayar Mühendisliği, Bilgisayar Bilimleri Mühendisliği, Bilgisayar Bilimi ve Mühendisliği, Bilişim Siste",
@@ -3124,18 +3233,23 @@
    "metin": "2edea8997ad1",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "k": {
      "P3": [
-      0,
-      0
+      65,
+      65
      ]
     },
     "bk": [
      "Eğitim",
      "Güvenlik"
     ],
-    "f": "I 1 Hukuk Fakültesi 15 120 2 Mühendislik Fakültesi 15 120 3 Siyasal Bilgiler/İktisadi ve İdari Bilimler Fakültesi 15 120 4 Diğer Fakülteler/Bölümler 30 240 TOPLAM 75 600 13174/1-1"
+    "f": "I 1 Hukuk Fakültesi 15 120 2 Mühendislik Fakültesi 15 120 3 Siyasal Bilgiler/İktisadi ve İdari Bilimler Fakültesi 15 120 4 Diğer Fakülteler/Bölümler 30 240 TOPLAM 75 600 13174/1-1",
+    "y": [
+     28,
+     "gun",
+     1
+    ]
    }
   },
   {
@@ -3155,7 +3269,12 @@
    "metin": "bc4d9b2b36fa",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
+    "b": {
+     "İlahiyat": "En az dört yıllık dini yükseköğrenim mezunu olmak",
+     "İslami İlimler": "En az dört yıllık dini yükseköğrenim mezunu olmak",
+     "Dini İlimler": "En az dört yıllık dini yükseköğrenim mezunu olmak"
+    },
     "k": {
      "P3": [
       70,
@@ -3193,7 +3312,12 @@
    "metin": "ab17bcc506f0",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
+    "b": {
+     "İlahiyat": "En az dört yıllık dini yükseköğrenim mezunu olmak",
+     "İslami İlimler": "En az dört yıllık dini yükseköğrenim mezunu olmak",
+     "Dini İlimler": "En az dört yıllık dini yükseköğrenim mezunu olmak"
+    },
     "k": {
      "P3": [
       70,
@@ -3231,7 +3355,7 @@
    "metin": "3af2e9d12221",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Muhasebe ve Finans Yönetimi": "ilatı Muhasebeci Genel İdare Hizmetleri Muhasebe ve Finans Yönetimi, Maliye 3 I. BAŞVURU ŞARTLARI 1. 657 sayılı Devle",
      "Maliye": "Hizmetleri Muhasebe ve Finans Yönetimi, Maliye 3 I. BAŞVURU ŞARTLARI 1. 657 sayılı Devlet Memurl"
@@ -3269,7 +3393,7 @@
    "metin": "a5a3b1ec3bee",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "İnşaat": "N) ÖN LİSANS İSTANBUL 1 KADIN TEKNİKER (İNŞAAT) ÖN LİSANS İSTANBUL 1 KADIN/ ERKEK TEKNİSYEN (AHŞ",
      "Elektrik": "ETİM İSTANBUL 2 KADIN/ ERKEK TEKNİSYEN (ELEKTRİK) ORTAÖĞRETİM İSTANBUL 2 KADIN/ ERKEK TEKNİSYEN (İ",
@@ -3307,11 +3431,11 @@
      ],
      "P93": [
       60,
-      70
+      60
      ],
      "P94": [
       60,
-      70
+      60
      ]
     },
     "bk": [
@@ -3562,7 +3686,7 @@
    "metin": "d62f4b8f6bdb",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "g": {
      "ortaogretim": "Ortaöğretim Kadın - Ortaöğretim (Lise ve dengi) mezunu olmak. - Görevini devamlı yapmasına engel teşkil edecek sağ"
     },
@@ -3584,6 +3708,7 @@
      0
     ],
     "c": "kadin",
+    "ust": 1,
     "kk": 1
    }
   },
@@ -3604,7 +3729,7 @@
    "metin": "c5bb1c1b8412",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "İşletme": "ans düzeyinde eğitim veren fakültelerin işletme, iktisat, kamu yönetimi, siyaset bilimi ve kamu y",
      "İktisat": "inde eğitim veren fakültelerin işletme, iktisat, kamu yönetimi, siyaset bilimi ve kamu yönetimi v",
@@ -3719,6 +3844,7 @@
         "boy",
         "ehliyet"
        ],
+       "c": "erkek",
        "y": [
         30,
         "doldurmamis",
@@ -3750,6 +3876,7 @@
         "boy",
         "ehliyet"
        ],
+       "c": "erkek",
        "y": [
         30,
         "doldurmamis",
@@ -3781,6 +3908,7 @@
         "boy",
         "ehliyet"
        ],
+       "c": "kadin",
        "y": [
         30,
         "doldurmamis",
@@ -3813,6 +3941,7 @@
         "boy",
         "ehliyet"
        ],
+       "c": "kadin",
        "y": [
         30,
         "doldurmamis",
@@ -3845,6 +3974,7 @@
         "boy",
         "ehliyet"
        ],
+       "c": "erkek",
        "y": [
         30,
         "doldurmamis",
@@ -3872,7 +4002,7 @@
    "metin": "84b712c1697c",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Antrenörlük Eğitimi": "isans düzeyinde eğitim veren kurumların antrenörlük eğitimi, beden eğitimi ve spor öğretmenliği, spor yönetic",
      "Beden Eğitimi ve Spor Öğretmenliği": "m veren kurumların antrenörlük eğitimi, beden eğitimi ve spor öğretmenliği, spor yöneticiliği, egzersiz ve spor bilimleri, r",
@@ -3931,6 +4061,41 @@
     "o": [
      "ehliyet",
      "boy"
+    ],
+    "kd": [
+     {
+      "ad": "Zabıta Memuru",
+      "n": 1,
+      "s": {
+       "b": {
+        "Antrenörlük Eğitimi": "isans düzeyinde eğitim veren kurumların antrenörlük eğitimi, beden eğitimi ve spor öğretmenliği, spor yönetic",
+        "Beden Eğitimi ve Spor Öğretmenliği": "m veren kurumların antrenörlük eğitimi, beden eğitimi ve spor öğretmenliği, spor yöneticiliği, egzersiz ve spor bilimleri, r",
+        "Spor Yöneticiliği": "mi, beden eğitimi ve spor öğretmenliği, spor yöneticiliği, egzersiz ve spor bilimleri, rekreasyon, engellil",
+        "Spor Bilimleri": "menliği, spor yöneticiliği, egzersiz ve spor bilimleri, rekreasyon, engellilerde beden eğitimi ve spor ö",
+        "Rekreasyon": "neticiliği, egzersiz ve spor bilimleri, rekreasyon, engellilerde beden eğitimi ve spor öğretmenliği,",
+        "Engellilerde Beden Eğitimi ve Spor Öğretmenliği": "egzersiz ve spor bilimleri, rekreasyon, engellilerde beden eğitimi ve spor öğretmenliği, engellilerde egzersiz ve spor bilimleri programl",
+        "Engellilerde Egzersiz ve Spor Bilimleri": "rde beden eğitimi ve spor öğretmenliği, engellilerde egzersiz ve spor bilimleri programlarının birinden mezun olmak, -En az (B) s"
+       },
+       "k": {
+        "P3": [
+         65,
+         65
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "boy",
+        "ehliyet"
+       ],
+       "y": [
+        30,
+        "doldurmamis",
+        1
+       ]
+      }
+     }
     ]
    }
   },
@@ -3951,7 +4116,7 @@
    "metin": "33fe2a0682c5",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "İnşaat Mühendisliği": "ans düzeyinde eğitim veren fakültelerin inşaat mühendisliği bölümünden mezun olmak. -En az (B) sınıfı sürücü"
     },
@@ -4018,9 +4183,8 @@
    "metin": "47c07537ca67",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
-     "Diğer": "YILI KPSS PUAN TÜRÜ ARANILAN ŞARTLAR VE DİĞER HUSUSLAR PSK 01 Psikolog (Kadın/Erkek) Lisans 3 2",
      "Psikoloji": "/Erkek) Lisans 3 2026 P3  Fakültelerin Psikoloji Bölümü Lisans mezunu olmak.  Klinik Psikoloji Al",
      "Hasta ve Yaşlı Hizmetleri": "m 2 2026 P94  Ortaöğretim kurumlarının Hasta ve Yaşlı Hizmetleri alanı ve dallarından mezun olmak.  2026 yılı KPS"
     },
@@ -4063,7 +4227,7 @@
    "metin": "f2738fc6c1e8",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "İstatistik": "mler Bölüm Başvuru Türü Personel Sayısı İstatistik, Ekonometri, İstatistik ve Bilgisayar Bilimleri,",
      "Ekonometri": "aşvuru Türü Personel Sayısı İstatistik, Ekonometri, İstatistik ve Bilgisayar Bilimleri, İşletme, İkt",
@@ -4103,7 +4267,7 @@
     "k": {
      "P3": [
       70,
-      70
+      80
      ]
     },
     "bk": [
@@ -4126,7 +4290,75 @@
      "deneyim",
      "dil"
     ],
-    "kk": 1
+    "kk": 1,
+    "kd": [
+     {
+      "ad": "Uzman",
+      "n": 1,
+      "s": {
+       "b": {
+        "İstatistik": "Tablo 2: Uzman Personel Alımı Yapılacak Bölümler, KPSS P3",
+        "Ekonometri": "Tablo 2: Uzman Personel Alımı Yapılacak Bölümler, KPSS P3",
+        "İstatistik ve Bilgisayar Bilimleri": "Tablo 2: Uzman Personel Alımı Yapılacak Bölümler, KPSS P3",
+        "İşletme": "Tablo 2: Uzman Personel Alımı Yapılacak Bölümler, KPSS P3",
+        "İktisat": "Tablo 2: Uzman Personel Alımı Yapılacak Bölümler, KPSS P3",
+        "Ekonomi": "Tablo 2: Uzman Personel Alımı Yapılacak Bölümler, KPSS P3",
+        "Çalışma Ekonomisi ve Endüstri İlişkileri": "Tablo 2: Uzman Personel Alımı Yapılacak Bölümler, KPSS P3",
+        "Maliye": "Tablo 2: Uzman Personel Alımı Yapılacak Bölümler, KPSS P3",
+        "Sosyoloji": "Tablo 2: Uzman Personel Alımı Yapılacak Bölümler, KPSS P3"
+       },
+       "k": {
+        "P3": [
+         80,
+         80
+        ]
+       },
+       "sr": [
+        {
+         "k": "yds70",
+         "a": "Yabancı dil",
+         "t": "İngilizce YDS en az 70",
+         "q": "İngilizceden YDS 70 veya eşdeğer puanın var mı?"
+        }
+       ]
+      }
+     },
+     {
+      "ad": "Destek Personeli (Büro Görevlisi)",
+      "n": 1,
+      "s": {
+       "b": {
+        "Görsel İletişim Tasarımı": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+        "Görsel Sanatlar": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+        "Görsel Sanatlar ve İletişim Tasarımı": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+        "Grafik": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+        "Grafik Tasarımı": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+        "İletişim": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+        "İletişim Bilimleri": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+        "İletişim Sanatları": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+        "İletişim Tasarımı ve Yönetimi": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+        "İletişim ve Tasarımı": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+        "Medya ve İletişim": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+        "Medya ve Görsel Sanatlar": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+        "Radyo, Televizyon ve Sinema": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+        "Reklam Tasarımı ve İletişimi": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+        "Reklamcılık": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+        "Sinema ve Dijital Medya": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+        "Sinema ve Televizyon": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+        "Yeni Medya": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+        "Yeni Medya ve İletişim": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+        "Fotoğraf": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+        "Fotoğraf ve Video": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3"
+       },
+       "k": {
+        "P3": [
+         70,
+         70
+        ]
+       }
+      }
+     }
+    ]
    }
   },
   {
@@ -4146,7 +4378,7 @@
    "metin": "434016982a2d",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Büro Yönetimi": "an Nitelikler 1 BÜRO PERSONELİ BP01 - 3 Büro Yönetimi, Büro Yönetimi ve Sekreterlik, Büro Yönetimi ve Y",
      "Büro Yönetimi ve Sekreterlik": "BÜRO PERSONELİ BP01 - 3 Büro Yönetimi, Büro Yönetimi ve Sekreterlik, Büro Yönetimi ve Yönetici Asistanlığı, Ofis Tekn",
@@ -4204,7 +4436,7 @@
    "metin": "205456566235",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Harita Mühendisliği": "ans düzeyinde eğitim veren fakültelerin harita mühendisliği, jeodezi ve fotogrametri mühendisliği, geomatik m",
      "Jeodezi ve Fotogrametri Mühendisliği": "veren fakültelerin harita mühendisliği, jeodezi ve fotogrametri mühendisliği, geomatik mühendisliği programlarının birinden me",
@@ -4282,7 +4514,7 @@
    "metin": "959f0d22a270",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Bilgisayar Mühendisliği": "rı taşımak, b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, ele",
      "Yazılım Mühendisliği": "in dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği,",
@@ -4328,6 +4560,8 @@
      "deneyim",
      "dil"
     ],
+    "mh": 1,
+    "kv": 1,
     "kk": 1
    }
   },
@@ -4348,7 +4582,7 @@
    "metin": "8c542ebfc778",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Bilgisayar Mühendisliği": "rtdışındaki yükseköğretim kurumlarının; bilgisayar mühendisliği, bilgisayar ve yazılım mühendisliği, bilgisayar s",
      "Bilgisayar ve Yazılım Mühendisliği": "kurumlarının; bilgisayar mühendisliği, bilgisayar ve yazılım mühendisliği, bilgisayar sistemleri mühendisliği, bilişim sist",
@@ -4405,7 +4639,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2bOu%2bRS%2bDC9n61fp%2b8HT3jEdq8b%2bK7miDH5lWQSCrRFDn8ZGpVpV6yCnpScBkScJ8G8xKLcRy6JpitjMUdvM2tawMA%2bmKM7maYn2ktcGIkgXYXtaXQDv%2fvefnNQ2VWhUy",
    "metin": "a3144c3bb51e",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Elektrik Mühendisliği": "ans düzeyinde eğitim veren fakültelerin elektrik mühendisliği programından Kadın/ 1 Mühendis TH 6 4 P3 70 mezun",
      "Makine Mühendisliği": "ans düzeyinde eğitim veren fakültelerin makine mühendisliği programından Kadın/ 2 Mühendis TH 7 4 P3 70 mezun",
@@ -4457,7 +4691,7 @@
    "ozel_baslik": true,
    "metin": "ca807b59e36c",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Sağlık Bilimleri": "tps://akbys.sbu.edu.tr adresi üzerinden Sağlık Bilimleri Üniversitesi Akademik Bilgi Yönetim Sistemini (AK",
      "Felsefe": "“ÇEŞİTLİ İLANLAR” 2 Sosyal H zmet veya Felsefe ve D n B l mler alanında doçent ünvanına sah p Ha"
@@ -4500,7 +4734,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=bEianSH7N8cLZwBSnBK4hYhDiNHNLH6YEKlGJXrvD3xFSsXoKAzxsj3VFkAXSuDD2tLtYh6iZHWa6D1Zu4a%2fetfVdb76fYVtQXRIUM%2b3LFVNAAYfPuFJnU7QdM3%2bdF9R",
    "metin": "05b34e41dfa5",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Siyaset Bilimi ve Kamu Yönetimi": "ans düzeyinde eğitim veren fakültelerin siyaset bilimi ve kamu yönetimi, çalışma ekonomisi, İtfaiye çalışma ekonomisi ve",
      "Çalışma Ekonomisi": "elerin siyaset bilimi ve kamu yönetimi, çalışma ekonomisi, İtfaiye çalışma ekonomisi ve endüstri 1 GİH 10 2",
@@ -4575,7 +4809,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=qYWiXY2EkqV7lVAoxGKOlYsdSzJ2vuk8UwFJtwvTCX2t6KiGUZfzA8TrW%2ffhgJ5ynwFQ8dminxKI4wejWRzg8597iWsy3JOvakvHNAApv3gf7j%2fG3d%2fGcSJLEe9fN%2fmp",
    "metin": "b4446634e461",
    "sart": {
-    "v": 14,
+    "v": 19,
     "bos": 1
    }
   },
@@ -4594,7 +4828,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ts5WpRMo%2fZouKsorx%2fu7x%2fJtxLJD%2blK4HeL5s8QKLOxXZDTMCz%2f4kmHA7SFoXWcdY%2fehgAe8ALLj7x7NHN4%2bmuFFnV5y1CALwDwSkzzMWLRAwI80aSPp6VbB4rNgQxMG",
    "metin": "4fd072c26da2",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "İşletme": "ans düzeyinde eğitim veren fakültelerin işletme, iktisat, maliye, kamu yönetimi, siyaset bilimi v",
      "İktisat": "inde eğitim veren fakültelerin işletme, iktisat, maliye, kamu yönetimi, siyaset bilimi ve kamu yö",
@@ -4673,7 +4907,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=5pHTUz5ZOejbkmHM9CxRGctVsQPETjnXjT9kuRpY%2bBk9YzanwHZePSpqU3JtdTh94dfEPRZwEgtMn8ZqD%2fq9wkPWgYBJYZF5PPXWBd2%2biPkqGVZ8KjOxj0aaFIxhPrv2",
    "metin": "697ca4369fb2",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Mimarlık": "ans düzeyinde eğitim veren fakültelerin mimarlık 1 Mimar TH 6 1 programından mezun olmak. Kadın/Er",
      "Mahalli İdareler": "657 sayılı Devlet Memurları Kanunu, d) Mahalli İdareler ile ilgili temel mevzuat konuları ile pozisyon un"
@@ -4713,7 +4947,7 @@
    "kontrol_edildi": false,
    "metin": "a2201caf2c76",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Diş Hekimliği": "bilim Dalı Nitelik Ünvanı Sayısı Doktor Diş Hekimliği Ortodonti Dalında uzmanlık Ortodonti Öğretim 1 Fa"
     }
@@ -4733,7 +4967,7 @@
    "ozel_baslik": true,
    "metin": "92fb21a7b5ac",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Özel Eğitim": "şmalar yapmış olmak. Doçentlik ünvanını Özel Eğitim Ahmet (Özel Yetenekler Eğitimi) alanında Keleşoğl",
      "Türk Dili ve Edebiyatı": "alışmalar yapmış olmak. Ahmet Türkçe ve Türk Dili ve Edebiyatı programları Keleşoğlu Türk Dili ve 4 Sosyal Bilim",
@@ -4783,7 +5017,7 @@
    "kontrol_edildi": false,
    "metin": "d27f2120ea34",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Pazarlama": "ET NİTELİK ALES NO DALI DİL YERİ Anamur Pazarlama Halkla Uluslararası Ticaret ve Lojistik alanında",
      "Uluslararası Ticaret ve Lojistik": "O DALI DİL YERİ Anamur Pazarlama Halkla Uluslararası Ticaret ve Lojistik alanında en az Anamur Öğr. 26-080 Meslek ve İlişk",
@@ -4806,7 +5040,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=v1lfoI7arkAL0QU7QSOATUV7vM%2bK6poVOvmgTG10R%2bDZarjT7rypPp%2bam7t4STT3KiJndqXm5qpIrIB6zT5fsNEjvkRMTRjsoEVEv4gYDyRoKrgrJLoa5Rb3Gw%2fm%2bcYC",
    "metin": "22169febc45e",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "İnşaat Mühendisliği": "ans düzeyinde eğitim veren fakültelerin İnşaat Mühendisliği Erkek / 1 Mühendis T.H. 8 2 programından mezun P3",
      "Mimarlık": "ans düzeyinde eğitim veren fakültelerin Mimarlık programından Erkek / 2 Mimar T.H. 6 1 P3 70 mezun"
@@ -4854,7 +5088,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=pTduC3gJ7etOUaAt6ZNGOhe8GyAMWw1bvlhrBY5ZJuIPpifYXWr%2b65sazX9BOv8sUqYpRW5v9z9SPA2Q0q97LlQ8YTo99rUQy4JkumNpHUnVgNNDa%2fsFyreqA3SuWfNq",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "g": {
      "onlisans": "enlik Görevlisi 2 * Herhangi bir önlisans programından mezun olmak. * 2026 KPSS/P93 puan türünden 60 ve üzeri puan almış"
     },
@@ -4900,7 +5134,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=0eh11E8qywP1NFWyrhPJvv%2bMP1XEPFCWv9fmOOX8WymcJAhTBGao4yXTSdSRSzVoUSrbmUpwEAJQznAAdAaliHgTFidSrMcMEmEtlhS7hmHhHjMWOnwZi0pH%2bc%2boAfJF",
    "metin": "2a6923cce20c",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Eğitim Programları ve Öğretim": "N DER. ADET AÇIKLAMA Doçentlik unvanını Eğitim Programları ve Öğretim alanında almış EĞİTİM EĞİTİM EĞİTİM olmak; eğitim",
      "Okul Öncesi Eğitimi": "alışma yapmış olmak. Doçentlik ünvanını Okul Öncesi Eğitimi alanında almış olmak. EĞİTİM 2026-4 TEMEL EĞİTİM",
@@ -4989,7 +5223,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=XUyo9APjUURBF0Auinh1qybUfYK1pbBoIQXFWCC%2bmdov4DMgoA7a5%2bLdVA90VwW8FYuaGY8JMu3%2bkHX0euwpzr%2fdrenGDJiahPvf33gn5x4pIbGxWRY2iMAzCXLC6SGN",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Sağlık Hizmetleri": "E) ORTAÖĞRETİM ORTAÖĞRETİM KURUMLARININ SAĞLIK HİZMETLERİ ALANI- HEMŞİRE YARDIMCILIĞI, EBE YARDIMCILIĞI, SA"
     },
@@ -5004,6 +5238,61 @@
     ],
     "o": [
      "guvenlik"
+    ],
+    "isk": 1,
+    "kd": [
+     {
+      "ad": "Temizlik Görevlisi",
+      "n": 7209,
+      "s": {
+       "g": {
+        "ortaogretim": "En az 5 yıllık ilkokul mezunu olmak",
+        "onlisans": "En az 5 yıllık ilkokul mezunu olmak",
+        "lisans": "En az 5 yıllık ilkokul mezunu olmak"
+       },
+       "ks": 1,
+       "y": [
+        40,
+        "doldurmamis",
+        1
+       ]
+      }
+     },
+     {
+      "ad": "Güvenlik Görevlisi (Silahsız)",
+      "n": 874,
+      "s": {
+       "g": {
+        "ortaogretim": "İlköğretim, ortaöğretim, ön lisans veya lisans mezunu olmak",
+        "onlisans": "İlköğretim, ortaöğretim, ön lisans veya lisans mezunu olmak",
+        "lisans": "İlköğretim, ortaöğretim, ön lisans veya lisans mezunu olmak"
+       },
+       "ks": 1,
+       "y": [
+        40,
+        "doldurmamis",
+        1
+       ],
+       "o": [
+        "guvenlik"
+       ]
+      }
+     },
+     {
+      "ad": "Klinik Destek Elemanı (Hastane)",
+      "n": 856,
+      "s": {
+       "b": {
+        "Sağlık Hizmetleri": "Sağlık Hizmetleri Alanı: hemşire, ebe yardımcılığı, sağlık bakım teknisyenliği dalları"
+       },
+       "ks": 1,
+       "y": [
+        40,
+        "doldurmamis",
+        1
+       ]
+      }
+     }
     ]
    }
   },
@@ -5022,7 +5311,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=IrBdZXw8RyBKwtkbK8N564bD%2bDBZh9%2fMsjG2i%2by0qwwMyX%2bVC5hs98eZN7Gp9czMtlEqv6zCF%2bjup5Nf3VxHgF0W3R9pVD5gpEZ3HqWsCrvjueyK4p2LYRWVAOZ7aKFv",
    "metin": "5b90a449caa5",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Halkla İlişkiler ve Tanıtım": "İTELİK ALES YABANCI DİL BAŞVURU YERİ NO Halkla İlişkiler ve Tanıtım alanında veya Anamur Uluslararası Ticaret ve Loji",
      "Uluslararası Ticaret ve Lojistik": "işkiler ve Tanıtım alanında veya Anamur Uluslararası Ticaret ve Lojistik alanında en Pazarlama ve Halkla İlişkiler ve Anam",
@@ -5049,7 +5338,7 @@
    "metin": "17ba03971569",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Hukuk": "en az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadî ve",
      "İktisat": "eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadî ve idarî bilimler fakültelerin",
@@ -5095,7 +5384,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=5GwI86nzwzlxl3PO3KRv%2byDHTkXqavVMrPBXHzS8wlu89hi1sUHRzjKmvUoycvS%2fO2thJ5TPKrIyU%2f3sksqMeTuzBZVjkvQ6H5dlQTfT01AO1YVekMHfSzQrMafhu03v",
    "metin": "f1ab4e43193d",
    "sart": {
-    "v": 14,
+    "v": 19,
     "bos": 1
    }
   },
@@ -5114,7 +5403,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nEOFUYQ9VquOdzu6srNDnbC64opjXLJ%2f21Z6aXaELSwL%2bJQ%2fl7tNVoD%2bQIzgPYkAywehghpuoywoTW2NKCQxO9RSaWBv%2bdpEA6UzHzvvzARFWEYPBghY607LZ%2fKthv70",
    "metin": "f945706612f9",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Bilgisayar Mühendisliği": "alı-Program Der. Adayların doktorasını; bilgisayar mühendisliği, elektronik ve Bilgisayar ve Bilişim Bilgi Güvenl",
      "Haberleşme Mühendisliği": "i Güvenliği Bilgi Güvenliği Dr. Öğretim haberleşme mühendisliği veya elektrik-elektronik mühendisliği 5 1 Bilimle",
@@ -5178,7 +5467,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=CaSMQfnVSjM%2b7plnmAG63OSBhOQdWJz0wrnV56vEB%2fl9Jo%2fE6azVzq7jfnHGPhHSk6KcIN4XMaop2zEiq6u3tFkskq470Q0rqtyejqf%2f8DQ05OwaRr%2fUw%2f9Fo%2fmdzavY",
    "metin": "21f02a685701",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Bilgisayar Mühendisliği": "alı-Program Der. Adayların doktorasını; bilgisayar mühendisliği, elektronik ve Bilgisayar ve Bilişim Bilgi Güvenl",
      "Haberleşme Mühendisliği": "i Güvenliği Bilgi Güvenliği Dr. Öğretim haberleşme mühendisliği veya elektrik-elektronik mühendisliği 5 1 Bilimle",
@@ -5241,7 +5530,7 @@
    "ozel_baslik": true,
    "metin": "b741f38f4593",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Hayvansal Üretim": "VURU KOŞULU PROGRAM ADET DRC Celal Oruç Hayvansal Üretim ve Doktor Öğretim Veteriner Fakültesi mezunu olup",
      "Cerrahi": "teriner Fakültesi mezunu olup Veteriner Cerrahi alanında doktora yapmış olmak. Süt Hayvansal Üret",
@@ -5349,7 +5638,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=bkr6ZawT4fL3wBARaw14XS4n04xvY8DmDiYeH14OlBEs4v%2f6gacDUCjss7imAau0YYPGpSYjdivt4BqEUiYeSLdOZkXkIbIFQI%2bRZdTzKnsSWswqW0sVG%2fTMuEMicHe4",
    "metin": "ede671bd3b72",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Çevre Koruma": "DALI/ O O DİL TÜRÜ PROGRAM A D D R T C Çevre Koruma Teknolojileri Kimya Mühendisliği veya Çevresel Öl",
      "Kimya Mühendisliği": "A D D R T C Çevre Koruma Teknolojileri Kimya Mühendisliği veya Çevresel Ölçüm ve Kimya lisans mezunu olup b",
@@ -5407,7 +5696,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=f9XgS6p4jgh7M5jYbG9kNeHL3J56f6CsxcM5YUJNjFnq5sgjFHo73A3alauZaMENU1bPisIEUUNbay93b4IjPkT494HYwRBpvvIiv7JK1Urjw5nxTDP8htTlGlngcDz5",
    "metin": "bcc41d3f1062",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Çevre Koruma": "DALI/ O O DİL TÜRÜ PROGRAM A D D R T C Çevre Koruma Teknolojileri Kimya Mühendisliği veya Çevresel Öl",
      "Kimya Mühendisliği": "A D D R T C Çevre Koruma Teknolojileri Kimya Mühendisliği veya Çevresel Ölçüm ve Kimya lisans mezunu olup b",
@@ -5465,7 +5754,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=McglKqQZEwbwL0Gp2fShUp3r5keSGpperdhML9WvKZrxs0gdp7IFhCH7KAZ%2fHg9OPuUKEK0Vf1UZDQAW6RoZWObaD8cduD%2bCgBcMrH56LiAQbx%2bIRcZPTaNJCaZaQ7Mf",
    "metin": "c9cf4d124a53",
    "sart": {
-    "v": 14,
+    "v": 19,
     "bos": 1
    }
   },
@@ -5480,7 +5769,7 @@
    "kontrol_edildi": false,
    "metin": "5bb5f0ce10cc",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Ekonomi": "ir Belge BAŞVURU YERİ VE İLETİŞİM İZMİR EKONOMİ ÜNİVERSİTESİ Sakarya Cad. No: 156 Balçova / İZMİR",
      "Psikoloji": "I SAYISI DİL ŞARTI YÜKSEKOKUL PROGRAM • Psikoloji alanında Doktora derecesine sahip olup, Doçentliğ",
@@ -5521,7 +5810,7 @@
    "ozel_baslik": true,
    "metin": "3df989a1fbae",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Matematik": "telikler Koşulu Koşulu Matematiğin Fen- Matematik Bölümü lisans mezunu olmak. Matematik Temelleri v",
      "Hukuk": "örevlisi Fakültesi olmak. Anabilim Dalı Hukuk Özel Hukuk Medeni Hukuk Araştırma Hukuk Fakültesi",
@@ -5592,7 +5881,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=1o91KvXThlCW6%2f7D2WwwnQ2kfYxHN%2fxbSzUUt9pFDvRoDkRqCKtzbMo%2b%2bBdKns7TV9%2bTj0pcTQQHfJsynBprWUOMCxNNn46r0dwUpOSacfJP%2bFz8ZN0wkxKWpFEUsDUq",
    "metin": "e9ff7c8a609c",
    "sart": {
-    "v": 14,
+    "v": 19,
     "bos": 1
    }
   },
@@ -5607,7 +5896,7 @@
    "kontrol_edildi": false,
    "metin": "f7ba86871dd1",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Sekreterlik": "https://medipol.edu.tr/universite/genel-sekreterlik/insan-kaynaklari-ve-planlama-dairesi, “Formlar” s",
      "Cerrahi": "ış Olmak Alanında Doçent Ünvanına Sahip Cerrahi Tıp Beyin ve Sinir Tıp Fakültesi Olmak ve Bilimle"
@@ -5635,7 +5924,7 @@
    "kontrol_edildi": false,
    "metin": "2b38c80b3423",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "İngilizce Öğretmenliği": "il Puanı İlk Başvuru Tarihi: 21.12.2026 İngilizce Öğretmenliği Bölümünden Son Başvuru Tarihi: Lisans ve Tezli Yü"
     },
@@ -5667,7 +5956,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=819I6z7vbcBgVsigahX2Pu8T3xlC5AajbMd3L1dJ79sI4CudmZrl6DglVuCj4gaRgfWVBvm%2fCpID5rjaCiWKO0qhYdUH3sbm5uPw7X3B8KoAuYuyPtjoRw8RjiO%2bXaPL",
    "metin": "c5d0920d2024",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Uçak Mühendisliği": "malar Program Unvanı Doktora derecesini Uçak Mühendisliği alanında, Havacılık ve Uzay Havacılık ve Uzay 202",
      "Havacılık": "derecesini Uçak Mühendisliği alanında, Havacılık ve Uzay Havacılık ve Uzay 2026ÖÜ17 Havacılık ve U",
@@ -5709,7 +5998,7 @@
    "ozel_baslik": true,
    "metin": "24c3d3e22030",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Hemşirelik": "ECE ADET ALES ÖZEL ŞART NO ÜNVANI PUANI Hemşirelik programı lisans mezunu Hemşirelik olmak. Psikiyat"
     },
@@ -5749,7 +6038,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=GTgzZ%2bWIto6QYE8NT1OBAWzjhfR553qbHzHSGDE3UBeJimATC7IgQvJKhZH5SHkfI79%2fPlZBeX%2fDTPJvIpRO8MHIjHb%2bDyQPhpk2sCKSK%2bUdZLkgzeYbvhNzggKDjs%2fF",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Gemi İnşaatı ve Gemi Makineleri Mühendisliği": "eren denizcilikle ilgili fakültelerinin Gemi İnşaatı ve Gemi Makineleri Mühendisliği, Deniz Ulaştırma ve İşletme Mühendisliği, Gemi Ma",
      "Deniz Ulaştırma ve İşletme": "nşaatı ve Gemi Makineleri Mühendisliği, Deniz Ulaştırma ve İşletme Mühendisliği, Gemi Makinaları İşletme Mühendisliğ",
@@ -5763,12 +6052,12 @@
     },
     "k": {
      "P93": [
-      60,
-      60
+      0,
+      0
      ],
      "P3": [
-      60,
-      60
+      0,
+      0
      ]
     },
     "bk": [
@@ -5785,6 +6074,79 @@
     "o": [
      "deneyim",
      "dil"
+    ],
+    "isk": 1,
+    "kd": [
+     {
+      "ad": "Tahlisiyeci",
+      "n": 8,
+      "s": {
+       "g": {
+        "onlisans": "Herhangi bir ön lisans programından mezun olmak. KPSSP93"
+       },
+       "k": {
+        "P93": [
+         0,
+         0
+        ]
+       },
+       "kv": 1,
+       "y": [
+        36,
+        "gun",
+        1
+       ],
+       "sr": [
+        {
+         "k": "gemiadami",
+         "a": "Gemiadamı belgesi",
+         "t": "En az Gemici veya Yağcı gemiadamı yeterlik belgesi",
+         "q": "Gemici veya Yağcı gemiadamı yeterlik belgen var mı?"
+        },
+        {
+         "k": "deniz1",
+         "a": "Deniz tecrübesi",
+         "t": "En az 1 yıl deniz hizmeti",
+         "q": "En az 1 yıl belgeli deniz hizmetin var mı?"
+        }
+       ]
+      }
+     },
+     {
+      "ad": "Tahlisiyeci-Şoför",
+      "n": 2,
+      "s": {
+       "g": {
+        "onlisans": "Herhangi bir ön lisans programından mezun olmak. KPSSP93"
+       },
+       "k": {
+        "P93": [
+         0,
+         0
+        ]
+       },
+       "kv": 1,
+       "y": [
+        36,
+        "gun",
+        1
+       ],
+       "o": [
+        "ehliyet"
+       ],
+       "e": [
+        "ce"
+       ],
+       "sr": [
+        {
+         "k": "gemiadami",
+         "a": "Gemiadamı belgesi",
+         "t": "En az Gemici veya Yağcı gemiadamı yeterlik belgesi",
+         "q": "Gemici veya Yağcı gemiadamı yeterlik belgen var mı?"
+        }
+       ]
+      }
+     }
     ]
    }
   },
@@ -5803,7 +6165,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=TlJOBUvZCW%2fS1gcXcDS5A%2f9ERwVOSzkFZ8MgaMabxMsmojSwMZYBvDU%2frgIB8JxPJmZKaeT8gknNRVqINz%2bW27u9oT7UqpHCDCRw7FbZhc1UOnwblH2xBQ5qKUMzeHiW",
    "metin": "f4f868db9d04",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Gemi İnşaatı ve Gemi Makineleri Mühendisliği": "erinin sonlandırma hakkı bulunmaktadır. Gemi İnşaatı ve Gemi Makineleri Mühendisliği, Deniz Ulaştırma ve İşletme Mühendis 1 Lisans KPS",
      "Deniz Ulaştırma ve İşletme": "nşaatı ve Gemi Makineleri Mühendisliği, Deniz Ulaştırma ve İşletme Mühendis 1 Lisans KPSSP3 • 09.08.2009 tarih ve 27",
@@ -5813,8 +6175,8 @@
     },
     "k": {
      "P3": [
-      60,
-      60
+      0,
+      0
      ]
     },
     "bk": [
@@ -5834,7 +6196,8 @@
     "o": [
      "deneyim",
      "dil"
-    ]
+    ],
+    "isk": 1
    }
   },
   {
@@ -5854,7 +6217,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Cv2L8suwSrrre5xMvzDYmnjxlz5J59EqDuSEfMx4QsBGyGEz3wKZibD4z2O6vqZGM0GvLJAQiVI9kCbqevren1O7yev7ruHFVYxYdwRvbdZQD1wPVI7YAcDzro%2bjGwPA",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Mimarlık": "umlarının lisans düzeyinde eğitim veren Mimarlık programından ya da buna denkliği Yükseköğretim Ku",
      "Şehir ve Bölge Planlama": "umlarının lisans düzeyinde eğitim veren Şehir ve Bölge Planlama programından ya da buna denkliği Yükseköğretim Ku",
@@ -5870,7 +6233,7 @@
     },
     "k": {
      "P3": [
-      70,
+      60,
       70
      ],
      "P93": [
@@ -5930,7 +6293,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=jQ2sOaDaIakBt4oAEjLpCam5zH1A0dtbJTDrHfYCbFDasQ3SodBpeeStxPa%2bBMCa9dygHtAkDw9HUORalp6PvEPHAXRt5m4PfQHEq6fc40bsM6HgCBMCiAoTcr%2b0EK%2bH",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Özel Güvenlik ve Koruma": "Merkez (1) -Yükseköğretim kurumlarının Özel Güvenlik ve Koruma ön lisans programından mezun olmak, -Ölçme, Seçme"
     },
@@ -5983,7 +6346,7 @@
    "ozel_baslik": true,
    "metin": "8bb45bad5500",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Mimarlık": "Anabilim Dalı Unvan Adet Özel Şartlar -Mimarlık Bölümü lisans mezunu olmak. -Mimarlık Tarihi alan",
      "Biyoteknoloji": "da bilimsel çalışmalar yapmış olmak (*) BİYOTEKNOLOJİ ENSTİTÜSÜ İlan No Bölüm Anabilim Dalı Unvan Adet",
@@ -6018,7 +6381,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=d8%2bRm0k6XWGDBdVmfMLo5WKUhLqjK%2fGeoeAvbTPms3pBcr6mmoxr3%2f1Cudd26tFtNCu71yoB7m5bfpXhDS6laqGAl59pywoqQa1woFrT4OCX%2fE%2b7G1HIz2L%2byYQO7Qfg",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "İktisat": ". Kadın P93 65 5 Zabıta Memuru GİH 8 8 -İktisat, işletme, maliye, çalışma ekonomisi ve endüstri i",
      "İşletme": "93 65 5 Zabıta Memuru GİH 8 8 -İktisat, işletme, maliye, çalışma ekonomisi ve endüstri ilişkileri",
@@ -6131,6 +6494,7 @@
         "boy",
         "ehliyet"
        ],
+       "c": "erkek",
        "y": [
         30,
         "doldurmamis",
@@ -6158,6 +6522,7 @@
         "boy",
         "ehliyet"
        ],
+       "c": "kadin",
        "y": [
         30,
         "doldurmamis",
@@ -6185,6 +6550,7 @@
         "boy",
         "ehliyet"
        ],
+       "c": "erkek",
        "y": [
         30,
         "doldurmamis",
@@ -6212,6 +6578,7 @@
         "boy",
         "ehliyet"
        ],
+       "c": "kadin",
        "y": [
         30,
         "doldurmamis",
@@ -6247,6 +6614,7 @@
         "boy",
         "ehliyet"
        ],
+       "c": "erkek",
        "y": [
         30,
         "doldurmamis",
@@ -6282,6 +6650,7 @@
         "boy",
         "ehliyet"
        ],
+       "c": "kadin",
        "y": [
         30,
         "doldurmamis",
@@ -6306,7 +6675,7 @@
    "ozel_baslik": true,
    "metin": "e1d0947dfc4d",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Fizik": "erine bilimsel çalışmalar yapmış olmak. Fizik bilim alanında doçent ünvanı almış olmak. Yüksek",
      "Tıbbi Görüntüleme Teknikleri": "ksek enerji ve parçacık fiziği alanında TIBBI GÖRÜNTÜLEME TEKNİKLERİ 1 bozonların özellikleri veya etkileşimleri üzeri",
@@ -6406,7 +6775,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=YSUS6JXzR4U%2f2vlbHzsvNgSGQ3dp%2bYfOKf0P5X90feuTFjG291LFrTSbKZABW3d3vLs1PrmI9SDHK39tyYpad556RjgtaNSNcinwvlDjjhaqu6lpMOwOG9S%2f3F0VJXKM",
    "metin": "e8d16a5a6a3a",
    "sart": {
-    "v": 14,
+    "v": 19,
     "bos": 1
    }
   },
@@ -6427,7 +6796,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=3yy%2bzKqpz46GNH1YCkQ%2f99a44SQNf7rcAVSPJfvLxh29RIayI8wGF6lYXQK%2bk%2boP2OAjDcNTXgbbLCXpI8tW4S76xRZt8kGIZozmEyqaRKilCUs9OJUEjweBoxW0UlMS",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Bilgisayar Mühendisliği": "ans düzeyinde eğitim veren fakültelerin bilgisayar mühendisliği, yazılım mühendisliği, yapay zeka mühendisliği, y",
      "Yazılım Mühendisliği": "n fakültelerin bilgisayar mühendisliği, yazılım mühendisliği, yapay zeka mühendisliği, yapay zeka ve veri mühe",
@@ -6617,6 +6986,512 @@
     "o": [
      "ehliyet",
      "dil"
+    ],
+    "kd": [
+     {
+      "ad": "Mühendis",
+      "n": 10,
+      "s": {
+       "b": {
+        "Bilgisayar Mühendisliği": "ans düzeyinde eğitim veren fakültelerin bilgisayar mühendisliği, yazılım mühendisliği, yapay zeka mühendisliği, y",
+        "Yazılım Mühendisliği": "n fakültelerin bilgisayar mühendisliği, yazılım mühendisliği, yapay zeka mühendisliği, yapay zeka ve veri mühe",
+        "Yapay Zeka Mühendisliği": "yar mühendisliği, yazılım mühendisliği, yapay zeka mühendisliği, yapay zeka ve veri mühendisliği lisans programla",
+        "Yapay Zeka ve Veri Mühendisliği": "mühendisliği, yapay zeka mühendisliği, yapay zeka ve veri mühendisliği lisans programlarının birinden mezun olmak, -En a"
+       },
+       "k": {
+        "P3": [
+         70,
+         70
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     },
+     {
+      "ad": "Mühendis",
+      "n": 2,
+      "s": {
+       "b": {
+        "Çevre Mühendisliği": "ans düzeyinde eğitim veren fakültelerin çevre mühendisliği lisans programından mezun olmak, -En az (B) sınıf"
+       },
+       "k": {
+        "P3": [
+         70,
+         70
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     },
+     {
+      "ad": "Mühendis",
+      "n": 3,
+      "s": {
+       "b": {
+        "Elektrik-Elektronik Mühendisliği": "ans düzeyinde eğitim veren fakültelerin elektrik-elektronik mühendisliği lisans programından mezun olmak, -En az (B) sınıf"
+       },
+       "k": {
+        "P3": [
+         70,
+         70
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     },
+     {
+      "ad": "Mühendis",
+      "n": 1,
+      "s": {
+       "b": {
+        "Elektronik ve Haberleşme Mühendisliği": "ans düzeyinde eğitim veren fakültelerin elektronik ve haberleşme mühendisliği lisans programından mezun olmak, -En az (B) sınıf"
+       },
+       "k": {
+        "P3": [
+         70,
+         70
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     },
+     {
+      "ad": "Mühendis",
+      "n": 4,
+      "s": {
+       "b": {
+        "Elektrik Mühendisliği": "ans düzeyinde eğitim veren fakültelerin elektrik mühendisliği lisans programından mezun olmak, -En az (B) sınıf"
+       },
+       "k": {
+        "P3": [
+         70,
+         70
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     },
+     {
+      "ad": "Mühendis",
+      "n": 3,
+      "s": {
+       "b": {
+        "Endüstri Mühendisliği": "ans düzeyinde eğitim veren fakültelerin endüstri mühendisliği lisans programından mezun olmak, -En az (B) sınıf"
+       },
+       "k": {
+        "P3": [
+         70,
+         70
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     },
+     {
+      "ad": "Mühendis",
+      "n": 2,
+      "s": {
+       "b": {
+        "Harita Mühendisliği": "ans düzeyinde eğitim veren fakültelerin harita mühendisliği lisans programından mezun olmak, -En az (B) sınıf"
+       },
+       "k": {
+        "P3": [
+         70,
+         70
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     },
+     {
+      "ad": "Mühendis",
+      "n": 15,
+      "s": {
+       "b": {
+        "İnşaat Mühendisliği": "ans düzeyinde eğitim veren fakültelerin inşaat mühendisliği lisans programından mezun olmak, -En az (B) sınıf"
+       },
+       "k": {
+        "P3": [
+         70,
+         70
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     },
+     {
+      "ad": "Mühendis",
+      "n": 3,
+      "s": {
+       "b": {
+        "Kimya Mühendisliği": "ans düzeyinde eğitim veren fakültelerin kimya mühendisliği lisans programından mezun olmak, -En az (B) sınıf"
+       },
+       "k": {
+        "P3": [
+         70,
+         70
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     },
+     {
+      "ad": "Mühendis",
+      "n": 9,
+      "s": {
+       "b": {
+        "Makine Mühendisliği": "ans düzeyinde eğitim veren fakültelerin makine mühendisliği lisans programından mezun olmak, -En az (B) sınıf"
+       },
+       "k": {
+        "P3": [
+         70,
+         70
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     },
+     {
+      "ad": "Mimar",
+      "n": 6,
+      "s": {
+       "b": {
+        "Mimarlık": "ans düzeyinde eğitim veren fakültelerin mimarlık lisans programından mezun olmak, -En az (B) sınıf"
+       },
+       "k": {
+        "P3": [
+         70,
+         70
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     },
+     {
+      "ad": "İç Mimar",
+      "n": 2,
+      "s": {
+       "b": {
+        "İç Mimarlık": "ans düzeyinde eğitim veren fakültelerin iç mimarlık lisans programından mezun olmak, -En az (B) sınıf"
+       },
+       "k": {
+        "P3": [
+         70,
+         70
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     },
+     {
+      "ad": "Peyzaj Mimarı",
+      "n": 1,
+      "s": {
+       "b": {
+        "Peyzaj": "13 Peyzaj Mimarı TH 5 1 -Lisans düzeyinde eğitim veren fakü",
+        "Peyzaj Mimarlığı": "ans düzeyinde eğitim veren fakültelerin peyzaj mimarlığı lisans programından mezun olmak, -En az (B) sınıf"
+       },
+       "k": {
+        "P3": [
+         70,
+         70
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     },
+     {
+      "ad": "Şehir Plancısı",
+      "n": 3,
+      "s": {
+       "b": {
+        "Şehir ve Bölge Planlama": "ans düzeyinde eğitim veren fakültelerin Şehir ve Bölge Planlama lisans programından mezun olmak, -En az (B) sınıf"
+       },
+       "k": {
+        "P3": [
+         70,
+         70
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     },
+     {
+      "ad": "Tercüman",
+      "n": 2,
+      "s": {
+       "b": {
+        "İngilizce Mütercim ve Tercümanlık": "ans düzeyinde eğitim veren fakültelerin İngilizce mütercim ve tercümanlık lisans programından mezun olmak, -YDS (İngilizce)"
+       },
+       "k": {
+        "P3": [
+         70,
+         70
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet",
+        "dil"
+       ]
+      }
+     },
+     {
+      "ad": "Tekniker",
+      "n": 1,
+      "s": {
+       "b": {
+        "Bilgisayar Programcılığı": "16 Tekniker TH 7 1 -Bilgisayar programcılığı, bilgisayar programlama, bilgisayar teknolojisi,",
+        "Bilgisayar Programlama": "niker TH 7 1 -Bilgisayar programcılığı, bilgisayar programlama, bilgisayar teknolojisi, bilgisayar teknolojisi v",
+        "Bilgisayar Teknolojisi": "programcılığı, bilgisayar programlama, bilgisayar teknolojisi, bilgisayar teknolojisi ve programlama önlisans p",
+        "Bilgisayar Teknolojisi ve Programlama": "ar programlama, bilgisayar teknolojisi, bilgisayar teknolojisi ve programlama önlisans programlarının birinden mezun olmak, -En"
+       },
+       "k": {
+        "P93": [
+         70,
+         70
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     },
+     {
+      "ad": "Tekniker",
+      "n": 1,
+      "s": {
+       "b": {
+        "Çevre": "17 Tekniker TH 7 1 -Çevre, çevre sağlığı, çevre koruma, çevre koruma ve kon",
+        "Çevre Sağlığı": "17 Tekniker TH 7 1 -Çevre, çevre sağlığı, çevre koruma, çevre koruma ve kontrol önlisans p",
+        "Çevre Koruma": "Tekniker TH 7 1 -Çevre, çevre sağlığı, çevre koruma, çevre koruma ve kontrol önlisans programlarının",
+        "Çevre Koruma ve Kontrol": "1 -Çevre, çevre sağlığı, çevre koruma, çevre koruma ve kontrol önlisans programlarının birinden mezun olmak, -En"
+       },
+       "k": {
+        "P93": [
+         70,
+         70
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     },
+     {
+      "ad": "Tekniker",
+      "n": 1,
+      "s": {
+       "b": {
+        "Elektrik": "18 Tekniker TH 7 1 -Elektrik önlisans programından mezun olmak, -En az (B) sın"
+       },
+       "k": {
+        "P93": [
+         70,
+         70
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     },
+     {
+      "ad": "Tekniker",
+      "n": 6,
+      "s": {
+       "b": {
+        "Harita": "19 Tekniker TH 7 6 -Harita, harita ve kadastro, harita teknikerliği önlisans",
+        "Harita ve Kadastro": "19 Tekniker TH 7 6 -Harita, harita ve kadastro, harita teknikerliği önlisans programlarının biri",
+        "Harita Teknikerliği": "ker TH 7 6 -Harita, harita ve kadastro, harita teknikerliği önlisans programlarının birinden mezun olmak, -En"
+       },
+       "k": {
+        "P93": [
+         65,
+         65
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     },
+     {
+      "ad": "Tekniker",
+      "n": 11,
+      "s": {
+       "b": {
+        "İnşaat": "20 Tekniker TH 7 11 -İnşaat, inşaat teknikerliği, inşaat teknolojisi önlisans",
+        "İnşaat Teknikerliği": "20 Tekniker TH 7 11 -İnşaat, inşaat teknikerliği, inşaat teknolojisi önlisans programlarının birin",
+        "İnşaat Teknolojisi": "r TH 7 11 -İnşaat, inşaat teknikerliği, inşaat teknolojisi önlisans programlarının birinden mezun olmak, -En"
+       },
+       "k": {
+        "P93": [
+         65,
+         65
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     },
+     {
+      "ad": "Tekniker",
+      "n": 8,
+      "s": {
+       "b": {
+        "Makine": "21 Tekniker TH 7 8 -Makine önlisans programından mezun olmak, -En az (B) sın"
+       },
+       "k": {
+        "P93": [
+         65,
+         65
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     },
+     {
+      "ad": "Memur",
+      "n": 36,
+      "s": {
+       "b": {
+        "Kamu Yönetimi": "22 Memur GİH 10 36 -Fakültelerin kamu yönetimi, siyaset bilimi, siyaset bilimi ve kamu yönetimi,",
+        "Siyaset Bilimi": "GİH 10 36 -Fakültelerin kamu yönetimi, siyaset bilimi, siyaset bilimi ve kamu yönetimi, işletme, iktisa",
+        "Siyaset Bilimi ve Kamu Yönetimi": "ltelerin kamu yönetimi, siyaset bilimi, siyaset bilimi ve kamu yönetimi, işletme, iktisat lisans programlarının birinden",
+        "İşletme": "ilimi, siyaset bilimi ve kamu yönetimi, işletme, iktisat lisans programlarının birinden mezun olm",
+        "İktisat": "yaset bilimi ve kamu yönetimi, işletme, iktisat lisans programlarının birinden mezun olmak, -En a"
+       },
+       "k": {
+        "P3": [
+         60,
+         60
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     },
+     {
+      "ad": "Memur",
+      "n": 16,
+      "s": {
+       "b": {
+        "Mahalli İdareler": "23 Memur GİH 10 16 -Mahalli idareler, adalet, hukuk büro yönetimi ve sekreterliği önli",
+        "Adalet": "23 Memur GİH 10 16 -Mahalli idareler, adalet, hukuk büro yönetimi ve sekreterliği önlisans pro",
+        "Hukuk Büro Yönetimi ve Sekreterliği": "ur GİH 10 16 -Mahalli idareler, adalet, hukuk büro yönetimi ve sekreterliği önlisans programlarının birinden mezun olmak, -En"
+       },
+       "k": {
+        "P93": [
+         60,
+         60
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     }
     ]
    }
   },
@@ -6625,7 +7500,7 @@
    "kaynak": "Resmî Gazete",
    "tur": "personel",
    "kurum": "Afyonkarahisar İli Emirdağ Belediye Başkanlığı",
-   "baslik": "Sözleşmeli Personel Alım İlanı",
+   "baslik": "2 Sözleşmeli Personel Alacak",
    "ozet": "Afyonkarahisar İli Emirdağ Belediye Başkanlığından: İLK DEFA ATANMAK ÜZERE SÖZLEŞMELİ PERSONEL ALIM İLANI Afyonkarahisar ili Emirdağ Belediye Başkanlığı bünyesinde, 5393 sayılı Belediye Kanununun 49 uncu maddesi ile Mahalli İdarelere İlk Defa Atanacaklara Dair Sınav ve Atama Yönetmeliği hükümlerine ",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-11.pdf",
    "kontrol_edildi": false,
@@ -6634,7 +7509,7 @@
    "metin": "18147ae21153",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "İnşaat Mühendisliği": "ans düzeyinde eğitim veren fakültelerin inşaat mühendisliği programından mezun olmak. -En az (B) sınıfı sürüc",
      "Jeodezi ve Fotogrametri Mühendisliği": "ans düzeyinde eğitim veren fakültelerin jeodezi ve fotogrametri mühendisliği, jeodezi ve haritacılık mühendisliği, harita mühe",
@@ -6674,8 +7549,57 @@
     ],
     "o": [
      "ehliyet"
+    ],
+    "kd": [
+     {
+      "ad": "Mühendis",
+      "n": 1,
+      "s": {
+       "b": {
+        "İnşaat Mühendisliği": "ans düzeyinde eğitim veren fakültelerin inşaat mühendisliği programından mezun olmak. -En az (B) sınıfı sürüc"
+       },
+       "k": {
+        "P3": [
+         70,
+         70
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     },
+     {
+      "ad": "Mühendis",
+      "n": 1,
+      "s": {
+       "b": {
+        "Jeodezi ve Fotogrametri Mühendisliği": "ans düzeyinde eğitim veren fakültelerin jeodezi ve fotogrametri mühendisliği, jeodezi ve haritacılık mühendisliği, harita mühe",
+        "Jeodezi ve Haritacılık Mühendisliği": "n jeodezi ve fotogrametri mühendisliği, jeodezi ve haritacılık mühendisliği, harita mühendisliği, geomatik mühendisliği progr",
+        "Harita Mühendisliği": "i, jeodezi ve haritacılık mühendisliği, harita mühendisliği, geomatik mühendisliği programından mezun olmak.",
+        "Geomatik Mühendisliği": "ılık mühendisliği, harita mühendisliği, geomatik mühendisliği programından mezun olmak. -En az (B) sınıfı sürüc"
+       },
+       "k": {
+        "P3": [
+         70,
+         70
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     }
     ]
-   }
+   },
+   "bas": "2027-01-20",
+   "bit": "2027-01-22"
   },
   {
    "tarih": "2026-12-18",
@@ -6691,7 +7615,7 @@
    "ozel_baslik": true,
    "metin": "65016c8eadbd",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Bilgisayar Mühendisliği": "ş olmak. Bilişim alanlarından birinden (Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Elek",
      "Bilgisayar Bilimleri": "ndan birinden (Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Elektrik Doktor Mühendisli",
@@ -6724,7 +7648,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=GjcI5Wr7zG6uH5ew1YVdfj6Sq1iXNr8yf8IfxBdihbPwX07d8wMc%2bN6ELmOKU5nNDVQMT%2fO3VaZIYZW7sQKsQqK5jPHLxTc5CqTBMT%2bG72PwALHGeLciLccOq0eVr30s",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "İtfaiyecilik ve Sivil Savunma": "ürü KPSS Puanı 1 İtfaiye Eri GİH 10 40 -İtfaiyecilik ve Sivil Savunma, İtfaiyecilik ve Yangın Güvenliği, Sivil Savunma",
      "İtfaiyecilik ve Yangın Güvenliği": "H 10 40 -İtfaiyecilik ve Sivil Savunma, İtfaiyecilik ve Yangın Güvenliği, Sivil Savunma ve İtfaiyecilik önlisans programla",
@@ -6761,6 +7685,37 @@
     "o": [
      "ehliyet",
      "boy"
+    ],
+    "kd": [
+     {
+      "ad": "İtfaiye Eri",
+      "n": 40,
+      "s": {
+       "b": {
+        "İtfaiyecilik ve Sivil Savunma": "1 İtfaiye Eri GİH 10 40 -İtfaiyecilik ve Sivil Savunma, İtfaiyecilik ve Yangın Güvenliği, Sivil Savunma",
+        "İtfaiyecilik ve Yangın Güvenliği": "H 10 40 -İtfaiyecilik ve Sivil Savunma, İtfaiyecilik ve Yangın Güvenliği, Sivil Savunma ve İtfaiyecilik önlisans programla",
+        "Sivil Savunma ve İtfaiyecilik": "unma, İtfaiyecilik ve Yangın Güvenliği, Sivil Savunma ve İtfaiyecilik önlisans programlarının birinden mezun olmak, -En"
+       },
+       "k": {
+        "P93": [
+         60,
+         60
+        ]
+       },
+       "e": [
+        "c"
+       ],
+       "o": [
+        "boy",
+        "ehliyet"
+       ],
+       "y": [
+        30,
+        "doldurmamis",
+        1
+       ]
+      }
+     }
     ]
    }
   },
@@ -6775,7 +7730,7 @@
    "kontrol_edildi": false,
    "metin": "b05de28725c1",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Ekonomi": "di, İdari ve Sosyal Bilimler Fakültesi, Ekonomi Bölümü Öğretim Üyesi kadrolarına 2547 sayılı Kanu",
      "Sosyal Bilimler": "ri ve araştırma deneyimine sahip olmak, Sosyal Bilimler Ekonomi Profesör 1 4. Lisans ve lisansüstü düzeyd"
@@ -6802,7 +7757,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=mJqzWPdcLNtd0LNwVyOvCr1EDIMRkzxOwPPI10bICIohfiJqtiqZhC79Q9SI4HtOHKIzgyi%2bV9WmxgLsrI1%2b5wB5Vc5fAZ3UW4Ve3uUmV1Ktozt6s%2brnvHfBXNLN2ppJ",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Maliye": "kanlığı Teftiş Başkanlığından HAZİNE VE MALİYE MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI 1. SINAV",
      "İktisat": "En az dört yıllık lisans eğitimi veren iktisat, siyasal bilgiler, işletme, iktisadi ve idarî bil",
@@ -6841,7 +7796,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=JnRnVd5A1cDQk%2flWnBEx4k5be0MqToBPLim2mABZKOlNKYoe3aalnz9jHaXf9wzLMe0OKyay85w4lo%2b7mdRnmUnmE5oT59XFyYMKuReZUjP2dtni%2fr0Nwam0ndDhPaj5",
    "metin": "88734d5484ba",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Eğitim Bilimleri": "TİM YÖNETİMİ ANABİLİM DALI 4 PROFESÖR 1 EĞİTİM BİLİMLERİ BÖLÜMÜ kapasitesi, okul iklimi ve öğretmenlerin m",
      "Özel Eğitim": "i alanından almış olmak. Otizmli DOÇENT ÖZEL EĞİTİM BÖLÜMÜ ZİHİN ENGELLİLER EĞİTİMİ ANABİLİM DALI 5 b",
@@ -6934,7 +7889,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=vp8qLR8g%2frid3UN01trqLwHOV5gV%2fTewxFf0m0KbCDcKLHI9C33BPSSpqN%2fkyoc72u4BDRi1SRzcxGzDEvc7PbdSQnD8iNest%2b2V6xVYmNuO8WGBIjlM059MZbR45Cc6",
    "metin": "fccdb6bf771a",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Bilgisayar ve Öğretim Teknolojileri Eğitimi": "I ADEDİ AÇIKLAMA NUMARASI ÜNVANI DERECE Bilgisayar ve Öğretim Teknolojileri Eğitimi Bilim alanında doçent ünvanı almış olmak. Eğitimd",
      "Rehberlik ve Psikolojik Danışmanlık": "üm konularında çalışmalar yapmış olmak. Rehberlik ve Psikolojik Danışmanlık Bilim alanında doçent ünvanı almış olmak. Çocuk v",
@@ -6974,7 +7929,7 @@
    "ozel_baslik": true,
    "metin": "7c5362e19a66",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Uluslararası İlişkiler": "ta Doğu, İran, İsrail, Doçent 3 1 04/01 Uluslararası İlişkiler Jeopolitik ve Türk Dış Politikası konularında Siy"
     }
@@ -6992,7 +7947,7 @@
    "kontrol_edildi": false,
    "metin": "441359581f96",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Cerrahi": "an Nitelikler Ana Bilim Dalı Yüksekokul Cerrahi Tıp Bilimleri Bölümü, Anesteziyoloji ve Reanimasy",
      "Halkla İlişkiler ve Tanıtım": "ak. Anabilim Dalı 1. Doktora derecesini Halkla İlişkiler ve Tanıtım alanından, doçentlik ünvanını Halkla İlişkiler ve",
@@ -7100,7 +8055,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=vwajiAXW5gX8vectX0EQecruPC%2fba7Jh6ir2zkQfNsLZjvYwbyrhuEilSuyKGMWPkGMFBlTQc5i%2b1jaoXdmE3S1p2HXNE%2bD9MwsqzxQrxX8N0PoeU5T41TJBXHpwycBI",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Mimarlık": "ans düzeyinde eğitim veren fakültelerin mimarlık programından mezun olmak. En az (B) sınıfı sürücü"
     },
@@ -7125,6 +8080,29 @@
     ],
     "o": [
      "ehliyet"
+    ],
+    "kd": [
+     {
+      "ad": "Mimar",
+      "n": 3,
+      "s": {
+       "b": {
+        "Mimarlık": "ans düzeyinde eğitim veren fakültelerin mimarlık programından mezun olmak. En az (B) sınıfı sürücü"
+       },
+       "k": {
+        "P3": [
+         65,
+         65
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     }
     ]
    }
   },
@@ -7139,7 +8117,7 @@
    "kontrol_edildi": false,
    "metin": "eb7230b3f9d3",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Sosyal Bilimler": ", İDARİ VE KADRO ÜNVANI - ADEDİ İLAN NO SOSYAL BİLİMLER ARANAN NİTELİK Doktor Öğret m Profesör Doçent FAK",
      "Otomasyon": "ğ , Mak ne Mühend sl ğ veya Kontrol ve Otomasyon Öğret m 20261219 Mekatron k Mühend sl ğ bölümler",
@@ -7174,7 +8152,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=8i8EGuIBSf7Qa4NCzz%2fwNazBwAbydj85QHdFZ4qqTjldI1NqHs7FVHsHAEgihZ%2fwlE0V%2fOmxxAJ%2blyHxo2hSqPT6FTFdUWWHz4OMMPGZ7VmaE6urNjYGXcfNgSyJqbxG",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Bilgisayar Mühendisliği": "haiz olmak, b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, ele",
      "Yazılım Mühendisliği": "in dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği,",
@@ -7213,6 +8191,8 @@
      "deneyim",
      "dil"
     ],
+    "mh": 1,
+    "kv": 1,
     "kk": 1
    }
   },
@@ -7230,7 +8210,7 @@
    "ozel_baslik": true,
    "metin": "40a9ecf17e24",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Bilgisayar Mühendisliği": "nabilim Dalı Ünvan Adet Derece Açıklama Bilgisayar Mühendisliği veya Yazılım Mühendisliği Bilgisayar ve alanında",
      "Yazılım Mühendisliği": "e Açıklama Bilgisayar Mühendisliği veya Yazılım Mühendisliği Bilgisayar ve alanında doktora yapmış olup yazılı",
@@ -7264,7 +8244,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=itAksz4bepM1QFjQyzQ83TUrRziQ8BIkQEMM3b1yco4uD1sgtdyZBaG2G2qv9rbza%2bN8pAVKTZ6EHGKlFmCe%2fVdmVygcpynp977TGCdcfVkMZv6NaJjqJooIjfxOnsrq",
    "metin": "6df46ee2e962",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Mimarlık": "vanı Adet Derece Acıklama No Dalı 2026- Mimarlık ve Tasarım Arastırma Mimarlık lisans mezunu olup",
      "Tasarım": "rece Acıklama No Dalı 2026- Mimarlık ve Tasarım Arastırma Mimarlık lisans mezunu olup Mimarlık al"
@@ -7291,18 +8271,8 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=iwRHud8OELWoGmU9EWsUhHyhuKljJxJAam17zPYGqy5K64pBFHiEfzqx6fhRZgYPEPbixNlTSzwHnXKnHhc5UopS%2fIiydIBlSkyqeKjH%2b4KpUyI1pZwnMbBdLmshY9%2fU",
    "metin": "5f2d327a5042",
    "sart": {
-    "v": 14,
-    "b": {
-     "İşletme": "173 DENETİM STANDARTLARI KURUMU KONTROL İŞLETMENİ KAMU GÖZETİMİ, MUHASEBE VE VERİ HAZIRLAMA VE 20",
-     "Radyo ve Televizyon": "EKNİKERİ DENİZLİ MERKEZ - MERKEZ 3 3057 RADYO VE TELEVİZYON ÜST KURULU 202012593 78333 MEMUR TEKNİKER ANKARA"
-    },
-    "bk": [
-     "Personel",
-     "Güvenlik",
-     "Muhasebe",
-     "Turizm",
-     "Maden"
-    ]
+    "v": 19,
+    "m": 1
    }
   },
   {
@@ -7322,7 +8292,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ah8GmyYIq5rjYTkrRwvlQGgrAZJPuaIl4V7Vt%2fsvQQqzAd1e75MjCWqEpgpH2hmx9oM1vxEEtpu7Ctdy8%2bADzpHhWFkF9j38MQezNkLJc0kWxvPJV7k1Ole%2bKxCqFkoq",
    "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Hukuk": "gi Müfettiş Yardımcısının 80 (seksen)’i hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve",
      "İktisat": "80 (seksen)’i hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri",
@@ -7421,7 +8391,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=j5%2bvCkpT%2fcvOhGrVb2DiJ73%2b43yoqyGRpHJFk%2ffD1PLz%2bghXO49JhjFYLyTDC22EXhfwr1SlOLws8ABGs8S42qYy%2bw%2bj2RRX1jHlwt4L%2fe2N5VW0LxV7M73T8d%2fkapJs",
    "metin": "50c885c9ec11",
    "sart": {
-    "v": 14,
+    "v": 19,
     "m": 1,
     "dis": 1
    }
@@ -7441,7 +8411,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=4fgVHp%2fZ2cnxIEVK4b3J38s26L6Ggs57qeAZEqTOMTEMso2s7Z77j%2fUHs%2fslyE9eoLGge0p4JagpFlbMKU7oAiEuXKRQ9b9OXvw5ZrB7M7m2Vwi0D1faRR6OEsWOiWpy",
    "metin": "5c31ff45c42b",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Bilgisayar Mühendisliği": "haiz olmak, 2. Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, ele",
      "Yazılım Mühendisliği": "in dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği,",
@@ -7479,6 +8449,8 @@
      "deneyim",
      "dil"
     ],
+    "mh": 1,
+    "kv": 1,
     "kk": 1
    }
   },
@@ -7497,7 +8469,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=9bazc80KxhERycppfUv89cGsMLc0ncmjWIJ%2blN8To4p9mCfjfX%2fSUu%2bnt%2b%2f%2fvUSGeJhp2JinmSEODb4D7mSMy%2fzdwmjhfc6JGm9qT8CKVSQ5rZuPT%2bu4uJsrZUvx6EML",
    "metin": "62e5be94d767",
    "sart": {
-    "v": 14,
+    "v": 19,
     "m": 1,
     "dis": 1
    }
@@ -7517,7 +8489,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=PAiSl0%2b1lCGxSOvGnFgp1C9hMMNjvDtWIXGRkNBGY42XWaxkGCPdMzL9hEUwONqFrLXV8%2fOpsLfixNK2wbmDdoyJnbyggcdNqTbI1Ob0R339PA0XehS%2fibQYMDN1Y6NY",
    "metin": "20ee0c5f1f3e",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Bilgisayar Mühendisliği": "anı Adet Derece Açıklama No Puanı Türü -Bilgisayar Mühendisliği Lisans mezunu olmak. Tezli Yüksek Lisans yapmış o"
     },
@@ -7543,7 +8515,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=PxKTyJqS3zWL%2bM%2bzNmOl3WfVGYSPzjPcE%2f4pNAwsDrb81QaCazxS2qHPNbZuw4OCI6mELfOa%2fmNtp7jwFhcvvrFDIXNVsZKP7TjGxdSPJHK8OO1FmZ%2f%2fiMnaLLa6S2fC",
    "metin": "b0272428b717",
    "sart": {
-    "v": 14,
+    "v": 19,
     "bos": 1
    }
   },
@@ -7562,7 +8534,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=3S8K0ZpSi4AiW9%2fOSPRa7AiMyqC5zLD3P9gg09pshXaZCIPGSXli%2fOa%2bsqctg3FO%2f6MXXSd4uhkIDj4oYzM6eoWtM%2bwzjWd1TtLw8phYy4pxXfWmMzyNiRGqP7TZHBMM",
    "metin": "27f36540b6cb",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Uluslararası İlişkiler": "puana sahip olmak. (Öğretim Görevlisi, Uluslararası İlişkiler Genel Koordinatörlüğü’nde görevlendirilecektir.)",
      "Fizik": "rdinatörlüğü’nde görevlendirilecektir.) Fizik, Kimya, Biyoloji, Moleküler Biyoloji ve Genetik,",
@@ -7596,7 +8568,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ipeXAEwOZ5OCLZ9EVUnUPHr%2bkvcEJEng%2b301I4cWd%2bwOy56q%2fGbYqBKW69bBMfHDnmA6H66fl5mEj7aJ6FFAjH0R9CsSblPhLnomXu9DeSETH7lx2iaplj67Sk8UcgTo",
    "metin": "e8ac83ca4feb",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Bilgisayar ve Öğretim Teknolojileri Eğitimi": "PR. UNVAN DER AD. AÇIKLAMA Doçentliğini Bilgisayar ve Öğretim Teknolojileri Eğitimi alanında almış ÖÜ/2026-51 Eğitim Fakültesi Eğitim",
      "Eğitim Bilimleri": "nında almış ÖÜ/2026-51 Eğitim Fakültesi Eğitim Bilimleri Öğretim Teknolojileri Profesör 1 1 olmak. Eğitimd",
@@ -7683,7 +8655,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=oxGPEoPjIowWUMJUyld3dEOyj9EUoBGW2Frjb6RVxOZI564lJZJr66KYngRYJzUslBErOlilraOH0obtQMhFNcxltfQLwV%2fW9bTcdQWwcHYcvctMMvTqO2I8z4PHGJVg",
    "metin": "b92eb7e382f9",
    "sart": {
-    "v": 14,
+    "v": 19,
     "bos": 1
    }
   },
@@ -7702,7 +8674,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=FdUNVq2jLYUPecTuJGpT9NEAoLp%2bkOwfciER8p5AhAfIsIYaE7%2buaFf8bYhFr8kPsmOrVjH7drpjglLP6fm7xU8%2b671IP6z%2fFKZ8aGP1wwuGVg5mRpV60MW9lr8Q%2fc%2bk",
    "metin": "dcaec740bec8",
    "sart": {
-    "v": 14,
+    "v": 19,
     "bos": 1
    }
   },
@@ -7721,7 +8693,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=wek7FJo3Y0qNu%2biHlAXadPry5vwCOnm8uofIllFddAF%2b%2fZMZGWmi8BXE%2fhWJyIHtvCprPYCyiL91C0fEezm1GsKYcMkHQxmh7TmTThdsv6Eu6TrYtJYepCxkH55dVDHq",
    "metin": "0a9d055d8e5a",
    "sart": {
-    "v": 14,
+    "v": 19,
     "bos": 1
    }
   },
@@ -7740,7 +8712,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=1OPkkMhRsukYpZMkQ5LkddySR7JdKso%2f5rJfQ2HOA%2f6kK8HDl2eXSytqtPNcvpagJ7UGNz6%2fYxSJNbcgO%2bao6i2bvoDokezQSJdlamVIE0UdSigV5y4zJ7uhfRaiBLhk",
    "metin": "0de716e5dc61",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Harita Mühendisliği": "ans, yüksek lisans ve doktora eğitimini Harita Mühendisliği alanında tamamlamış ve ilgili alanda doçent unvan",
      "Harita": "ış ve ilgili alanda doçent unvanı almış Harita olmak. Tarımsal arazi değerlemesi, Mühendislik Mü",
@@ -7762,65 +8734,6 @@
    }
   },
   {
-   "tarih": "2026-12-15",
-   "kaynak": "kamuilan (SBB)",
-   "tur": "personel",
-   "kurum": "Emirdağ Belediye Başkanlığı",
-   "baslik": "2 Sözleşmeli Personel Alacak",
-   "ozel_baslik": true,
-   "bas": "2027-01-20",
-   "bit": "2027-01-22",
-   "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
-   "kontrol_edildi": false,
-   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=QQ6f%2bNbRNVZmH0%2bbFyXdGQFhDUIYGXLOo%2fr%2b35f1%2bhGWzQR%2fJ0gJqg5g52fSzyIOj34YmnjIjoSRf8nE1PU3MIoNAe3aDxNOcALiGsR7WJAWGGCt%2fQspxcqAW%2bBBgeBc",
-   "metin": "f91ccadede60",
-   "sart": {
-    "v": 14,
-    "b": {
-     "İnşaat Mühendisliği": "ns diiaeyinde eğitim veren fakültelerin inşaat mühendisliği program ı ndarı l Mühendis TH 1 Kadırı/Erkek P3 7",
-     "Jeodezi ve Fotogrametri": "ans düzeyinde eğitim veren fakültelerin jeodezi ve fotogrametri mühendisl iği, jeodezi ve haritacılık mühendisliğ",
-     "Jeodezi ve Haritacılık Mühendisliği": "jeodezi ve fotogrametri mühendisl iği, jeodezi ve haritacılık mühendisliği, harita 2 Mühendis I,H 5 l kadııvErkek P3 70 mühe",
-     "Harita": "i, jeodezi ve haritacılık mühendisliği, harita 2 Mühendis I,H 5 l kadııvErkek P3 70 mühendisliği",
-     "Geomatik Mühendisliği": "I,H 5 l kadııvErkek P3 70 mühendisliği, geomatik mühendisliği programından mezun olmak. -En az (B) sınıfı sürüc"
-    },
-    "k": {
-     "P3": [
-      70,
-      70
-     ]
-    },
-    "bk": [
-     "Personel",
-     "Eğitim",
-     "İletişim"
-    ],
-    "ek": {
-     "bİnşaat Mühendisliği": [
-      "ehliyet"
-     ],
-     "bJeodezi ve Fotogrametri": [
-      "ehliyet"
-     ],
-     "bJeodezi ve Haritacılık Mühendisliği": [
-      "ehliyet"
-     ],
-     "bHarita": [
-      "ehliyet"
-     ],
-     "bGeomatik Mühendisliği": [
-      "ehliyet"
-     ]
-    },
-    "e": [
-     "b"
-    ],
-    "o": [
-     "ehliyet"
-    ]
-   }
-  },
-  {
    "tarih": "2026-12-14",
    "kaynak": "kamuilan (SBB)",
    "tur": "akademik",
@@ -7835,7 +8748,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=DOpnUXU4l%2f3HQoterAy1dLvEXXAULeL7T3ptAIRRyj7TxMeRfdoQhWd%2f54pqGhXwP9AtwuvfUMxBcX9Z8fhcRFjTdBYw%2bf%2fv0KiThCafNpvY7UwKed1Clcv6jr1ILzaj",
    "metin": "a42f88cd6bbf",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Gastronomi": "/PROGRAM Turizm ve Otel Personel Daire Gastronomi ve Gastronomi ve Doçent a Üniversitesi ÖÜ2026/36",
      "Sondaj Teknolojisi": "ek Madencilik ve Dr. Meslek Yüksekokulu Sondaj Teknolojisi e ÖÜ2026/40 Yüksekokulu Maden Üyesi 1 5 Meslek Yü",
@@ -7867,7 +8780,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2bPogUm9luFY%2fqzqxUV8jbRSXEdVQHmTb64pd0gPOcMZqhqllFERuOdBGRo3VVgX1uAsBcmop%2ftSbK8gCgUftTjZAYDd4LejYfLdFhaA8qPpiUfIignB5kJcGjLFCphos",
    "metin": "fee3dde735d1",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Uluslararası Ticaret": "NİTELİĞİ NO İktisadi ve İdari Bilimler Uluslararası Ticaret ve Uluslararası Ticaret ve Bölgesel çalışmalar al",
      "Lojistik": "ası ticaret 4589 Profesör 1 1 Fakültesi Lojistik Lojistik alanlarında çalışmalar yapmış olmak. Ulu",
@@ -7908,7 +8821,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=kF1EwASNCFCuNyxRLV9KmcM6WFyvCps%2bUuevpS9psEJila%2brSH1L%2fWWwx7nxrZHuk%2bg0X5eiGcAdaX%2fnh113BuuGaChGmFPXz0TcHxocGZoI2tPPPahV4srRmFY6zT4R",
    "metin": "b02a7fd4dd19",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Grafik Tasarım": "PUANI BAŞVURU YAPILACAĞI ADRES PRG TÜRÜ Grafik Tasarım Anasanat Dalında tezli yüksek lisans yapmış Öğret",
      "Grafik": "zli yüksek lisans yapmış Öğretim olmak. Grafik, Grafik Tasarım veya Sanat ve Tasarım Anasanat Gö",
@@ -7957,7 +8870,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=zi09r3m%2bCxUGZ7v10hn3txqB7B4CpedDXsBbcEWc86vWFp64fW6wInOPW2NRYeqeJkJ0suKNqR8qNpIInhA5vvJ%2bjaTiswwooJbGHqpGDplsR3GHMYK9Y8wJdMXe1aMl",
    "metin": "3b2baf07bf2c",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Pilotaj Eğitimi": "artıyla muvazzaf subaylığa nasbedilerek pilotaj eğitimine başlatılırlar.” ve kılavuzun müteakip bölümleri",
      "Havacılık ve Uzay Mühendisliği": "İSANS PROGRAMLARI KONTENJAN KODU 1 3220 HAVACILIK VE UZAY MÜHENDİSLİĞİ 2 3219 HAVACILIK MÜHENDİSLİĞİ 3 5548 UÇAK MÜHENDİ",
@@ -8025,7 +8938,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=TulW9C1OJMOGt1ag7seJ3eTp5GKf76d4U7Bo6alC7Bwd%2bTg0tY%2beM2nkTVuxVhpydPNHxd2d%2beKHkwnl97Meo3z6qqbSJz0cIflTVxxQGyyfse0qoAOC2lP%2fQITgZRAN",
    "metin": "da825c519696",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Hemşirelik": "T DİL PUAN AÇIKLAMA NO PUANI PUANI TÜRÜ Hemşirelik lisans mezunu olup Öğretim hemşirelik alanında te",
      "İlk ve Acil Yardım": "acil yardım konulu 1 Hizmetleri Meslek İlk ve Acil Yardım 4 1 − 70 SAY Teknikler (Ders bilimsel çalışmaları",
@@ -8098,7 +9011,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=W4gb%2fACnpyIEYw1UQ1EpnV28Z0%2fyeNWFrvNdmGaMd%2f6OzKbHgeLsnjmglz2asNSyvjNPaLGv63Y4%2b9MAtvRPorTqFQxjXpIpY9bjgbfJQT0zpPpjQJe48BnCBhyaIN30",
    "metin": "0851ba42e860",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Hukuk": "unmak. Hukuk Fakültesi mezunu olup Özel Hukuk Özel Hukuk Böl. alanında doktora yapmış olmak. Ek"
     },
@@ -8122,7 +9035,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=jwlyAFinTq33oovzoCi4XYtoVAUfDTvGfEB272BsP%2fJaMZ2kBsgq94%2b%2fyR5Ucu4lQxaAxG7DPxO5qoiW6rvjOZ3s7AxHLF%2bM8hG9MWarObRLr0YV0OJZcks6ggSLITRR",
    "metin": "2c2ed6574159",
    "sart": {
-    "v": 14,
+    "v": 19,
     "bos": 1
    }
   },
@@ -8141,7 +9054,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=WEAf6jJIHFtrvs2%2flDcJsMowoJTd75P2ATe89%2bLwqx5WtNGby5rITOBVsYfZZgEQvLLIFgRZIePkuFf7Zq4FG7eaDBGEWAMQ0NTHpqnne8cFGm24C%2bF1XsLP3I5EGtaD",
    "metin": "62f00d77739a",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Fizik": "NİTELİK NO DALI/PROGRAM Doçent ünvanını Fizik bilim alanında almış Fen-Edebiyat Atom ve Molekül",
      "İktisat": "lar yapmış olmak. Doçent ünvanını Makro İktisat bilim alanında İktisadi ve İdari almış olmak, Ort",
@@ -8219,7 +9132,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ti88sIhgnNl%2bQn0D0HZrSjv6tmfqHz0Yd%2bfvR7hzpI2USCexurGIWxLlSiyKt3DfESn4oFZkr%2bXggfWnAiBk0G3xoGsVNKeiz4QezRfx7iXMeFdf%2fpoI%2bPeizJq%2bSMZ4",
    "metin": "92ba588730c0",
    "sart": {
-    "v": 14,
+    "v": 19,
     "bos": 1
    }
   },
@@ -8238,7 +9151,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ajMp%2b1oxKV%2foD9XaHNUyPBx1tNAyypEcP7SAzmxJXCvWkTSZ0tYSB9RmrzE1VHWdGtBfHgS4%2fVPm0hYoMen3tQEGabIr1vrVnDNbFqBFrIzOuGe7T9Uujf%2btYi0TMfrB",
    "metin": "2ad01ae69b7b",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "İktisat": "di ve idarî bilimler, siyasal bilgiler, iktisat, işletme, hukuk fakültelerinden ya da bunlara den",
      "İşletme": "rî bilimler, siyasal bilgiler, iktisat, işletme, hukuk fakültelerinden ya da bunlara denkliği yet",
@@ -8265,7 +9178,8 @@
      1
     ],
     "kk": 1
-   }
+   },
+   "ilan_no": "2322486"
   },
   {
    "tarih": "2026-12-11",
@@ -8282,7 +9196,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=pBCHKKEMlmU3L14gXfJxDfxozGHIcxT3d21ybcWbW68Ea%2bP%2bhMqLZDgBBBpXILEu3YkXThURRSd7aZKyKSVaY%2fih%2bMGfRLuqr0IlqdJUwan%2b%2fbr7oOLRueM%2bfCt67JpF",
    "metin": "bc2598e37f89",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Hukuk": "Bilim Dalı Prof. Doç. Üyesi Nitelikler Hukuk Medeni Usül ve İcra Özel Hukuk - 1 - (a) Fakültes",
      "Moleküler Biyoloji": "uk - 1 - (a) Fakültesi İflas Hukuku Fen Moleküler Biyoloji Moleküler Biyoloji - - 1 (b) Fakültesi ve Genetik",
@@ -8317,7 +9231,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=DatyCYaSXHDvj%2bWrBUcOVEElTQRZyIZWRgXHLGP%2bbXt%2fsM38vwyzHTQwCM6VRMcpzJTMGFtPXpPjpJPZwIQ2ajeqvls455FKGfVcZ%2fIAoRuwfRf9JG306A%2bmdOPsR8hz",
    "metin": "a913011706cb",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Sağlık Bilimleri": "reliği, Halk Sağlığı 2026/26 Doçent 1 1 Sağlık Bilimleri Ebelik Hemşireliği, Aile Hekimliği, Halk Sağlığı,",
      "Ebelik": "ığı 2026/26 Doçent 1 1 Sağlık Bilimleri Ebelik Hemşireliği, Aile Hekimliği, Halk Sağlığı, Kadın",
@@ -8363,7 +9277,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=O2k2ry0cJ6CVMg3vWo66qFBLNVgBmSVJlymcUFJ38GFKZnPhPWn82nrJGVzB4q5H5KBDcFBmas%2fRNI7vmfGXJ%2bhzSRVS1jscJ1tZw%2bxz83qe5a7W2wRdI8Rah7NwcLma",
    "metin": "ce422f47cd3a",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Bilgisayar Mühendisliği": "S ARANAN ÖZEL ŞARTLAR DALI/ PROGRAM DİL Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendi",
      "Yazılım Mühendisliği": "I/ PROGRAM DİL Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar Bili",
@@ -8426,7 +9340,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=TeHjoGZWnj79aLMHzf7hw%2b%2fmO5eY85vONfOGJMYFxzknKvlE%2fY5ywV8TB6a%2fPliSf5ViFT5%2bMK%2fk2dg%2brQ68q6oDpOYiAWCGDqOUhJrc0YpAOuNQJVjvPiqgHB2CBNM8",
    "metin": "6b34a6cb86fe",
    "sart": {
-    "v": 14,
+    "v": 19,
     "bos": 1
    }
   },
@@ -8445,7 +9359,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Plk0SpAO%2fcyRzXoqbQL3kLHSz3f6f7y06dt0N%2bBqLfxfgdlLc1PO9reDUAmXTgVjUZfwRsllQ9ix55An4kI%2bhd1NCMNR1Vb%2bZ4fA4Frs7nuWVa%2fnMS%2bJbKK6Nl9TRrJt",
    "metin": "da7010b2f199",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Endüstri Mühendisliği": "i, Teknoloji Yol Rafet Kayış Endüstri 1 Endüstri Mühendisliği Profesör 1 1 Haritalaması Konularında Çalışmalar",
      "Antropoloji": "nlığını İlgili Alanda Almış Olmak. Adli Antropoloji ve Adli Otopsi Alanlarında Çalışmalar 9 Tıp Fakül",
@@ -8492,7 +9406,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=azbkbHhXKpSAVWSEmI842IJI7EGww8MAutTAYNNj3ktpWnS9r0GKTJ4ZXW1ioyiN5SUKyEL92Ar7iMbzfI5vpMj7ntslh6pOS7xau%2bh1lS5%2bgHVdKmQ9wWD%2f0vZpIG2X",
    "metin": "5698d397024f",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Eğitim Bilimleri": "ek olanı değerlendirmeye alınacaktır. ❖ Eğitim Bilimleri Bölümünde yer alan anabilim dallarında (Rehberlik",
      "Rehberlik ve Psikolojik Danışmanlık": "Bölümünde yer alan anabilim dallarında (Rehberlik ve Psikolojik Danışmanlık hariç), adayın lisans mezuniyeti hangi alanda ise",
@@ -8535,7 +9449,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=xlJZqx8DMTZQ%2frQi9UN0N75JEGtZGEhRXnN2ZtsyhBd1WLjl%2b1O5gsOJYRgRTk%2fW%2bcTe4kiFtza3mbViP4mBZiM6cySBN%2bMw6CliPRNpaveffl6Rn3CcMnzRgadIejC%2f",
    "metin": "e0bcc70d35a9",
    "sart": {
-    "v": 14,
+    "v": 19,
     "bk": [
      "Hava Savunma",
      "İstihkam",
@@ -8577,7 +9491,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=vuX%2fA2Yk8sX%2bimGZOtmrQV9OIr%2b6Fmpj5s6hizJsfxk%2fllFU3jYOj07jz%2bdNSYOOCr0d3%2fZEIgX%2bDkgS2aUtP%2bJEMORAHMhPGFI5fPE7bEYfmkw2IwFSoYI6bUINs6AE",
    "metin": "0b02cd6fbea7",
    "sart": {
-    "v": 14,
+    "v": 19,
     "bk": [
      "Güvenlik",
      "Eğitim",
@@ -8602,7 +9516,7 @@
   },
   {
    "tarih": "2026-12-07",
-   "kaynak": "kamuilan (SBB)",
+   "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "Tarım ve Orman Bakanlığı",
    "baslik": "24 Tarım ve Orman Uzman Yardımcısı Alacak",
@@ -8610,40 +9524,42 @@
    "bas": "2026-12-14",
    "bit": "2026-12-31",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.ilan.gov.tr/ilan/2316149/ilan",
    "kontrol_edildi": false,
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2fE8dQnomRws7q19k8OC42nGgPcQKf7X0AHMxDuUjtDjADYm4nRvzavkyYq9QUoifuN6Eh1vHShFisThzoo66yAeigvuvm6GErjUqJa0cRpK2r9zPeRbuSGKKIpoU3kn5",
    "metin": "af2f98b66742",
+   "mk": "ilan",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Genel Kültür": "gerçekleştirilecektir. Yazılı sınav; a. Genel kültür ve genel yetenek (yüzde on), b. Bakanlığın yapısı",
-     "Ekoloji": "NO (MESLEKİ ALAN) SAYISI TÜRÜ Botanik, Ekoloji, Zooloji, Toprak Bilimi, Bitki Besleme, Bahçe Bit",
-     "Bahçe Bitkileri": "Zooloji, Toprak Bilimi, Bitki Besleme, Bahçe Bitkileri Ziraat Mühendisliği (Meyvecilik, Sebzecilik, Bağc",
-     "Ziraat Mühendisliği": "Bilimi, Bitki Besleme, Bahçe Bitkileri Ziraat Mühendisliği (Meyvecilik, Sebzecilik, Bağcılık), Tarla Bitkile",
-     "Bağcılık": "t Mühendisliği (Meyvecilik, Sebzecilik, Bağcılık), Tarla Bitkileri (Baklagiller, Tahıllar, 1 Lisan",
-     "Tarla Bitkileri": "iği (Meyvecilik, Sebzecilik, Bağcılık), Tarla Bitkileri (Baklagiller, Tahıllar, 1 Lisans Programından 6 K",
-     "Bitki Koruma": "ri Bitkileri, Çayır ve Mera Bitkileri), Bitki Koruma (Bitki mezun olmak. Mikolojisi, Bitki Bakteriyolo",
+     "Tarım": "gililere yazılı olarak bildirilecektir. TARIM VE ORMAN UZMAN YARDIMCISI NİTELİK TABLOSU SIRA NO",
+     "Ziraat Mühendisliği": "ARIŞMA SINAVI KONULARI (MESLEKİ ALAN) 1 Ziraat Mühendisliği Lisans Programından mezun olmak. 6 KPSS-P3 Botani",
+     "Ekoloji": "amından mezun olmak. 6 KPSS-P3 Botanik, Ekoloji, Zooloji, Toprak Bilimi, Bitki Besleme, Bahçe Bit",
+     "Bahçe Bitkileri": "Zooloji, Toprak Bilimi, Bitki Besleme, Bahçe Bitkileri (Meyvecilik, Sebzecilik, Bağcılık), Tarla Bitkile",
+     "Bağcılık": "ahçe Bitkileri (Meyvecilik, Sebzecilik, Bağcılık), Tarla Bitkileri (Baklagiller, Tahıllar, Endüstr",
+     "Tarla Bitkileri": "eri (Meyvecilik, Sebzecilik, Bağcılık), Tarla Bitkileri (Baklagiller, Tahıllar, Endüstri Bitkileri, Çayır",
+     "Bitki Koruma": "ri Bitkileri, Çayır ve Mera Bitkileri), Bitki Koruma (Bitki Mikolojisi, Bitki Bakteriyolojisi, Bitki V",
      "Tarım Ekonomisi": "tki Bakteriyolojisi, Bitki Virolojisi), Tarım Ekonomisi, Genel Zootekni, Tarım Makinaları, Tarımsal Yapıl",
-     "Zootekni": "tki Virolojisi), Tarım Ekonomisi, Genel Zootekni, Tarım Makinaları, Tarımsal Yapılar ve Sulama Gıd",
-     "Tarım Makinaları": "jisi), Tarım Ekonomisi, Genel Zootekni, Tarım Makinaları, Tarımsal Yapılar ve Sulama Gıda Mühendisliği Gıd",
-     "Tarımsal Yapılar ve Sulama": "misi, Genel Zootekni, Tarım Makinaları, Tarımsal Yapılar ve Sulama Gıda Mühendisliği Gıda Hijyeni ve Sanitasyonu, Gı",
-     "Gıda Mühendisliği": "Makinaları, Tarımsal Yapılar ve Sulama Gıda Mühendisliği Gıda Hijyeni ve Sanitasyonu, Gıda Biyokimyası, Gı",
-     "Gıda Teknolojisi": "Analizleri, Gıda Kimyası, mezun olmak. Gıda Teknolojisi, Gıda Kalite Kontrolü, Gıda Muhafaza Teknikleri V",
-     "Veteriner": "lite Kontrolü, Gıda Muhafaza Teknikleri Veteriner Lisans Anatomi, Hayvan Refahı, Yemler/Yem Hijyeni",
-     "Beslenme": "PSS-P3 Epidemiyoloji, Hayvan Besleme ve Beslenme Hastalıkları, Hayvan Islahı, olmak. Et Hijyeni/Mu",
-     "İstatistik": "olojisi, Enfeksiyöz Hayvan Hastalıkları İstatistik Lisans Temel İstatistik, Betimsel İstatistik ve H",
-     "Kamu Yönetimi": "tatiksel Deney Tasarımı, Zaman Serileri Kamu Yönetimi, İktisat, Maliye, İşletme, KPSS-P14 Maliye Teoris",
-     "İktisat": "Tasarımı, Zaman Serileri Kamu Yönetimi, İktisat, Maliye, İşletme, KPSS-P14 Maliye Teorisi (Kamu G",
-     "Maliye": "Zaman Serileri Kamu Yönetimi, İktisat, Maliye, İşletme, KPSS-P14 Maliye Teorisi (Kamu Gelir ve",
-     "İşletme": "erileri Kamu Yönetimi, İktisat, Maliye, İşletme, KPSS-P14 Maliye Teorisi (Kamu Gelir ve Giderleri",
-     "Çalışma Ekonomisi": "e Giderleri, Kamu Borçları ve Bütçesi), Çalışma Ekonomisi ve KPSS-P19 Maliye Politikası, Vergi Hukuku ve Tü",
-     "Siyaset Bilimi": "isadi Analiz), İktisat Politikası, Para Siyaset Bilimi ve Kamu KPSS-P29 Teorisi ve Politikası, Uluslarar",
-     "Muhasebe": "isans KPSS-P39 İktisadi Sorunlar, Genel Muhasebe, Mali Tablolar Analizi Programlarının birinden me",
-     "Bilgisayar": "si, SQL, Veri Yapıları ve Algoritmalar, Bilgisayar Bilgisayar Mühendisliği Ağları, İnternet ve Bilgi",
-     "Bilgisayar Mühendisliği": "ri Yapıları ve Algoritmalar, Bilgisayar Bilgisayar Mühendisliği Ağları, İnternet ve Bilgi Güvenliği, Yazılım Mühe",
-     "Yazılım Mühendisliği": "ği Ağları, İnternet ve Bilgi Güvenliği, Yazılım Mühendisliği, Yapısal 7 Lisans Programından 2 KPSS-P3 Programl",
-     "Yazılım Geliştirme": "maları, Yazılım Test Süreçleri, Güvenli Yazılım Geliştirme, İş ve Sistem Analizi İlanen duyurulur. İletişim"
+     "Zootekni": "tki Virolojisi), Tarım Ekonomisi, Genel Zootekni, Tarım Makinaları, Tarımsal Yapılar ve Sulama 2 G",
+     "Tarım Makinaları": "jisi), Tarım Ekonomisi, Genel Zootekni, Tarım Makinaları, Tarımsal Yapılar ve Sulama 2 Gıda Mühendisliği L",
+     "Tarımsal Yapılar ve Sulama": "misi, Genel Zootekni, Tarım Makinaları, Tarımsal Yapılar ve Sulama 2 Gıda Mühendisliği Lisans Programından mezun olm",
+     "Gıda Mühendisliği": "akinaları, Tarımsal Yapılar ve Sulama 2 Gıda Mühendisliği Lisans Programından mezun olmak. 2 KPSS-P3 Gıda H",
+     "Gıda Teknolojisi": "olojisi, Gıda Analizleri, Gıda Kimyası, Gıda Teknolojisi, Gıda Kalite Kontrolü, Gıda Muhafaza Teknikleri 3",
+     "Veteriner": "te Kontrolü, Gıda Muhafaza Teknikleri 3 Veteriner Lisans Programından mezun olmak. 6 KPSS-P3 Anatom",
+     "Beslenme": "tekni, Epidemiyoloji, Hayvan Besleme ve Beslenme Hastalıkları, Hayvan Islahı, Et Hijyeni/Muayenesi",
+     "İstatistik": "ojisi, Enfeksiyöz Hayvan Hastalıkları 4 İstatistik Lisans Programından mezun olmak. 4 KPSS-P12 Temel",
+     "Kamu Yönetimi": "tiksel Deney Tasarımı, Zaman Serileri 5 Kamu Yönetimi, İktisat, Maliye, İşletme, Çalışma Ekonomisi ve E",
+     "İktisat": "sarımı, Zaman Serileri 5 Kamu Yönetimi, İktisat, Maliye, İşletme, Çalışma Ekonomisi ve Endüstri İ",
+     "Maliye": "aman Serileri 5 Kamu Yönetimi, İktisat, Maliye, İşletme, Çalışma Ekonomisi ve Endüstri İlişkiler",
+     "İşletme": "ileri 5 Kamu Yönetimi, İktisat, Maliye, İşletme, Çalışma Ekonomisi ve Endüstri İlişkileri, Siyase",
+     "Çalışma Ekonomisi ve Endüstri İlişkileri": "amu Yönetimi, İktisat, Maliye, İşletme, Çalışma Ekonomisi ve Endüstri İlişkileri, Siyaset Bilimi ve Kamu Yönetimi Lisans Programla",
+     "Siyaset Bilimi ve Kamu Yönetimi": "lışma Ekonomisi ve Endüstri İlişkileri, Siyaset Bilimi ve Kamu Yönetimi Lisans Programlarının birinden mezun olmak. 3 KPS",
+     "Muhasebe": "sadı ve Güncel İktisadi Sorunlar, Genel Muhasebe, Mali Tablolar Analizi 6 Matematik Lisans Program",
+     "Matematik": "Genel Muhasebe, Mali Tablolar Analizi 6 Matematik Lisans Programından mezun olmak. 1 KPSS-P1 Difera",
+     "Bilgisayar Mühendisliği": "Olasılık Hesapları, Analitik Geometri 7 Bilgisayar Mühendisliği Lisans Programından mezun olmak. 2 KPSS-P3 Veri T",
+     "Yazılım Mühendisliği": "ar Ağları, İnternet ve Bilgi Güvenliği, Yazılım Mühendisliği, Yapısal Programlama ve Nesne Tabanlı Programlama",
+     "Yazılım Geliştirme": "maları, Yazılım Test Süreçleri, Güvenli Yazılım Geliştirme, İş ve Sistem Analizi İletişim Bilgileri Tarım ve"
     },
     "k": {
      "P3": [
@@ -8688,7 +9604,7 @@
      "Personel",
      "Toprak",
      "Endüstri",
-     "Matematik",
+     "Bilgisayar",
      "İletişim"
     ],
     "y": [
@@ -8717,7 +9633,7 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=0ehholofKlzhHZwoRVllDjFKhuAmkdDSnAoc0gUXLyyax8dslPM7sUvcVQZadIxkbJ1lS%2f6wyoVORPsPyJ%2ff57qgG9O4p1tzEaBLZfhlJh8CEhLZpg0isiyJhWsnUwcd",
    "metin": "c24a1d57c8f6",
    "sart": {
-    "v": 14,
+    "v": 19,
     "b": {
      "Harita Mühendisliği": "ans düzeyinde eğitim veren fakültelerin harita mühendisliği, jeodezi En az ve fotogrametri Kadın/ 75 1 Mühend",
      "Jeodezi": "veren fakültelerin harita mühendisliği, jeodezi En az ve fotogrametri Kadın/ 75 1 Mühendis TH 5 1"

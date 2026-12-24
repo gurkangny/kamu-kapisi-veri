@@ -2,7 +2,7 @@ name: sart-cikar
 on:
   push:
     branches: [main]
-    paths: ['metinler/**', sart.py, bolumler.json]
+    paths: ['metinler/**', sart.py, bolumler.json, elle.json]
 permissions:
   contents: write
 concurrency: sart

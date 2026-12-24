@@ -1,0 +1,356 @@
+{
+ "ipekyolu|2027-01-20": [
+  {
+   "ad": "Uzman",
+   "n": 1,
+   "s": {
+    "mh": 1,
+    "b": {
+     "İşletme": "",
+     "İktisat": "",
+     "İstatistik": "",
+     "Ekonometri": "",
+     "Çalışma Ekonomisi ve Endüstri İlişkileri": "",
+     "Hukuk": "",
+     "Maliye": "",
+     "Kamu Yönetimi": "",
+     "Siyaset Bilimi ve Kamu Yönetimi": "",
+     "Uluslararası İlişkiler": "",
+     "Siyaset Bilimi ve Uluslararası İlişkiler": ""
+    },
+    "k": {
+     "P1": [
+      80,
+      80
+     ],
+     "P2": [
+      80,
+      80
+     ],
+     "P3": [
+      80,
+      80
+     ],
+     "P12": [
+      80,
+      80
+     ],
+     "P13": [
+      80,
+      80
+     ],
+     "P14": [
+      80,
+      80
+     ],
+     "P19": [
+      80,
+      80
+     ],
+     "P24": [
+      80,
+      80
+     ],
+     "P25": [
+      80,
+      80
+     ],
+     "P26": [
+      80,
+      80
+     ],
+     "P29": [
+      80,
+      80
+     ],
+     "P34": [
+      80,
+      80
+     ],
+     "P39": [
+      80,
+      80
+     ]
+    },
+    "sr": [
+     {
+      "k": "yds",
+      "a": "Yabancı dil",
+      "t": "YDS en az C düzeyi",
+      "q": "İlanda istenen İngilizce sınav puanın var mı? (YDS en az C düzeyi)"
+     }
+    ]
+   }
+  },
+  {
+   "ad": "Destek Personeli (Büro Görevlisi)",
+   "n": 1,
+   "s": {
+    "b": {
+     "İşletme": "ALAN: İşletme, İktisat, Ekonometri, Maliye, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi. Taban puanı 70",
+     "İktisat": "ALAN: İşletme, İktisat, Ekonometri, Maliye, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi. Taban puanı 70",
+     "Ekonometri": "ALAN: İşletme, İktisat, Ekonometri, Maliye, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi. Taban puanı 70",
+     "Maliye": "ALAN: İşletme, İktisat, Ekonometri, Maliye, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi. Taban puanı 70",
+     "Kamu Yönetimi": "ALAN: İşletme, İktisat, Ekonometri, Maliye, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi. Taban puanı 70",
+     "Siyaset Bilimi ve Kamu Yönetimi": "ALAN: İşletme, İktisat, Ekonometri, Maliye, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi. Taban puanı 70"
+    },
+    "k": {
+     "P1": [
+      70,
+      70
+     ],
+     "P2": [
+      70,
+      70
+     ],
+     "P3": [
+      70,
+      70
+     ],
+     "P14": [
+      70,
+      70
+     ],
+     "P15": [
+      70,
+      70
+     ],
+     "P16": [
+      70,
+      70
+     ],
+     "P19": [
+      70,
+      70
+     ],
+     "P20": [
+      70,
+      70
+     ],
+     "P21": [
+      70,
+      70
+     ],
+     "P24": [
+      70,
+      70
+     ],
+     "P25": [
+      70,
+      70
+     ],
+     "P26": [
+      70,
+      70
+     ],
+     "P29": [
+      70,
+      70
+     ],
+     "P30": [
+      70,
+      70
+     ],
+     "P31": [
+      70,
+      70
+     ]
+    }
+   }
+  }
+ ],
+ "kiyi emniyeti|2026-12-25|10": [
+  {
+   "ad": "Tahlisiyeci",
+   "n": 8,
+   "s": {
+    "g": {
+     "onlisans": "Herhangi bir ön lisans programından mezun olmak. KPSSP93"
+    },
+    "k": {
+     "P93": [
+      0,
+      0
+     ]
+    },
+    "kv": 1,
+    "y": [
+     36,
+     "gun",
+     1
+    ],
+    "sr": [
+     {
+      "k": "gemiadami",
+      "a": "Gemiadamı belgesi",
+      "t": "En az Gemici veya Yağcı gemiadamı yeterlik belgesi",
+      "q": "Gemici veya Yağcı gemiadamı yeterlik belgen var mı?"
+     },
+     {
+      "k": "deniz1",
+      "a": "Deniz tecrübesi",
+      "t": "En az 1 yıl deniz hizmeti",
+      "q": "En az 1 yıl belgeli deniz hizmetin var mı?"
+     }
+    ]
+   }
+  },
+  {
+   "ad": "Tahlisiyeci-Şoför",
+   "n": 2,
+   "s": {
+    "g": {
+     "onlisans": "Herhangi bir ön lisans programından mezun olmak. KPSSP93"
+    },
+    "k": {
+     "P93": [
+      0,
+      0
+     ]
+    },
+    "kv": 1,
+    "y": [
+     36,
+     "gun",
+     1
+    ],
+    "o": [
+     "ehliyet"
+    ],
+    "e": [
+     "ce"
+    ],
+    "sr": [
+     {
+      "k": "gemiadami",
+      "a": "Gemiadamı belgesi",
+      "t": "En az Gemici veya Yağcı gemiadamı yeterlik belgesi",
+      "q": "Gemici veya Yağcı gemiadamı yeterlik belgen var mı?"
+     }
+    ]
+   }
+  }
+ ],
+ "ankara kalkinma|2027-01-11": [
+  {
+   "ad": "Uzman",
+   "n": 1,
+   "s": {
+    "b": {
+     "İstatistik": "Tablo 2: Uzman Personel Alımı Yapılacak Bölümler, KPSS P3",
+     "Ekonometri": "Tablo 2: Uzman Personel Alımı Yapılacak Bölümler, KPSS P3",
+     "İstatistik ve Bilgisayar Bilimleri": "Tablo 2: Uzman Personel Alımı Yapılacak Bölümler, KPSS P3",
+     "İşletme": "Tablo 2: Uzman Personel Alımı Yapılacak Bölümler, KPSS P3",
+     "İktisat": "Tablo 2: Uzman Personel Alımı Yapılacak Bölümler, KPSS P3",
+     "Ekonomi": "Tablo 2: Uzman Personel Alımı Yapılacak Bölümler, KPSS P3",
+     "Çalışma Ekonomisi ve Endüstri İlişkileri": "Tablo 2: Uzman Personel Alımı Yapılacak Bölümler, KPSS P3",
+     "Maliye": "Tablo 2: Uzman Personel Alımı Yapılacak Bölümler, KPSS P3",
+     "Sosyoloji": "Tablo 2: Uzman Personel Alımı Yapılacak Bölümler, KPSS P3"
+    },
+    "k": {
+     "P3": [
+      80,
+      80
+     ]
+    },
+    "sr": [
+     {
+      "k": "yds70",
+      "a": "Yabancı dil",
+      "t": "İngilizce YDS en az 70",
+      "q": "İngilizceden YDS 70 veya eşdeğer puanın var mı?"
+     }
+    ]
+   }
+  },
+  {
+   "ad": "Destek Personeli (Büro Görevlisi)",
+   "n": 1,
+   "s": {
+    "b": {
+     "Görsel İletişim Tasarımı": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+     "Görsel Sanatlar": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+     "Görsel Sanatlar ve İletişim Tasarımı": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+     "Grafik": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+     "Grafik Tasarımı": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+     "İletişim": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+     "İletişim Bilimleri": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+     "İletişim Sanatları": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+     "İletişim Tasarımı ve Yönetimi": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+     "İletişim ve Tasarımı": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+     "Medya ve İletişim": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+     "Medya ve Görsel Sanatlar": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+     "Radyo, Televizyon ve Sinema": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+     "Reklam Tasarımı ve İletişimi": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+     "Reklamcılık": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+     "Sinema ve Dijital Medya": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+     "Sinema ve Televizyon": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+     "Yeni Medya": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+     "Yeni Medya ve İletişim": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+     "Fotoğraf": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3",
+     "Fotoğraf ve Video": "Tablo 3: Destek Personeli Alımı Yapılacak Bölümler, KPSS P3"
+    },
+    "k": {
+     "P3": [
+      70,
+      70
+     ]
+    }
+   }
+  }
+ ],
+ "saglik bakanligi|2026-12-28|8939": [
+  {
+   "ad": "Temizlik Görevlisi",
+   "n": 7209,
+   "s": {
+    "g": {
+     "ortaogretim": "En az 5 yıllık ilkokul mezunu olmak",
+     "onlisans": "En az 5 yıllık ilkokul mezunu olmak",
+     "lisans": "En az 5 yıllık ilkokul mezunu olmak"
+    },
+    "ks": 1,
+    "y": [
+     40,
+     "doldurmamis",
+     1
+    ]
+   }
+  },
+  {
+   "ad": "Güvenlik Görevlisi (Silahsız)",
+   "n": 874,
+   "s": {
+    "g": {
+     "ortaogretim": "İlköğretim, ortaöğretim, ön lisans veya lisans mezunu olmak",
+     "onlisans": "İlköğretim, ortaöğretim, ön lisans veya lisans mezunu olmak",
+     "lisans": "İlköğretim, ortaöğretim, ön lisans veya lisans mezunu olmak"
+    },
+    "ks": 1,
+    "y": [
+     40,
+     "doldurmamis",
+     1
+    ],
+    "o": [
+     "guvenlik"
+    ]
+   }
+  },
+  {
+   "ad": "Klinik Destek Elemanı (Hastane)",
+   "n": 856,
+   "s": {
+    "b": {
+     "Sağlık Hizmetleri": "Sağlık Hizmetleri Alanı: hemşire, ebe yardımcılığı, sağlık bakım teknisyenliği dalları"
+    },
+    "ks": 1,
+    "y": [
+     40,
+     "doldurmamis",
+     1
+    ]
+   }
+  }
+ ]
+}
