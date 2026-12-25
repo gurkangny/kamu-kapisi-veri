@@ -121,12 +121,14 @@ def main():
     sinir = (BUGUN - datetime.timedelta(days=SAKLA)).isoformat()
     tum = sorted([d for d in eski['duyurular'] + yeni if d['tarih'] >= sinir or d.get('bit', '') >= BUGUN.isoformat()], key=lambda d: (d['tarih'], d['kurum']), reverse=True)
     eksik_metinler(tum)
+    gizli = eski.get('gizli', [])
+    sart.esle(tum, gizli)
     sart.isle(tum)
     metin_temizle(tum)
     islenen = {k: v for k, v in islenen.items() if v >= sinir}
     if not islenen:
         sys.exit('Hiçbir kaynak okunamadı: ' + '; '.join(hatalar[:5]))
-    json.dump({'guncelleme': datetime.datetime.utcnow().strftime('%Y-%m-%dT%H:%MZ'), 'hatalar': hatalar[:20], 'gizli': eski.get('gizli', []), 'duyurular': tum},
+    json.dump({'guncelleme': datetime.datetime.utcnow().strftime('%Y-%m-%dT%H:%MZ'), 'hatalar': hatalar[:20], 'gizli': gizli, 'duyurular': tum},
               open('duyurular.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     json.dump(islenen, open('islenen.json', 'w'), indent=0)
     print(len(yeni), 'yeni,', len(tum), 'toplam,', len(hatalar), 'hata')
@@ -134,6 +136,7 @@ def main():
 if __name__ == '__main__':
     if '--sart' in sys.argv:   # yalnızca yüklenen metinlerden şart çıkar
         d = oku('duyurular.json', {'duyurular': []})
+        sart.esle(d['duyurular'], d.setdefault('gizli', []))
         sart.isle(d['duyurular'])
         json.dump(d, open('duyurular.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     else: main()
