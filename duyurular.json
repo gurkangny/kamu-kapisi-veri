@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T06:05Z",
+ "guncelleme": "2026-12-25T09:01Z",
  "hatalar": [],
  "gizli": [
   "2307838",
@@ -12,75 +12,55 @@
  "duyurular": [
   {
    "tarih": "2026-12-25",
-   "kaynak": "Resmî Gazete",
+   "goruldu": true,
+   "kaynak": "ilan.gov.tr",
    "tur": "personel",
-   "kurum": "İçişleri Bakanlığı",
-   "baslik": "Personel alımı ilanı",
-   "ozet": "İçişleri Bakanlığından: İL PLANLAMA UZMAN YARDIMCISI GİRİŞ (SÖZLÜ) SINAV DUYURUSU İçişleri Bakanlığı taşra teşkilatında Genel İdare Hizmetleri Sınıfında boş bulunan 20 İl Planlama Uzman Yardımcısı kadrosuna Ek-1 sayılı tabloya uygun olarak personel istihdam edilmek üzere 06-07 Mayıs 2027 tarihleri a",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-7.pdf",
+   "kurum": "Şırnak Üniversitesi Rektörlüğü",
+   "baslik": "16 Sözleşmeli Personel Alacak",
+   "ozel_baslik": true,
+   "ozet": "",
+   "url": "https://www.ilan.gov.tr/ilan/2338756/ilan",
+   "ilan_no": "2338756",
    "kontrol_edildi": false,
-   "metin": "d710e5092132",
-   "sart": {
-    "v": 19,
-    "b": {
-     "İktisat": "ağılım tablosu (Ek-1) SİYASAL BİLGİLER, İKTİSAT, S.N. İL ADI İŞLETME, İKTİSADİ VE İDARİ HUKUK FAK",
-     "İşletme": "SİYASAL BİLGİLER, İKTİSAT, S.N. İL ADI İŞLETME, İKTİSADİ VE İDARİ HUKUK FAKÜLTESİ BİLİMLER FAKÜL"
-    },
-    "k": {
-     "P33": [
-      70,
-      70
-     ],
-     "P4": [
-      70,
-      70
-     ]
-    },
-    "bk": [
-     "Personel",
-     "Fotoğraf"
-    ],
-    "y": [
-     35,
-     "doldurmamis",
-     1
-    ],
-    "o": [
-     "dil"
-    ]
-   }
+   "bas": "2026-12-25",
+   "bit": "2027-01-11",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=boCPjgPZKZ3NBv%2fz7HLJoqY7ZH%2b%2bzHa8HbXS7DIbQOeDEzNWzCr1SFaT8AJpmWLtCzZse%2bmgbK3YEZX31QYs32DPlbQIYcErplIVJoNbT0nLFDMVHjgsc7e6Md9J86b9",
+   "metin": "af51196dee2d",
+   "mk": "ilan"
   },
   {
    "tarih": "2026-12-25",
    "kaynak": "Resmî Gazete",
    "tur": "personel",
    "kurum": "İçişleri Bakanlığı",
-   "baslik": "Personel alımı ilanı",
+   "baslik": "10 İl Planlama Uzman Yardımcısı Alacak",
+   "ozet": "İçişleri Bakanlığından: İL PLANLAMA UZMAN YARDIMCISI GİRİŞ (SÖZLÜ) SINAV DUYURUSU İçişleri Bakanlığı taşra teşkilatında Genel İdare Hizmetleri Sınıfında boş bulunan 20 İl Planlama Uzman Yardımcısı kadrosuna Ek-1 sayılı tabloya uygun olarak personel istihdam edilmek üzere 06-07 Mayıs 2027 tarihleri a",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-7.pdf",
+   "kontrol_edildi": false,
+   "metin": "d710e5092132",
+   "ilan_no": "2338452",
+   "ozel_baslik": true,
+   "bas": "2027-03-26",
+   "bit": "2027-04-02",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=yLMxdmpng4RvkYxlnVm5Go6kNRRI%2bD%2bwmiSqioAuxltz7Sl0r0yvRKjDSjZ2Hqd2hXhvjJZX90SaAABWupJCovalo5geXiho98JzogogX8gGk4zgKUZS23ygkjvHuiug",
+   "mk": "ilan"
+  },
+  {
+   "tarih": "2026-12-25",
+   "kaynak": "Resmî Gazete",
+   "tur": "personel",
+   "kurum": "İçişleri Bakanlığı",
+   "baslik": "15 İçişleri Bakanlığı Dernekler Denetçi Yardımcısı Alacak",
    "ozet": "İçişleri Bakanlığından: İÇİŞLERİ BAKANLIĞI DERNEKLER DENETÇİ YARDIMCISI GİRİŞ (SÖZLÜ) SINAV İLANI İçişleri Bakanlığı merkez teşkilatında Genel İdare Hizmetleri Sınıfında boş bulunan 15 adet İçişleri Bakanlığı Dernekler Denetçi Yardımcısı kadrosuna personel istihdam edilmek üzere 03-04 Mayıs 2027 tar",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-9.pdf",
    "kontrol_edildi": false,
    "metin": "2672a489aee2",
-   "sart": {
-    "v": 19,
-    "b": {
-     "Hukuk": "En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve",
-     "İktisat": "eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerin",
-     "İşletme": "veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden veya"
-    },
-    "bk": [
-     "Personel",
-     "Fotoğraf"
-    ],
-    "f": "ı taşımak, 2- En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden veya bunlara denkliği yetkili makamlarca kabul edilen yurt içi ve yurt",
-    "y": [
-     35,
-     "doldurmamis",
-     1
-    ],
-    "o": [
-     "dil"
-    ]
-   }
+   "ilan_no": "2338450",
+   "ozel_baslik": true,
+   "bas": "2027-03-29",
+   "bit": "2027-04-02",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=LYRa0TSekO080cLYZbEVWSrr6VJsdKMS0jpP6kNs9D4k9lpGGRd3UtJS8srO%2bt%2f%2fiy4%2bnanLtKK4961WOAwqGZ55ArUXd7sVtvMLbhPW72oj9IKxlCXIxLsccFCHsTck",
+   "mk": "ilan"
   },
   {
    "tarih": "2026-12-25",
@@ -165,7 +145,7 @@
    "kaynak": "Resmî Gazete",
    "tur": "akademik",
    "kurum": "Tekirdağ Namık Kemal Üniversitesi Rektörlüğü",
-   "baslik": "Akademik personel ilanı",
+   "baslik": "28 Öğretim Üyesi Alacak",
    "ozet": "Tekirdağ Namık Kemal Üniversitesi Rektörlüğünden: AKADEMİK PERSONEL ALIM İLANI (Profesör, Doçent ve Doktor Öğretim Üyesi) Üniversitemizin aşağıda belirtilen birimlerine, 2547 sayılı Kanun, Öğretim Üyeliğine Yükselme ve Atama Yönetmeliği ve Yükseköğretim Kurulu Başkanlığınca onaylanan Üniversitemiz Ö",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-15.pdf",
    "kontrol_edildi": false,
@@ -198,14 +178,52 @@
      "Tarım"
     ],
     "c": "kadin"
-   }
+   },
+   "bas": "2026-12-25",
+   "bit": "2027-01-08",
+   "ozel_baslik": true,
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=6vacKw2e6PArMDvaEyB8ZA3IIBWsuIal%2bDzJxNBO6mdt8egVkg8WmLUlgZskjaUGql1h6Jz6LURY3DQulgAZ8nkVd0h0G5KcdivmRA%2b5aHiGcmu86jma7Fhqo125NT3E"
+  },
+  {
+   "tarih": "2026-12-25",
+   "goruldu": true,
+   "kaynak": "ilan.gov.tr",
+   "tur": "personel",
+   "kurum": "T.C. İçişleri Bakanlığı",
+   "baslik": "10 Stajyer Kontrolör Alacak",
+   "ozel_baslik": true,
+   "ozet": "",
+   "url": "https://www.ilan.gov.tr/ilan/2338448/ilan",
+   "ilan_no": "2338448",
+   "kontrol_edildi": false,
+   "bas": "2027-03-22",
+   "bit": "2027-03-26",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2bFFPY7roCU27eUU8wOQLH7pxylkBEr%2fUM9ZlklHACUbx0RUoLZ50PIPMKbwf1sw%2bhFzJu5zFFmP1N9pbVZp8K1e9MNCnsygoZUaa73%2bxigkGskL4KKC8rE7OmbCxhjr%2f",
+   "metin": "fb2f39724c68",
+   "mk": "ilan"
+  },
+  {
+   "tarih": "2026-12-25",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Milli Savunma Üniversitesi",
+   "baslik": "61 Öğretim Elemanı Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-25",
+   "bit": "2027-01-08",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=2aUWNWhFZ3axd5HtgEQ92FgSjUVd3dNktvDN%2beG9KeU1fFqBmo7UH4DzNTjFNJRgTkE5j0BqocHGpBAP0sinqgYDN%2bShzodm6Yes%2bWvs11dE2wX0ydgDcm3tOAVDrR0g",
+   "kontrol_edildi": false,
+   "metin": "01b4dc1d96cb",
+   "mk": "pdf"
   },
   {
    "tarih": "2026-12-25",
    "kaynak": "Resmî Gazete",
    "tur": "akademik",
    "kurum": "Kırklareli Üniversitesi Rektörlüğü",
-   "baslik": "Akademik personel ilanı",
+   "baslik": "17 Öğretim Üyesi Alacak",
    "ozet": "Kırklareli Üniversitesi Rektörlüğünden: Üniversitemiz birimlerinde açık bulunan ve aşağıda bölümleri/anabilim dalları- programları ile unvan ve koşulları belirtilen kadrolara 2547 sayılı Kanun'un ilgili maddeleri ile 657 sayılı Devlet Memurları Kanunu’nun 48. maddesi, Devlet Yükseköğretim Kurumların",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-16.pdf",
    "kontrol_edildi": false,
@@ -231,14 +249,65 @@
     "o": [
      "sertifika"
     ]
-   }
+   },
+   "bas": "2026-12-25",
+   "bit": "2027-01-08",
+   "ozel_baslik": true,
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=MCzmKdT9rFq4aDaspPsqhMkaFwe7vH%2bHkd3SEQCnhc8S%2fpaVKIEULNaezNRMpH81Da1sGBxvWZav920c3OaMHf4umOybH0hJBxq1QWd8gWBXlSZdhbycDMwuLSN%2blXG2"
+  },
+  {
+   "tarih": "2026-12-25",
+   "goruldu": true,
+   "kaynak": "ilan.gov.tr",
+   "tur": "personel",
+   "kurum": "Kültür ve Turizm Bakanlığı",
+   "baslik": "Kültür ve Turizm Bakanlığı Sözleşmeli Personel Alım İlanı",
+   "ozel_baslik": true,
+   "ozet": "",
+   "url": "https://www.ilan.gov.tr/ilan/2338511/ilan",
+   "ilan_no": "2338511",
+   "kontrol_edildi": false,
+   "metin": "816052600036",
+   "mk": "ilan"
+  },
+  {
+   "tarih": "2026-12-25",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Gebze Teknik Üniversitesi",
+   "baslik": "5 Adet Öğretim Üyesi Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-25",
+   "bit": "2027-01-11",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=W8fdjbGpUMR9Q1gxCyFHhcqRJCIvCSVa%2b7cxHgs4VVa%2b1hC%2b%2fwRJ%2f4TofRZfY9WPhodqWuTI8zEXd5D%2bdxCFuJdutXN4Mh3dj7xnyikKjrAkbatAeplDFDEDG76DiMr8",
+   "kontrol_edildi": false,
+   "metin": "fd2abc0b5473",
+   "mk": "pdf"
+  },
+  {
+   "tarih": "2026-12-25",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Gebze Teknik Üniversitesi",
+   "baslik": "5 Adet Öğretim Elemanı Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-25",
+   "bit": "2027-01-11",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=r9e3KKQygal6xRn6HhH10lWiG4pfx0%2bGr7u1DdpgQ0CeIpcF63EU%2bj2Tbkr28ip2AWdvZhp3DjXdmJGR2EZnxaZkxRohNY9FcEtBdJ4dF089P6GXq%2bFD%2bdtfWhfsSA%2f7",
+   "kontrol_edildi": false,
+   "metin": "af480693fbbe",
+   "mk": "pdf"
   },
   {
    "tarih": "2026-12-25",
    "kaynak": "Resmî Gazete",
    "tur": "akademik",
    "kurum": "Düzce Üniversitesi Rektörlüğü",
-   "baslik": "Akademik personel ilanı",
+   "baslik": "42 Öğretim Üyesi Alacak",
    "ozet": "Düzce Üniversitesi Rektörlüğünden: ÖĞRETİM ELEMANI ALIM İLANI Üniversitemiz birimlerine; 2547 sayılı Kanunun, 657 sayılı Kanunun ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik'in ",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-24.pdf",
    "kontrol_edildi": false,
@@ -301,14 +370,70 @@
      "Turizm"
     ],
     "l": "I NO BARAJI BARAJI Yöneylem Araştırma Endüstri Mühendisliği lisans mezunu, aynı alanda tezli 1 Mühendislik Fakültesi Endüstri Mühendi"
-   }
+   },
+   "bas": "2026-12-25",
+   "bit": "2027-01-08",
+   "ozel_baslik": true,
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=X2xHJUDTa65Srg7mmyN5%2fsBXd4zWc1x%2fgrPy1%2bJBVNHg3VZdpZKgT%2feSMWexBOWvkzuI56giGl8XWbg9iGZ7W%2fROiHjW8Yd%2bS2XOHHhEF6VuxlDnvczYzF9ZJoUYaO5w"
+  },
+  {
+   "tarih": "2026-12-25",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Düzce Üniversitesi",
+   "baslik": "6 Öğretim Elemanı Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-25",
+   "bit": "2027-01-08",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=5WpvT6sboKvinj59bN0DbD%2f9bOoo2vvVt9YVypy7NUs12VNIXP%2fE3whwq0jWZdxAXXrubsAwI1K7EYkvW2Aj9bRAE0B%2bZ7AVLbF0Ehc7%2b4Uit%2bEPlhmsUz9Kv6dEPY%2bL",
+   "kontrol_edildi": false,
+   "metin": "bb1075969723",
+   "mk": "pdf"
+  },
+  {
+   "tarih": "2026-12-25",
+   "goruldu": true,
+   "kaynak": "ilan.gov.tr",
+   "tur": "personel",
+   "kurum": "Devlet Hava Meydanları İşletmesi Genel Müdürlüğü (Dhmi)",
+   "baslik": "52 Sözleşmeli Personel Alacak",
+   "ozel_baslik": true,
+   "ozet": "",
+   "url": "https://www.ilan.gov.tr/ilan/2338471/ilan",
+   "ilan_no": "2338471",
+   "kontrol_edildi": false,
+   "bas": "2026-12-30",
+   "bit": "2027-01-06",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=vHx958C%2bIAUhK%2bvDzfTCk9Z7HT7QjEX2tHFm2CFCH%2fhS3GKonBx16SpgzZMWF5yxM5I3hKAd8v6TJg5aE%2frDxYn4qgH2G4IOquqxOe2Bu6BloPYMFSyqCuPbxp9zOn1z",
+   "metin": "ae6dd61b5b3d",
+   "mk": "ilan"
+  },
+  {
+   "tarih": "2026-12-25",
+   "goruldu": true,
+   "kaynak": "ilan.gov.tr",
+   "tur": "personel",
+   "kurum": "Devlet Hava Meydanları İşletmesi Genel Müdürlüğü (Dhmi)",
+   "baslik": "Stajyer ve Asistan Hava Trafik Kontrolörü Alacak",
+   "ozel_baslik": true,
+   "ozet": "",
+   "url": "https://www.ilan.gov.tr/ilan/2338457/ilan",
+   "ilan_no": "2338457",
+   "kontrol_edildi": false,
+   "bas": "2026-12-30",
+   "bit": "2027-01-06",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=x4e03bpxZXnB7DaULZfw8Y1qXRITaZHQ5zHm2o8aunXN%2fWz5Sb5qdcQkEpTFdO3Zie0bui3m9ZO%2fna9%2b3Y3efhEPi8%2f%2fP9mndbHnf9M69G0eFBLQ30fmemKlUIZmQNMs",
+   "metin": "51c286340706",
+   "mk": "ilan"
   },
   {
    "tarih": "2026-12-25",
    "kaynak": "Resmî Gazete",
    "tur": "akademik",
    "kurum": "Boğaziçi Üniversitesi Rektörlüğü",
-   "baslik": "Akademik personel ilanı",
+   "baslik": "3 Araştırma Görevlisi Alacak",
    "ozet": "Boğaziçi Üniversitesi Rektörlüğünden: ARAŞTIRMA GÖREVLİSİ ALIM İLANI Üniversitemize 2547 sayılı Yükseköğretim Kanunu, 657 sayılı Devlet Memurları Kanunu’nun 48. maddesinde belirtilen genel şartlar, 10/07/2018 tarih ve 30474 sayılı Resmi Gazete’de yayımlanan Genel Kadro ve Usulü Hakkında 2 Sayılı Cum",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-23.pdf",
    "kontrol_edildi": false,
@@ -324,7 +449,11 @@
     "o": [
      "dil"
     ]
-   }
+   },
+   "bas": "2026-12-25",
+   "bit": "2027-01-08",
+   "ozel_baslik": true,
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Djbn4FRePnwwPaMlmkphP3%2bSr7RRcJR5nkT%2bDp6Sk%2fJh%2fzxrzb1c0a5FtqlM0qwndsb%2blVXMxRB1ZyxXI6DrF50rcyCgu4VC4o9mgAITplMC21f%2fsXNbPhnsOYbak3p2"
   },
   {
    "tarih": "2026-12-24",
@@ -5688,7 +5817,7 @@
    "kaynak": "Resmî Gazete",
    "tur": "personel",
    "kurum": "Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğü",
-   "baslik": "Müfettiş Yardımcılığı Giriş Sınavı İlanı",
+   "baslik": "7 Sözleşmeli Personel Alacak",
    "ozet": "Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğünden: MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI Vakıflar Genel Müdürlüğü Rehberlik ve Teftiş Başkanlığında istihdam edilmek üzere, Genel İdare Hizmetleri sınıfında boş bulunan Müfettiş Yardımcılığı kadrolarına, 657 sayılı Devlet Memurları Kanununun i",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-5.pdf",
    "kontrol_edildi": false,
@@ -5726,7 +5855,10 @@
      "dil"
     ],
     "kk": 1
-   }
+   },
+   "bas": "2026-12-25",
+   "bit": "2027-01-08",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=uj3ZlB%2fF5KUVwIPaPUQMXw2n6pcmuQmvr2DdEgOHsr4IJV2votfAp8aqG1b80Jp4kF45BBt41F71UEqF611jluHje4j7lg%2bB7RtPqFAfA5rgIIyGJu06eEeURzccZi1H"
   },
   {
    "tarih": "2026-12-22",
@@ -7958,7 +8090,8 @@
     ]
    },
    "bas": "2027-01-20",
-   "bit": "2027-01-22"
+   "bit": "2027-01-22",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=MDeC%2b9NasvFA%2fyj%2fnWEIxDQ%2bDPlKo6v2riAOXIwQeMOT1qrA5g3VAbW83%2fdXITLo3vpI1I%2bwXHsnHDNB6K2mZLs5G8czxLX2DYl8UMBsJGgvbnzg0IWgXaRYM8Pf8TAQ"
   },
   {
    "tarih": "2026-12-18",
@@ -9509,36 +9642,8 @@
    "kontrol_edildi": false,
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ajMp%2b1oxKV%2foD9XaHNUyPBx1tNAyypEcP7SAzmxJXCvWkTSZ0tYSB9RmrzE1VHWdGtBfHgS4%2fVPm0hYoMen3tQEGabIr1vrVnDNbFqBFrIzOuGe7T9Uujf%2btYi0TMfrB",
    "metin": "2ad01ae69b7b",
-   "sart": {
-    "v": 19,
-    "b": {
-     "İktisat": "di ve idarî bilimler, siyasal bilgiler, iktisat, işletme, hukuk fakültelerinden ya da bunlara den",
-     "İşletme": "rî bilimler, siyasal bilgiler, iktisat, işletme, hukuk fakültelerinden ya da bunlara denkliği yet",
-     "Maliye": ", aşağıdaki dört konu grubundan oluşur: Maliye: Maliye Teorisi ve Maliye Politikası, Vergi Teori",
-     "Hukuk": "Borçlar Hukuku (Genel Esaslar), Medeni Hukuk (Aile Hukuku ve Miras Hukuku hariç), Ticaret Huku"
-    },
-    "k": {
-     "P48": [
-      80,
-      80
-     ]
-    },
-    "bk": [
-     "İdari Bilimler",
-     "Elektronik",
-     "Kargo",
-     "Fotoğraf",
-     "Muhasebe"
-    ],
-    "f": "şartları taşımak. b) En az dört yıllık lisans eğitimi veren iktisadi ve idarî bilimler, siyasal bilgiler, iktisat, işletme, hukuk fakültelerinden ya da bunlara denkliği yetkili makamlarca kabul edilen dört yıllık fakü",
-    "y": [
-     35,
-     "doldurmamis",
-     1
-    ],
-    "kk": 1
-   },
-   "ilan_no": "2322486"
+   "ilan_no": "2322486",
+   "mk": "ilan"
   },
   {
    "tarih": "2026-12-11",

@@ -1,4 +1,4 @@
-ilan.gov.tr 68 ilan okundu
-SBB 123 ilan okundu
-0 ilanin PDF metni eksik
-60 ilanin yazili metni ilan.gov.tr sayfasindan okunacak
+ilan.gov.tr 75 ilan okundu
+SBB 129 ilan okundu
+8 ilanin PDF metni eksik
+8 ilanin yazili metni ilan.gov.tr sayfasindan okunacak
