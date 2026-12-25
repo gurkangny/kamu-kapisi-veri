@@ -26,7 +26,55 @@
    "bit": "2027-01-11",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=boCPjgPZKZ3NBv%2fz7HLJoqY7ZH%2b%2bzHa8HbXS7DIbQOeDEzNWzCr1SFaT8AJpmWLtCzZse%2bmgbK3YEZX31QYs32DPlbQIYcErplIVJoNbT0nLFDMVHjgsc7e6Md9J86b9",
    "metin": "af51196dee2d",
-   "mk": "ilan"
+   "mk": "ilan",
+   "sart": {
+    "v": 19,
+    "b": {
+     "Makine Mühendisliği": "EK/KADIN 1 LİSANS KPSS P3 -Fakültelerin Makine Mühendisliği, Makine ve İmalat Mühendisliği, Makine ve Malzeme",
+     "Makine ve İmalat Mühendisliği": "S P3 -Fakültelerin Makine Mühendisliği, Makine ve İmalat Mühendisliği, Makine ve Malzeme Mühendisliği lisans Bölümlerin",
+     "Makine ve Malzeme Mühendisliği": "disliği, Makine ve İmalat Mühendisliği, Makine ve Malzeme Mühendisliği lisans Bölümlerin birinden mezun olmak. -2026 yıl",
+     "Elektrik Mühendisliği": "EK/KADIN 1 LİSANS KPSS P3 -Fakültelerin Elektrik Mühendisliği, Elektrik ve Elektronik Mühendisliği veya Elektri",
+     "Elektrik ve Elektronik Mühendisliği": "P3 -Fakültelerin Elektrik Mühendisliği, Elektrik ve Elektronik Mühendisliği veya Elektrik-Elektronik Mühendisliği lisans bölü",
+     "Elektrik-Elektronik Mühendisliği": "lektrik ve Elektronik Mühendisliği veya Elektrik-Elektronik Mühendisliği lisans bölümlerin birinden mezun olmak. -2026 yıl",
+     "Elektrik-Elektronik Teknolojisi": "SE) KPSS P94 - Ortaöğretim Kurumlarının Elektrik-Elektronik Teknolojisi Alanı ve Dallarından, Endüstriyel Otomasyon Tekno",
+     "Endüstriyel Otomasyon Teknolojileri": "ronik Teknolojisi Alanı ve Dallarından, Endüstriyel Otomasyon Teknolojileri Alanı mezun olmak. - 2026 yılı Kamu Personeli Seç"
+    },
+    "g": {
+     "onlisans": "ÖNLİSANS KPSS P93 -Herhangi bir önlisans proğramından mezun olmak. -2026 KPSS P93 puan türünden en az 70 (yetmiş) puan"
+    },
+    "k": {
+     "P3": [
+      60,
+      70
+     ],
+     "P93": [
+      60,
+      70
+     ],
+     "P94": [
+      60,
+      70
+     ]
+    },
+    "bk": [
+     "Güvenlik",
+     "Eğitim",
+     "Sosyal Güvenlik",
+     "Malzeme",
+     "Makine",
+     "Çevre"
+    ],
+    "ek": {
+     "gonlisans": [
+      "guvenlik"
+     ]
+    },
+    "o": [
+     "guvenlik",
+     "boy"
+    ],
+    "kk": 1
+   }
   },
   {
    "tarih": "2026-12-25",
@@ -43,7 +91,11 @@
    "bas": "2027-03-26",
    "bit": "2027-04-02",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=yLMxdmpng4RvkYxlnVm5Go6kNRRI%2bD%2bwmiSqioAuxltz7Sl0r0yvRKjDSjZ2Hqd2hXhvjJZX90SaAABWupJCovalo5geXiho98JzogogX8gGk4zgKUZS23ygkjvHuiug",
-   "mk": "ilan"
+   "mk": "ilan",
+   "sart": {
+    "v": 19,
+    "bos": 1
+   }
   },
   {
    "tarih": "2026-12-25",
@@ -60,7 +112,11 @@
    "bas": "2027-03-29",
    "bit": "2027-04-02",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=LYRa0TSekO080cLYZbEVWSrr6VJsdKMS0jpP6kNs9D4k9lpGGRd3UtJS8srO%2bt%2f%2fiy4%2bnanLtKK4961WOAwqGZ55ArUXd7sVtvMLbhPW72oj9IKxlCXIxLsccFCHsTck",
-   "mk": "ilan"
+   "mk": "ilan",
+   "sart": {
+    "v": 19,
+    "bos": 1
+   }
   },
   {
    "tarih": "2026-12-25",
@@ -200,7 +256,11 @@
    "bit": "2027-03-26",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2bFFPY7roCU27eUU8wOQLH7pxylkBEr%2fUM9ZlklHACUbx0RUoLZ50PIPMKbwf1sw%2bhFzJu5zFFmP1N9pbVZp8K1e9MNCnsygoZUaa73%2bxigkGskL4KKC8rE7OmbCxhjr%2f",
    "metin": "fb2f39724c68",
-   "mk": "ilan"
+   "mk": "ilan",
+   "sart": {
+    "v": 19,
+    "bos": 1
+   }
   },
   {
    "tarih": "2026-12-25",
@@ -216,7 +276,11 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=2aUWNWhFZ3axd5HtgEQ92FgSjUVd3dNktvDN%2beG9KeU1fFqBmo7UH4DzNTjFNJRgTkE5j0BqocHGpBAP0sinqgYDN%2bShzodm6Yes%2bWvs11dE2wX0ydgDcm3tOAVDrR0g",
    "kontrol_edildi": false,
    "metin": "01b4dc1d96cb",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 19,
+    "bos": 1
+   }
   },
   {
    "tarih": "2026-12-25",
@@ -268,7 +332,45 @@
    "ilan_no": "2338511",
    "kontrol_edildi": false,
    "metin": "816052600036",
-   "mk": "ilan"
+   "mk": "ilan",
+   "sart": {
+    "v": 19,
+    "b": {
+     "İktisat": "umlarının lisans düzeyinde eğitim veren İktisat, İşletme, Maliye, Muhasebe, Çalışma Ekonomisi ve",
+     "İşletme": "lisans düzeyinde eğitim veren İktisat, İşletme, Maliye, Muhasebe, Çalışma Ekonomisi ve Endüstri",
+     "Maliye": "üzeyinde eğitim veren İktisat, İşletme, Maliye, Muhasebe, Çalışma Ekonomisi ve Endüstri İlişkile",
+     "Çalışma Ekonomisi ve Endüstri İlişkileri": "ren İktisat, İşletme, Maliye, Muhasebe, Çalışma Ekonomisi ve Endüstri İlişkileri, Kamu Yönetimi veya Siyaset Bilimi ve Kamu Yöneti",
+     "Kamu Yönetimi": "lışma Ekonomisi ve Endüstri İlişkileri, Kamu Yönetimi veya Siyaset Bilimi ve Kamu Yönetimi bölümlerinde",
+     "Siyaset Bilimi ve Kamu Yönetimi": "Endüstri İlişkileri, Kamu Yönetimi veya Siyaset Bilimi ve Kamu Yönetimi bölümlerinden ya da buna denkliği Yükseköğretim K",
+     "Kimya Mühendisliği": "umlarının lisans düzeyinde eğitim veren Kimya Mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğreti"
+    },
+    "g": {
+     "ortaogretim": "ranacak şartlar: 1. Lise ve dengi okul mezunu olmak, 2. Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 2"
+    },
+    "k": {
+     "P3": [
+      70,
+      70
+     ],
+     "P94": [
+      60,
+      60
+     ]
+    },
+    "bk": [
+     "Personel",
+     "Sosyal Güvenlik",
+     "Eğitim",
+     "Muhasebe",
+     "Elektronik"
+    ],
+    "c": "erkek",
+    "o": [
+     "ehliyet",
+     "deneyim"
+    ],
+    "kk": 1
+   }
   },
   {
    "tarih": "2026-12-25",
@@ -284,7 +386,28 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=W8fdjbGpUMR9Q1gxCyFHhcqRJCIvCSVa%2b7cxHgs4VVa%2b1hC%2b%2fwRJ%2f4TofRZfY9WPhodqWuTI8zEXd5D%2bdxCFuJdutXN4Mh3dj7xnyikKjrAkbatAeplDFDEDG76DiMr8",
    "kontrol_edildi": false,
    "metin": "fd2abc0b5473",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 19,
+    "b": {
+     "Bilgisayar Mühendisliği": "Anabilim Dalı Unvan Adet Özel Şartlar - Bilgisayar Mühendisliği veya Elektrik- Elektronik Mühendisliği bölümlerin",
+     "Elektrik-Elektronik Mühendisliği": "Şartlar - Bilgisayar Mühendisliği veya Elektrik- Elektronik Mühendisliği bölümlerinin birinden lisans mezunu olmak. -İlgil",
+     "Şehir ve Bölge Planlama": "Anabilim Dalı Unvan Adet Özel Şartlar -Şehir ve Bölge Planlama Bölümü lisans mezun olmak -Şehir ve Bölge Planlam",
+     "Ekoloji": "anlama -Mekansal Planlama Sistemleri ve Ekoloji Üyesi Temelli Planlama Yaklaşımları konularında ç",
+     "İktisat": "im Dalı Unvan Adet Özel Şartlar - Makro İktisat alanında Doçent unvanına sahip olmak - Merkez ban",
+     "İşletme": "da Doçent unvanına sahip olmak 20261218 İşletme Sayısal Yöntemler Doçent 1 -Yapay Öğrenme, Veri B",
+     "Ekonomi": "olmak -Sürdürülebilir finans, finansal ekonomi ve uygulamalı mikro ekonometri alanlarında 202612",
+     "Ekonometri": "s, finansal ekonomi ve uygulamalı mikro ekonometri alanlarında 20261219 İktisat İktisat Politikası D"
+    },
+    "bk": [
+     "Makine",
+     "Finans"
+    ],
+    "l": "eya Elektrik- Elektronik Mühendisliği bölümlerinin birinden lisans mezunu olmak. -İlgili mühendislik alanlarının birinden doktora mez",
+    "o": [
+     "deneyim"
+    ]
+   }
   },
   {
    "tarih": "2026-12-25",
@@ -300,7 +423,28 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=r9e3KKQygal6xRn6HhH10lWiG4pfx0%2bGr7u1DdpgQ0CeIpcF63EU%2bj2Tbkr28ip2AWdvZhp3DjXdmJGR2EZnxaZkxRohNY9FcEtBdJ4dF089P6GXq%2bFD%2bdtfWhfsSA%2f7",
    "kontrol_edildi": false,
    "metin": "af480693fbbe",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 19,
+    "b": {
+     "Bilgisayar Mühendisliği": "Anabilim Dalı Unvan Adet Özel Şartlar - Bilgisayar Mühendisliği veya Elektrik- Elektronik Mühendisliği bölümlerin",
+     "Elektrik-Elektronik Mühendisliği": "Şartlar - Bilgisayar Mühendisliği veya Elektrik- Elektronik Mühendisliği bölümlerinin birinden lisans mezunu olmak. -İlgil",
+     "Şehir ve Bölge Planlama": "Anabilim Dalı Unvan Adet Özel Şartlar -Şehir ve Bölge Planlama Bölümü lisans mezun olmak -Şehir ve Bölge Planlam",
+     "Ekoloji": "anlama -Mekansal Planlama Sistemleri ve Ekoloji Üyesi Temelli Planlama Yaklaşımları konularında ç",
+     "İktisat": "im Dalı Unvan Adet Özel Şartlar - Makro İktisat alanında Doçent unvanına sahip olmak - Merkez ban",
+     "İşletme": "da Doçent unvanına sahip olmak 20261218 İşletme Sayısal Yöntemler Doçent 1 -Yapay Öğrenme, Veri B",
+     "Ekonomi": "olmak -Sürdürülebilir finans, finansal ekonomi ve uygulamalı mikro ekonometri alanlarında 202612",
+     "Ekonometri": "s, finansal ekonomi ve uygulamalı mikro ekonometri alanlarında 20261219 İktisat İktisat Politikası D"
+    },
+    "bk": [
+     "Makine",
+     "Finans"
+    ],
+    "l": "eya Elektrik- Elektronik Mühendisliği bölümlerinin birinden lisans mezunu olmak. -İlgili mühendislik alanlarının birinden doktora mez",
+    "o": [
+     "deneyim"
+    ]
+   }
   },
   {
    "tarih": "2026-12-25",
@@ -390,7 +534,29 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=5WpvT6sboKvinj59bN0DbD%2f9bOoo2vvVt9YVypy7NUs12VNIXP%2fE3whwq0jWZdxAXXrubsAwI1K7EYkvW2Aj9bRAE0B%2bZ7AVLbF0Ehc7%2b4Uit%2bEPlhmsUz9Kv6dEPY%2bL",
    "kontrol_edildi": false,
    "metin": "bb1075969723",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 19,
+    "b": {
+     "Endüstri Mühendisliği": "O BARAJI BARAJI 1 Mühendislik Fakültesi Endüstri Mühendisliği Yöneylem Araştırması Araştırma Görevlisi 4 1 70 5",
+     "Bilgisayar Mühendisliği": "yapıyor olmak. 2 Mühendislik Fakültesi Bilgisayar Mühendisliği Bilgisayar Yazılımı Araştırma Görevlisi 4 1 70 50",
+     "Bilgisayar": "islik Fakültesi Bilgisayar Mühendisliği Bilgisayar Yazılımı Araştırma Görevlisi 4 1 70 50 Bilgisayar",
+     "Makine Mühendisliği": "yapıyor olmak. 3 Mühendislik Fakültesi Makine Mühendisliği Makine Teorisi ve Dinamiği Araştırma Görevlisi 4",
+     "Makine": "hendislik Fakültesi Makine Mühendisliği Makine Teorisi ve Dinamiği Araştırma Görevlisi 4 1 70 50",
+     "Elektrik-Elektronik Mühendisliği": "anda tezli yüksek lisans yapıyor olmak. Elektrik-Elektronik Mühendisliği veya Elektrik Mühendisliği Bölümü lisans mezunu,",
+     "Elektrik Mühendisliği": ". Elektrik-Elektronik Mühendisliği veya Elektrik Mühendisliği Bölümü lisans mezunu, 4 Mühendislik Fakültesi Ele",
+     "Elektrik": "ültesi Elektrik-Elektronik Mühendisliği Elektrik Tesisleri Araştırma Görevlisi 4 1 70 50 aynı alan",
+     "Elektronik ve Haberleşme Mühendisliği": ". Elektrik-Elektronik Mühendisliği veya Elektronik ve Haberleşme Mühendisliği Bölümü 5 Mühendislik Fakültesi Elektrik-Elektroni",
+     "Telekomünikasyon": "ültesi Elektrik-Elektronik Mühendisliği Telekomünikasyon Araştırma Görevlisi 4 1 70 50 lisans mezunu, aynı",
+     "Yazılım Mühendisliği": "Görevlisi Bilgisayar Mühendisliği veya Yazılım Mühendisliği lisans mezunu, aynı alanlardan 6 Rektörlük Bilgi"
+    },
+    "bk": [
+     "Elektronik",
+     "Yabancı Dil",
+     "Bilgisayar"
+    ],
+    "l": "tırması Araştırma Görevlisi 4 1 70 50 Endüstri Mühendisliği lisans mezunu,aynı alanda tezli yüksek lisans yapıyor olmak. 2 Mühendisli"
+   }
   },
   {
    "tarih": "2026-12-25",
@@ -408,7 +574,36 @@
    "bit": "2027-01-06",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=vHx958C%2bIAUhK%2bvDzfTCk9Z7HT7QjEX2tHFm2CFCH%2fhS3GKonBx16SpgzZMWF5yxM5I3hKAd8v6TJg5aE%2frDxYn4qgH2G4IOquqxOe2Bu6BloPYMFSyqCuPbxp9zOn1z",
    "metin": "ae6dd61b5b3d",
-   "mk": "ilan"
+   "mk": "ilan",
+   "sart": {
+    "v": 19,
+    "b": {
+     "Hava Trafik Kontrolörü": "nları İşletmesi Genel Müdürlüğü Stajyer Hava Trafik Kontrolörü ve Asistan Hava Trafik Kontrolörü Pozisyonlarına",
+     "Hava Trafik": "n sonraki belgeler geçerlidir.) Asistan hava trafik kontrolör adayları için aranan şartlar: a) Geçerl"
+    },
+    "k": {
+     "P3": [
+      70,
+      70
+     ]
+    },
+    "bk": [
+     "Yabancı Dil",
+     "Bilgisayar",
+     "İletişim",
+     "Eğitim",
+     "Personel"
+    ],
+    "y": [
+     27,
+     "gun",
+     0
+    ],
+    "o": [
+     "dil"
+    ],
+    "kk": 1
+   }
   },
   {
    "tarih": "2026-12-25",
@@ -426,7 +621,11 @@
    "bit": "2027-01-06",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=x4e03bpxZXnB7DaULZfw8Y1qXRITaZHQ5zHm2o8aunXN%2fWz5Sb5qdcQkEpTFdO3Zie0bui3m9ZO%2fna9%2b3Y3efhEPi8%2f%2fP9mndbHnf9M69G0eFBLQ30fmemKlUIZmQNMs",
    "metin": "51c286340706",
-   "mk": "ilan"
+   "mk": "ilan",
+   "sart": {
+    "v": 19,
+    "bos": 1
+   }
   },
   {
    "tarih": "2026-12-25",
@@ -9643,7 +9842,36 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ajMp%2b1oxKV%2foD9XaHNUyPBx1tNAyypEcP7SAzmxJXCvWkTSZ0tYSB9RmrzE1VHWdGtBfHgS4%2fVPm0hYoMen3tQEGabIr1vrVnDNbFqBFrIzOuGe7T9Uujf%2btYi0TMfrB",
    "metin": "2ad01ae69b7b",
    "ilan_no": "2322486",
-   "mk": "ilan"
+   "mk": "ilan",
+   "sart": {
+    "v": 19,
+    "b": {
+     "İktisat": "di ve idarî bilimler, siyasal bilgiler, iktisat, işletme, hukuk fakültelerinden ya da bunlara den",
+     "İşletme": "rî bilimler, siyasal bilgiler, iktisat, işletme, hukuk fakültelerinden ya da bunlara denkliği yet",
+     "Maliye": ", aşağıdaki dört konu grubundan oluşur: Maliye: Maliye Teorisi ve Maliye Politikası, Vergi Teori",
+     "Hukuk": "Borçlar Hukuku (Genel Esaslar), Medeni Hukuk (Aile Hukuku ve Miras Hukuku hariç), Ticaret Huku"
+    },
+    "k": {
+     "P48": [
+      80,
+      80
+     ]
+    },
+    "bk": [
+     "İdari Bilimler",
+     "Elektronik",
+     "Kargo",
+     "Fotoğraf",
+     "Muhasebe"
+    ],
+    "f": "şartları taşımak. b) En az dört yıllık lisans eğitimi veren iktisadi ve idarî bilimler, siyasal bilgiler, iktisat, işletme, hukuk fakültelerinden ya da bunlara denkliği yetkili makamlarca kabul edilen dört yıllık fakü",
+    "y": [
+     35,
+     "doldurmamis",
+     1
+    ],
+    "kk": 1
+   }
   },
   {
    "tarih": "2026-12-11",
