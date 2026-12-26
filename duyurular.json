@@ -480,7 +480,32 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Rdh2DmBMr1NaTw93Ef9wwh3ShxFMqkG4ryFOLsxAD267BuAq4HNITXUHLHjLdCNt%2bijYUbPHTBxAh6nslAso3InGsQbjLLq2iBk3OcscBL5ttEM%2bShGwY9CtVDDHDGNo",
    "kontrol_edildi": false,
    "metin": "d9005d86eef1",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 20,
+    "b": {
+     "İktisat": "ağılım tablosu (Ek-1) SİYASAL BİLGİLER, İKTİSAT, S.N. İL ADI İŞLETME, İKTİSADİ VE İDARİ HUKUK FAK",
+     "İşletme": "SİYASAL BİLGİLER, İKTİSAT, S.N. İL ADI İŞLETME, İKTİSADİ VE İDARİ HUKUK FAKÜLTESİ BİLİMLER FAKÜL"
+    },
+    "k": {
+     "P33": [
+      70,
+      70
+     ],
+     "P4": [
+      70,
+      70
+     ]
+    },
+    "bk": [
+     "Personel",
+     "Fotoğraf"
+    ],
+    "dg": [
+     "1992-01-02",
+     "9999-12-31"
+    ]
+   }
   },
   {
    "tarih": "2026-12-25",
