@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T05:59Z",
+ "guncelleme": "2026-12-26T09:00Z",
  "hatalar": [],
  "gizli": [
   "2307838",
@@ -128,7 +128,7 @@
    "kaynak": "Resmî Gazete",
    "tur": "akademik",
    "kurum": "Konya Teknik Üniversitesi Rektörlüğü",
-   "baslik": "Akademik personel ilanı",
+   "baslik": "10 Öğretim Üyesi Alacak",
    "ozet": "Konya Teknik Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerinde boş bulunan kadrolarına, 2547 sayılı Yükseköğretim Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği hükümleri ile Yükseköğretim Kurulu Başkanlığı tarafından onaylanan yürürlü",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-15.pdf",
    "kontrol_edildi": false,
@@ -155,7 +155,11 @@
      "Endüstri",
      "Elektronik"
     ]
-   }
+   },
+   "bas": "2026-12-26",
+   "bit": "2027-01-09",
+   "ozel_baslik": true,
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=tTLGzaCHPZPypCZrtlw%2b0eErWo7UESjZXTwMghnBeamgdm99iyE71h0jgW2L24Xp6%2bkMThljT4yn9BRiO%2bkpX0LkfSOv9HdrFM%2fWIQyacVPU4vpCVhFoE8w0Z1y5%2f4FV"
   },
   {
    "tarih": "2026-12-26",
@@ -461,6 +465,22 @@
     ],
     "kk": 1
    }
+  },
+  {
+   "tarih": "2026-12-25",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "İçişleri Bakanlığı",
+   "baslik": "20 İl Planlama Uzman Yardımcısı Alacak",
+   "ozel_baslik": true,
+   "bas": "2027-03-29",
+   "bit": "2027-04-02",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Rdh2DmBMr1NaTw93Ef9wwh3ShxFMqkG4ryFOLsxAD267BuAq4HNITXUHLHjLdCNt%2bijYUbPHTBxAh6nslAso3InGsQbjLLq2iBk3OcscBL5ttEM%2bShGwY9CtVDDHDGNo",
+   "kontrol_edildi": false,
+   "metin": "d9005d86eef1",
+   "mk": "pdf"
   },
   {
    "tarih": "2026-12-25",
