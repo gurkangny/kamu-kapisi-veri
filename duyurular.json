@@ -1,27 +1,6 @@
 {
- "guncelleme": "2026-12-25T15:00Z",
- "hatalar": [
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4.htm: <urlopen error [Errno -3] Temporary failure in name resolution>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-3.htm: <urlopen error [Errno -3] Temporary failure in name resolution>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-5.htm: <urlopen error [Errno -3] Temporary failure in name resolution>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-2.htm: <urlopen error [Errno -3] Temporary failure in name resolution>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4.htm: <urlopen error [Errno -3] Temporary failure in name resolution>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-3.htm: <urlopen error [Errno -3] Temporary failure in name resolution>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-5.htm: <urlopen error [Errno -3] Temporary failure in name resolution>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-2.htm: <urlopen error [Errno -3] Temporary failure in name resolution>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4.htm: <urlopen error [Errno -3] Temporary failure in name resolution>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-3.htm: <urlopen error [Errno -3] Temporary failure in name resolution>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-5.htm: <urlopen error [Errno -3] Temporary failure in name resolution>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-2.htm: <urlopen error [Errno -3] Temporary failure in name resolution>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4.htm: <urlopen error [Errno -3] Temporary failure in name resolution>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-3.htm: <urlopen error [Errno -3] Temporary failure in name resolution>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-5.htm: <urlopen error [Errno -3] Temporary failure in name resolution>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-2.htm: <urlopen error [Errno -3] Temporary failure in name resolution>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4.htm: <urlopen error [Errno -3] Temporary failure in name resolution>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-3.htm: <urlopen error [Errno -3] Temporary failure in name resolution>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-5.htm: <urlopen error [Errno -3] Temporary failure in name resolution>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-2.htm: <urlopen error [Errno -3] Temporary failure in name resolution>"
- ],
+ "guncelleme": "2026-12-26T05:59Z",
+ "hatalar": [],
  "gizli": [
   "2307838",
   "2307880",
@@ -32,6 +11,192 @@
   "2333787"
  ],
  "duyurular": [
+  {
+   "tarih": "2026-12-26",
+   "kaynak": "Resmî Gazete",
+   "tur": "personel",
+   "kurum": "İzmir İli Dikili Belediye Başkanlığı",
+   "baslik": "Personel alımı ilanı",
+   "ozet": "İzmir İli Dikili Belediye Başkanlığından: İLK DEFA ATANMAK ÜZERE MEMUR ALIM İLANI İzmir ili Dikili Belediye Başkanlığı bünyesinde, 657 sayılı Devlet Memurları Kanununa tabi olarak istihdam edilmek üzere; Mahalli İdarelere İlk Defa Atanacaklara Dair Sınav ve Atama Yönetmeliği hükümlerine göre aşağıda",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-12.pdf",
+   "kontrol_edildi": false,
+   "metin": "4856c53c0d5e",
+   "sart": {
+    "v": 20,
+    "b": {
+     "İnşaat Mühendisliği": "ans düzeyinde eğitim veren fakültelerin İnşaat Mühendisliği programından mezun 1 Mühendis TH 8 2 Kadın/Erkek",
+     "Mimarlık": "ğitim veren fakültelerin 2 Mimar TH 6 1 Mimarlık programından mezun olmak. Kadın/Erkek P3 70 En az"
+    },
+    "k": {
+     "P3": [
+      70,
+      70
+     ]
+    },
+    "bk": [
+     "Eğitim",
+     "İnsan Kaynakları",
+     "İletişim"
+    ],
+    "ek": {
+     "bİnşaat Mühendisliği": [
+      "ehliyet"
+     ],
+     "bMimarlık": [
+      "ehliyet"
+     ]
+    },
+    "e": [
+     "b"
+    ],
+    "o": [
+     "ehliyet"
+    ]
+   }
+  },
+  {
+   "tarih": "2026-12-26",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "İhsan Doğramacı Bilkent Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "İhsan Doğramacı Bilkent Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI 2547 sayılı Yüksek Öğretim Kanununun 24. maddesi, 12 Haziran 2018 tarih ve 30449 sayılı Resmi Gazete’de yayınlanmış olan “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği”nin Doçent Kadrolarına Atanma koşullarını düzenl",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-10.pdf",
+   "kontrol_edildi": false,
+   "metin": "b1404a7d58bf",
+   "sart": {
+    "v": 20,
+    "b": {
+     "Hukuk": "D. Bilkent Üniversitesi Hukuk Fakültesi Hukuk Bölümü’ne tam gün statüde çalışacak öğretim üyesi"
+    },
+    "o": [
+     "dil"
+    ]
+   }
+  },
+  {
+   "tarih": "2026-12-26",
+   "kaynak": "Resmî Gazete",
+   "tur": "personel",
+   "kurum": "Tekirdağ Büyükşehir Belediye Başkanlığı",
+   "baslik": "Personel alımı ilanı",
+   "ozet": "Tekirdağ Büyükşehir Belediye Başkanlığından: İLK DEFA ATANMAK ÜZERE MEMUR ALIM İLANI Tekirdağ Büyükşehir Belediye Başkanlığı bünyesinde, 657 sayılı Devlet Memurları Kanunu’na tabi olarak istihdam edilmek üzere; Mahalli İdarelere İlk Defa Atanacaklara Dair Sınav ve Atama Yönetmeliği hükümlerine göre ",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-13.pdf",
+   "kontrol_edildi": false,
+   "metin": "15a7396fba71",
+   "sart": {
+    "v": 20,
+    "b": {
+     "Elektrik Mühendisliği": "ans düzeyinde eğitim veren fakültelerin elektrik mühendisliği programından Kadın/ 1 Mühendis TH 6 4 P3 70 mezun",
+     "Makine Mühendisliği": "ans düzeyinde eğitim veren fakültelerin makine mühendisliği programından Kadın/ 2 Mühendis TH 7 4 P3 70 mezun",
+     "İnşaat Mühendisliği": "ans düzeyinde eğitim veren fakültelerin inşaat mühendisliği programından Kadın/ 3 Mühendis TH 8 4 P3 70 mezun"
+    },
+    "k": {
+     "P3": [
+      70,
+      70
+     ]
+    },
+    "bk": [
+     "Eğitim",
+     "Fotoğraf",
+     "Elektronik",
+     "Kargo"
+    ],
+    "ek": {
+     "bElektrik Mühendisliği": [
+      "ehliyet"
+     ],
+     "bMakine Mühendisliği": [
+      "ehliyet"
+     ],
+     "bİnşaat Mühendisliği": [
+      "ehliyet"
+     ]
+    },
+    "e": [
+     "b"
+    ],
+    "o": [
+     "ehliyet"
+    ],
+    "kk": 1
+   }
+  },
+  {
+   "tarih": "2026-12-26",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Konya Teknik Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Konya Teknik Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerinde boş bulunan kadrolarına, 2547 sayılı Yükseköğretim Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği hükümleri ile Yükseköğretim Kurulu Başkanlığı tarafından onaylanan yürürlü",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-15.pdf",
+   "kontrol_edildi": false,
+   "metin": "0e765765317c",
+   "sart": {
+    "v": 20,
+    "b": {
+     "Mimarlık": "süstü eğitimleri ile Doçentlik ünvanını Mimarlık Mimarlık ve Tasarım 2026-23 Mimarlık Bina Bilgisi",
+     "Tasarım": "Doçentlik ünvanını Mimarlık Mimarlık ve Tasarım 2026-23 Mimarlık Bina Bilgisi Profesör 1 1 alanın",
+     "Şehir ve Bölge Planlama": "şmalar yapmış olmak. Doçentlik ünvanını Şehir ve Bölge Planlama bilim alanında almış Mimarlık ve Tasarım olmak. K",
+     "Endüstri Mühendisliği": "lmak. Lisans ve Lisansüstü eğitimlerini Endüstri Mühendisliği alanında Mühendislik ve Doğa yapmış olmak. Veri z",
+     "Performans": "lmak. Veri zarflama analizi yöntemi ile performans ölçümü 2026-26 Endüstri Mühendisliği Endüstri Müh",
+     "Harita Mühendisliği": "lmak. Lisans ve Lisansüstü eğitimlerini Harita Mühendisliği alanında Mühendislik ve Doğa 2026-28 Harita Mühen",
+     "Jeoloji Mühendisliği": "süstü eğitimleri ile Doçentlik ünvanını Jeoloji Mühendisliği alanında almış olmak. Tahribatsız test yöntemleri",
+     "Jeoloji": "2026-29 Jeoloji Mühendisliği Uygulamalı Jeoloji Profesör 1 1 yapay zekâ tabanlı modelleme teknikl",
+     "Kimya": "süstü eğitimleri ile Doçentlik ünvanını Kimya Mühendislik ve Doğa Proses ve Reaktör Mühendisliğ",
+     "Kimya Mühendisliği": "mak. Kaliksaren kimyası ile QCM 2026-30 Kimya Mühendisliği Profesör 1 1 Bilimleri Fakültesi Tasarımı sensör",
+     "Uluslararası Çalışmalar": "anik güneş hücreleri alanlarında ulusal/uluslararası çalışmalar yapmış olmak. Lisans ve Lisansüstü eğitimlerini E",
+     "Elektrik-Elektronik Mühendisliği": "lmak. Lisans ve Lisansüstü eğitimlerini Elektrik-Elektronik Mühendisliği Teknik Bilimler Meslek Kontrol ve Otomasyon Dr.Öğ",
+     "Otomasyon": "sliği Teknik Bilimler Meslek Kontrol ve Otomasyon Dr.Öğr. alanında yapmış olmak. Derin öğrenme taba"
+    },
+    "bk": [
+     "Enerji",
+     "Endüstri",
+     "Elektronik"
+    ]
+   }
+  },
+  {
+   "tarih": "2026-12-26",
+   "kaynak": "Resmî Gazete",
+   "tur": "personel",
+   "kurum": "Erzurum İli Pazaryolu Belediye Başkanlığı",
+   "baslik": "Personel alımı ilanı",
+   "ozet": "Erzurum İli Pazaryolu Belediye Başkanlığından: İLK DEFA ATANMAK ÜZERE MEMUR ALIM İLANI Erzurum ili Pazaryolu Belediye Başkanlığı bünyesinde, 657 sayılı Devlet Memurları Kanununa tabi olarak istihdam edilmek üzere; Mahalli İdarelere İlk Defa Atanacaklara Dair Sınav ve Atama Yönetmeliği hükümlerine gö",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-11.pdf",
+   "kontrol_edildi": false,
+   "metin": "ce898fc205fe",
+   "sart": {
+    "v": 20,
+    "b": {
+     "Şehir ve Bölge Planlama": "ans düzeyinde eğitim veren fakültelerin şehir ve bölge planlama programından mezun olmak. Şehir 1 TH 8 1 -İngiliz"
+    },
+    "k": {
+     "P3": [
+      70,
+      70
+     ]
+    },
+    "bk": [
+     "Eğitim",
+     "İngilizce",
+     "Fotoğraf"
+    ],
+    "ek": {
+     "bŞehir ve Bölge Planlama": [
+      "ehliyet"
+     ]
+    },
+    "e": [
+     "b"
+    ],
+    "o": [
+     "ehliyet",
+     "dil"
+    ]
+   }
+  },
   {
    "tarih": "2026-12-25",
    "goruldu": true,
