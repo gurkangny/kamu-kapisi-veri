@@ -321,6 +321,32 @@ def esle(duyurular, gizli):
     for z in at: duyurular.remove(z)
     if degisen or at: print('eslesme duzeltildi:', degisen, 'tekrar:', [z['kurum'] for z in at])
 
+def _cekirdek(k):
+    k = re.sub(r'\([^)]*\)', ' ', nor(k))
+    k = re.sub(r'^\s*t\.?c\.? |^\s*\S+ ili |baskanligi|rektorlugu', ' ', k)
+    return ' '.join(k.split())
+def rg_tekrar(duyurular):
+    """Ayni alim hem SBB/ilan.gov.tr'de hem Resmî Gazete'de cikar. Tarihsiz Resmî Gazete kaydi asil kayda katilir:
+    calisan belge baglantisi ve (asil kayit okunamadiysa) sartlar ondan alinir."""
+    def gun(t): return datetime.date.fromisoformat(t)
+    at = []
+    for r in [d for d in duyurular if d['kaynak'] == 'Resmî Gazete' and d['tur'] == 'personel' and d.get('baslik') == 'Personel alımı ilanı' and not d.get('bit')]:
+        rs = r.get('sart') or {}
+        if not rs.get('b') and not rs.get('g'): continue
+        A = [x for x in duyurular if x is not r and x['tur'] == 'personel' and x.get('bit') and _cekirdek(x['kurum']) == _cekirdek(r['kurum'])
+             and abs((gun(x['tarih']) - gun(r['tarih'])).days) <= 10]
+        A = [x for x in A if (x.get('sart') or {}).get('bos') or (set((x.get('sart') or {}).get('b') or {}) == set(rs.get('b') or {}) and (x.get('sart') or {}).get('k') == rs.get('k'))]
+        if len(A) != 1: continue
+        x = A[0]
+        if (x.get('sart') or {}).get('bos'):
+            for k in ('metin', 'sart', 'kadrolar'):
+                x.pop(k, None)
+                if k in r: x[k] = r[k]
+        x['url'], x['ozet'] = r['url'], r.get('ozet', '')
+        at.append(r)
+    for r in at: duyurular.remove(r)
+    if at: print('Resmî Gazete tekrari birlestirildi:', [r['kurum'] for r in at])
+
 def isle(duyurular):
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'elle.json')
     ELLE = json.load(open(p, encoding='utf8')) if os.path.exists(p) else {}

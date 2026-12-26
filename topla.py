@@ -124,6 +124,7 @@ def main():
     gizli = eski.get('gizli', [])
     sart.esle(tum, gizli)
     sart.isle(tum)
+    sart.rg_tekrar(tum)
     metin_temizle(tum)
     islenen = {k: v for k, v in islenen.items() if v >= sinir}
     if not islenen:
@@ -138,5 +139,6 @@ if __name__ == '__main__':
         d = oku('duyurular.json', {'duyurular': []})
         sart.esle(d['duyurular'], d.setdefault('gizli', []))
         sart.isle(d['duyurular'])
+        sart.rg_tekrar(d['duyurular'])
         json.dump(d, open('duyurular.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     else: main()
