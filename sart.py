@@ -7,7 +7,7 @@ uygulama boş bırakılanı uygun saymaz. Çıktı alanları:
  k: KPSS {tür: [en düşük, en yüksek taban]}                      o: ilanda geçen özel şartlar   e: ehliyet sınıfları   c: yalnızca bu cinsiyet   dg: doğum tarihi aralığı
  y: [yaş, 'doldurmamis'|'gun', herkes_için_mi]"""
 import datetime, json, os, re
-SURUM = 20
+SURUM = 22
 _CEV = str.maketrans('çğışöüâîû', 'cgisouaiu')
 def nor(s): return s.replace('İ', 'i').replace('I', 'ı').lower().translate(_CEV)
 def _kat():
@@ -143,6 +143,18 @@ def cikar(ham, baslik='', parca=False):
     return {a: b for a, b in s.items() if b or a == 'v'}
 
 SINIF = r'(?:GİH|GIH|TH|SH|SHS|SAĞ|AH|YH|EÖH|EÖHS|DH)'
+def _satir_birlestir(L, n):
+    """Hucre icinde alt satira gecen tablolar: 'SP2026-5 / 1' gibi kodla baslayan satir, sutun sayisi dolana kadar birlestirilir."""
+    cik, i = [], 0
+    while i < len(L):
+        l = L[i]; i += 1
+        if re.match(r'\s*(?:\d{1,3}|[A-ZÇĞİÖŞÜ]{1,6}[-./ ]?\d[\w./-]*)\t', l):
+            k = 0
+            while l.count('\t') < n - 1 and i < len(L) and k < 8 and not re.match(r'\s*(?:\d{1,3}|[A-ZÇĞİÖŞÜ]{1,6}[-./]?\d[\w./-]*)\t', L[i]):
+                l += ' ' + L[i]; i += 1; k += 1
+        cik.append(l)
+    return cik
+
 def tablo(ham):
     """ilan.gov.tr tablosu (sekmeyle ayrılmış): başlık satırından sütunları tanır, her satır bir kadrodur."""
     L = ham.split('\n')
@@ -150,12 +162,12 @@ def tablo(ham):
         h = [nor(x).strip() for x in l.split('\t')]
         if len(h) < 4: continue
         bul = lambda r: next((j for j, x in enumerate(h) if re.search(r, x)), None)
-        u, a = bul(r'unvan'), bul(r'\badet|adedi|^kadro$|alinacak sayi')
+        u, a = bul(r'^(?!.*kod).*unvan'), bul(r'\badet|adedi|^kadro$|alinacak sayi')
         q = bul(r'nitelik|sartlari|ogrenim dallari')
         if u is None or a is None or q is None or u == a: continue
         c = bul(r'cinsiyet')
         R = []
-        for l2 in L[i + 1:]:
+        for l2 in _satir_birlestir(L[i + 1:], len(h)):
             z = l2.split('\t')
             if len(z) >= len(h) and re.fullmatch(r'\d{1,3}', z[a].strip()) and z[u].strip(): R.append((z, [l2]))
             elif re.match(r'\s*(?:\d{1,2}|[A-ZÇĞİÖŞÜ]|I{1,3}|IV)\s?[.)-]+\s*[A-ZÇĞİÖŞÜ ]{6}|TOPLAM|GENEL|BAŞVURU|AÇIKLAMA', l2): break
