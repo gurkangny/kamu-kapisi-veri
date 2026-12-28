@@ -7,7 +7,8 @@ uygulama boş bırakılanı uygun saymaz. Çıktı alanları:
  k: KPSS {tür: [en düşük, en yüksek taban]}                      o: ilanda geçen özel şartlar   e: ehliyet sınıfları   c: yalnızca bu cinsiyet   dg: doğum tarihi aralığı
  y: [yaş, 'doldurmamis'|'gun', herkes_için_mi]"""
 import datetime, json, os, re
-SURUM = 22
+SURUM = 25
+AY = 'ocak subat mart nisan mayis haziran temmuz agustos eylul ekim kasim aralik'.split()
 _CEV = str.maketrans('çğışöüâîû', 'cgisouaiu')
 def nor(s): return s.replace('İ', 'i').replace('I', 'ı').lower().translate(_CEV)
 def _kat():
@@ -64,9 +65,12 @@ def cikar(ham, baslik='', parca=False):
             re.search(r'(?:lise|ortaogretim)\S*[^.]{0,60}herhangi bir (?:alan|bolum)\S*', n))
         if not m and d == 'onlisans': m = re.search(r'herhangi bir on ?lisans (?:program|bolum)\S*', n)
         if not m and d == 'onlisans': m = re.search(r'on ?lisans duzeyinde egitim veren bolumleri ile', n)
-        if not m and d == 'ortaogretim': m = re.search(r'ortaogretim (?:kurumlarindan )?\(lise ve dengi\) (?:kurumlarindan )?mezun\S*|lise ve dengi okul\S* mezunu olmak', n)
+        if not m and d == 'ortaogretim': m = re.search(r'ortaogretim (?:kurumlarindan )?\(lise ve dengi\) (?:kurumlarindan )?mezun\S*|lise ve dengi okul\S* mezunu? olmak', n)
         if not m and d == 'lisans': m = re.search(r'(?<!on )lisans duzeyinde egitim veren bolumlerinden mezun', n)
         if m: s['g'][d] = al(m.start(), m.end(), 20, 60); YER.append(('g', d, m.start(), m.end()))
+    if parca or not s['b']:
+        m = re.search(r'\bhukuk fakulte(?:lerinden|sinden|si mezunu)', n)
+        if m: s['b'].setdefault('Hukuk', al(m.start(), m.end(), 60, 60))
     m = re.search(r'(?:iktisadi ve idari bilimler|siyasal bilgiler)[^.;]{0,160}?fakulte', n)
     if m: s['f'] = al(m.start(), m.end(), 60, 80); YER.append(('f', '', m.start(), m.end()))
     m = re.search(r'\b(?:lise|ortaogretim|ilkokul|ilkogretim|lisans)(?: veya dengi okul\S*)? mezunu|okuryazar', n)
@@ -115,9 +119,17 @@ def cikar(ham, baslik='', parca=False):
     if re.search(r'vatandasi ve erkek olmak', n): s['c'] = 'erkek'
     elif s.get('c'): pass
     elif re.search(r'\berkek olmak', n) and not re.search(r'\b(?:kadin|bayan|kiz)\b', n): s['c'] = 'erkek'
+    elif parca and re.search(r'\bkadin olmak', n) and not re.search(r'\berkek olmak', n): s['c'] = 'kadin'
     if not s.get('y') and not s.get('dg') and not re.search(r'zabita|itfaiye', n):
         m = re.search(r'(\d\d)[./](\d\d)[./](\d{4}) tarihinde (?:ve|veya) (?:bu tarihten|daha) sonra\w* (?:tarihlerde )?dog', n)
         if m: s['dg'] = ['%s-%s-%s' % (m[3], m[2], m[1]), '9999-12-31']
+    if not s.get('dg'):   # '01.01.1991 ve sonrasinda dogmus', '13 Ocak 2002 ve oncesi dogumlu'
+        ta = {}
+        for m in re.finditer(r'(\d{1,2})(?:[./](\d{1,2})[./]| (' + '|'.join(AY) + r') )(\d{4})(?: tarihi)? ve (sonra|once)\S* dog', n):
+            if 1950 <= int(m[4]) <= 2012: ta.setdefault(m[5], set()).add('%s-%02d-%02d' % (m[4], int(m[2]) if m[2] else AY.index(m[3]) + 1, int(m[1])))
+        if ta and all(len(v) == 1 for v in ta.values()):
+            s['dg'] = [min(ta['sonra']) if 'sonra' in ta else '0000-01-01', min(ta['once']) if 'once' in ta else '9999-12-31']
+            if 'sonra' in ta: s.pop('y', None)   # acik tarih yastan kesindir
     if re.search(r'osym tarafindan (?:merkezi )?yerlestirme|merkezi yerlestirme', n) and not s['b'] and not s['g'] and not s.get('f'): s['m'] = 1
     if len(n) < 3500 and not s['b'] and not s['g'] and not s.get('f') and not s['k']: s['dis'] = 1
     # her bolum/duzey icin: yanindaki satirda gecen ozel sartlar ve yalnizca zabita/itfaiye kadrosu mu
@@ -132,7 +144,7 @@ def cikar(ham, baslik='', parca=False):
     s['e'] = sorted(set(re.findall(r'\(?\b([a-e][12]?e?)\)?\s*sinif(?:i|inda)(?: [\d.]+ tarihi oncesinde alinmis)?(?: gecerli)? surucu', n)) | set(re.findall(r'\b([a-e][12]?e?) (?:veya|ya da) [a-e][12]?e? sinifi surucu', n)))
     s['o'] = [a for a, r in OZEL.items() if re.search(r, n)]
     if re.search(r'fakultelerin muhendislik bolumlerinden|muhendislik bolumleri p ?\d', n): s['mh'] = 1
-    if re.search(r'ogrenim duzeyinin ustunde|programlardan mezun olan adaylar basvuru yapamaz|on ?lisans mezuniyeti bulunmamak', n): s['ust'] = 1
+    if re.search(r'ogrenim duzeyinin ustunde|programlardan mezun olan adaylar basvuru yapamaz|on ?lisans mezuniyeti bulunmamak|on ?lisans, lisans veya lisansustu programlarindan mezun olmamak', n): s['ust'] = 1
     if re.search(r'puaninin yuzde yetmisi|%70', n) and any(not v[1] for v in s['k'].values()): s['kv'] = 1   # taban yok, puan siralamada kullaniliyor
     if re.search(r'dini yuksekogrenim', n):
         for z in ('İlahiyat', 'İslami İlimler', 'Dini İlimler'): s['b'][z] = 'En az dört yıllık dini yükseköğrenim mezunu olmak'
@@ -143,48 +155,76 @@ def cikar(ham, baslik='', parca=False):
     return {a: b for a, b in s.items() if b or a == 'v'}
 
 SINIF = r'(?:GİH|GIH|TH|SH|SHS|SAĞ|AH|YH|EÖH|EÖHS|DH)'
+KOD = r'\s*(?:\d{1,3}|\d{4}/ ?[\d -]{1,6}|[A-ZÇĞİÖŞÜ]{1,6}[-./ ]?\d[\w./-]*)\t'
 def _satir_birlestir(L, n):
     """Hucre icinde alt satira gecen tablolar: 'SP2026-5 / 1' gibi kodla baslayan satir, sutun sayisi dolana kadar birlestirilir."""
     cik, i = [], 0
     while i < len(L):
         l = L[i]; i += 1
-        if re.match(r'\s*(?:\d{1,3}|[A-ZÇĞİÖŞÜ]{1,6}[-./ ]?\d[\w./-]*)\t', l):
-            k = 0
-            while l.count('\t') < n - 1 and i < len(L) and k < 8 and not re.match(r'\s*(?:\d{1,3}|[A-ZÇĞİÖŞÜ]{1,6}[-./]?\d[\w./-]*)\t', L[i]):
-                l += ' ' + L[i]; i += 1; k += 1
+        if re.match(KOD, l):
+            k = 0; b, b0 = l, i
+            while b.count('\t') < n - 1 and i < len(L) and k < 60 and not re.match(KOD, L[i]):
+                b += '\n' + L[i]; i += 1; k += 1
+            if b.count('\t') >= n - 1: l = b
+            else: i = b0
         cik.append(l)
     return cik
+
+def _basliklar(L):
+    """Tablo baslik satirlari; hucreleri alt satira gecmisse birlestirilir. (hucreler, ilk veri satiri)"""
+    for i in range(len(L)):
+        for j in range(5):
+            if j and (i + j >= len(L) or re.match(KOD, L[i + j])): break
+            b = '\n'.join(L[i:i + j + 1])
+            if b.count('\t') < 3: continue
+            if j and not (i + j + 1 < len(L) and re.match(KOD, L[i + j + 1])): continue
+            yield [' '.join(nor(x).split()) for x in b.split('\t')], i + j + 1
 
 def tablo(ham):
     """ilan.gov.tr tablosu (sekmeyle ayrılmış): başlık satırından sütunları tanır, her satır bir kadrodur."""
     L = ham.split('\n')
-    for i, l in enumerate(L):
-        h = [nor(x).strip() for x in l.split('\t')]
-        if len(h) < 4: continue
+    for h, i in _basliklar(L):
         bul = lambda r: next((j for j, x in enumerate(h) if re.search(r, x)), None)
-        u, a = bul(r'^(?!.*kod).*unvan'), bul(r'\badet|adedi|^kadro$|alinacak sayi')
-        q = bul(r'nitelik|sartlari|ogrenim dallari')
+        u = bul(r'^(?!.*kod).*unvan')
+        if u is None: u = bul(r'^pozisyon(?! kod)')
+        a, kon = bul(r'\badet|adedi|^kadro$|alinacak sayi'), False
+        if a is None: a = bul(r'kontenjan'); kon = True
+        q = bul(r'nitelik(?! kod)|sartlar|ogrenim dallari')
         if u is None or a is None or q is None or u == a: continue
         c = bul(r'cinsiyet')
+        def adet(x):
+            if not kon: return int(x) if re.fullmatch(r'\d{1,3}', x.strip()) else 0
+            return sum(int(y) for y in re.findall(r'\((\d{1,3})\)', x))
         R = []
-        for l2 in _satir_birlestir(L[i + 1:], len(h)):
+        for l2 in _satir_birlestir(L[i:], len(h)):
             z = l2.split('\t')
-            if len(z) >= len(h) and re.fullmatch(r'\d{1,3}', z[a].strip()) and z[u].strip(): R.append((z, [l2]))
+            if len(z) >= len(h) and adet(z[a]) and z[u].strip(): R.append((z, [l2]))
+            elif [' '.join(nor(x).split()) for x in z][:2] == h[:2]: continue
             elif re.match(r'\s*(?:\d{1,2}|[A-ZÇĞİÖŞÜ]|I{1,3}|IV)\s?[.)-]+\s*[A-ZÇĞİÖŞÜ ]{6}|TOPLAM|GENEL|BAŞVURU|AÇIKLAMA', l2): break
             elif R: R[-1][1].append(l2)
         if not R: continue
         cik = []
         for z, sat in R:
-            cn = nor(z[c]) if c is not None else ''
-            if c == u: cn = cn if re.search('erkek|kadin', cn) else ''
-            ad = re.sub(r'\s*[/(]\s*(?:Kadın|Erkek|KADIN|ERKEK).*$', '', ' '.join(z[u].split()))
-            kod = z[0].strip() if u else ''
-            cik.append((ad, int(z[a]), 'erkek' if 'erkek' in cn and 'kadin' not in cn else 'kadin' if 'kadin' in cn and 'erkek' not in cn else '', '\n'.join(sat)))
+            cn = nor(z[c]) if c is not None else nor(z[u])
+            if c == u or c is None: cn = cn if re.search('erkek|kadin', cn) else ''
+            ad = re.sub(r'\s*[/(]\s*(?:Kadın|Erkek|KADIN|ERKEK).*$', '', ' '.join(z[u].split())).rstrip('*')
+            cik.append((ad, adet(z[a]), 'erkek' if 'erkek' in cn and 'kadin' not in cn else 'kadin' if 'kadin' in cn and 'erkek' not in cn else '', '\n'.join(sat)))
         return cik
     return []
 
 def bolumlu(ham):
     """'a) BÜRO PERSONELİ (KOD) ... 2 sözleşmeli personel alınacaktır' biçimindeki ilanlar."""
+    harf = list(re.finditer(r'(?m)^\s*[A-ZÇĞİÖŞÜ]\)\s+([A-ZÇĞİÖŞÜ][A-ZÇĞİÖŞÜ /-]+(?:\([A-ZÇĞİÖŞÜ ]+\))?)\s*(?:\(\d\))?\s*:\s+Bu\s+pozisyona', ham))
+    if len(harf) > 1:
+        cik = []
+        for i, m in enumerate(harf):
+            uc = harf[i + 1].start() if i + 1 < len(harf) else len(ham)
+            son = re.search(r'(?m)^\s*(?:\d{1,2}\s?[-.]|[IVX]+[-.)])\s?[A-ZÇĞİÖŞÜ /-]{12}', ham[m.end():uc])
+            g = ham[m.start():m.end() + son.start() if son else uc]
+            n = re.search(r'\((\d{1,3})\)\s+(?:sözleşmeli\s+)?personel\s+alınacaktır', g)
+            if not n: return []
+            cik.append((' '.join(m[1].split()), int(n[1]), '', g))
+        return cik
     bas = list(re.finditer(r'(?m)^\s*[a-zçğış]\)\s?([A-ZÇĞİÖŞÜ /-]{5,60}?)\s*(?:\([^)\n]{2,20}\))?\s*$', ham))
     cik = []
     for i, m in enumerate(bas):
@@ -198,6 +238,7 @@ def bolumlu(ham):
     return cik
 
 def kadro_metinden(ham, baslik):
+    ham = ham.replace('\xa0', ' ')
     """Tablo/bölüm satırları. Kişi toplamı ilan başlığındaki sayıyla tutmuyorsa ya da bir satır okunamazsa boş döner."""
     say = re.match(r'\s*(\d+)', baslik)
     for f in (tablo, bolumlu):
@@ -215,7 +256,9 @@ def kadro_metinden(ham, baslik):
                 if len(dis['k']) == 1: q['k'] = dis['k']
                 elif len(dz) == 1 and dz[0] in dis['k']: q['k'] = {dz[0]: dis['k'][dz[0]]}
             if q.get('y'): q['y'] = q['y'][:2] + [1]
-            if not q.get('k') or any(not v[0] or v[0] != v[1] for v in q['k'].values()): kd = []; break
+            if 'kpss puani aranmaksizin' in ' '.join(nor(g).split()): q['ks'] = 1; q.pop('k', None)
+            elif not q.get('k') or any(not v[0] or v[0] != v[1] for v in q['k'].values()): kd = []; break
+            c = c or q.get('c') or ''
             q.pop('c', None)
             if c: q['c'] = c
             for z in ('m', 'dis', 'v', 'bk', 'l', 'ek', 'kk', 'ik'): q.pop(z, None)
@@ -273,7 +316,6 @@ def baslik_uyuyor(d, t):
     return not w or sum(q in n for q in w) * 2 > len(w)
 
 META = ('baslik', 'bas', 'bit', 'pdf', 'ozel_baslik', 'yayim')
-AY = 'ocak subat mart nisan mayis haziran temmuz agustos eylul ekim kasim aralik'.split()
 def _oku(d):
     y = os.path.join('metinler', (d.get('metin') or '-') + '.txt')
     return open(y, encoding='utf8').read() if os.path.exists(y) else ''
@@ -359,6 +401,30 @@ def rg_tekrar(duyurular):
     for r in at: duyurular.remove(r)
     if at: print('Resmî Gazete tekrari birlestirildi:', [r['kurum'] for r in at])
 
+TOPLU = re.compile(r'^(\d+)? ?(?:(?:surekli|gecici|sozlesmeli|engelli|eski|hukumlu|ve|kamu) )*(?:personel|memur|isci|personeli)?(?: alimi| alacak\w*| alinacak\w*| ilani| alim)*$')
+def toplu(s, baslik):
+    """Kadrolarina ayrilamayan, birden cok unvanli olabilecek ilan. Ehliyet, sertifika gibi sartlar yalnizca bir kadroya
+    ait olabilir; bunlar 'uymuyor' dedirtmez, kisiye sorulur."""
+    b = ' '.join(re.sub(r'[^a-z0-9 ]', ' ', nor(baslik)).split())
+    if s.get('m') or s.get('bos') or s.get('dis') or s.get('ik') or not TOPLU.match(b) or re.match(r'1 ', b): return
+    ad = {'guvenlik': 'güvenlik kartı', 'boy': 'boy/kilo ölçüsü', 'sertifika': 'sertifika veya belge', 'deneyim': 'iş deneyimi', 'dil': 'yabancı dil puanı', 'ruhsat': 'ruhsat'}
+    ek = s.get('ek') or {}; hepsi = [q + z for q in 'bg' for z in s.get(q, {})]
+    ortak = set.intersection(*[set(ek.get(z, [])) for z in hepsi]) if len(hepsi) > 1 else set()   # her kadroda yazan sart kesindir
+    say = [x for x in s.get('o', []) if x not in ortak]
+    for x in {y for v in ek.values() for y in v} - {'zi'} - ortak - set(say): say.append(x)
+    L = [('%s sınıfı ehliyet' % ' veya '.join(q.upper() for q in s.get('e') or ['b']) if x == 'ehliyet' else ad.get(x, x)) for x in say]
+    if s.get('c'): L.append('yalnızca %s aday' % ('kadın' if s['c'] == 'kadin' else 'erkek'))
+    if s.get('dg'): L.append('doğum tarihi sınırı')
+    if s.get('ust'): L.append('üst öğrenim mezunu olmamak')
+    if not L: return
+    s['o'] = [x for x in s.get('o', []) if x in ortak]
+    s['ek'] = {z: [y for y in v if y == 'zi' or y in ortak] for z, v in ek.items()}
+    if 'zi' not in {y for v in s['ek'].values() for y in v} and not ortak: s.pop('ek', None)
+    s.pop('c', None); s.pop('ust', None); s.pop('dg', None)
+    if not s['o']: s.pop('o')
+    s.setdefault('sr', []).append({'k': 'kadrosart', 'a': 'Kadroya özel şart', 't': 'Bazı kadrolarda isteniyor: ' + ', '.join(L),
+        'q': 'Bu ilanda birden çok kadro olabilir. Bazılarında şunlar isteniyor: %s. Resmî ilana bak: öğrenimine uyan kadronun şartlarını taşıyor musun?' % ', '.join(L)})
+
 def isle(duyurular):
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'elle.json')
     ELLE = json.load(open(p, encoding='utf8')) if os.path.exists(p) else {}
@@ -376,3 +442,4 @@ def isle(duyurular):
                 q = q.split('|')
                 if q[0] in nor(d['kurum']) and d.get('bit') == q[1] and (len(q) < 3 or d.get('baslik', '').startswith(q[2])): kd = v
         if kd: d['sart']['kd'] = kd
+        elif d['tur'] == 'personel' and len(tablo(t)) != 1: toplu(d['sart'], d.get('baslik', ''))
