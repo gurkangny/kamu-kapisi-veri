@@ -78,7 +78,77 @@
    "ilan_no": "2342097",
    "kontrol_edildi": false,
    "metin": "91af6e42fb78",
-   "mk": "ilan"
+   "mk": "ilan",
+   "sart": {
+    "v": 25,
+    "b": {
+     "Harita Mühendisliği": "ans düzeyinde eğitim veren fakültelerin harita mühendisliği, jeodezi ve fotogrametri mühendisliği, jeodezi ve",
+     "Jeodezi ve Fotogrametri Mühendisliği": "veren fakültelerin harita mühendisliği, jeodezi ve fotogrametri mühendisliği, jeodezi ve haritacılık, geomatik mühendisliği ve",
+     "Jeodezi ve Haritacılık": ", jeodezi ve fotogrametri mühendisliği, jeodezi ve haritacılık, geomatik mühendisliği veya inşaat mühendisliği p",
+     "Geomatik Mühendisliği": "i mühendisliği, jeodezi ve haritacılık, geomatik mühendisliği veya inşaat mühendisliği programlarının birinden",
+     "İnşaat Mühendisliği": "haritacılık, geomatik mühendisliği veya inşaat mühendisliği programlarının birinden mezun olmak. -En az (B) s"
+    },
+    "k": {
+     "P3": [
+      65,
+      65
+     ]
+    },
+    "bk": [
+     "Eğitim",
+     "Fotoğraf"
+    ],
+    "ek": {
+     "bHarita Mühendisliği": [
+      "ehliyet"
+     ],
+     "bJeodezi ve Fotogrametri Mühendisliği": [
+      "ehliyet"
+     ],
+     "bJeodezi ve Haritacılık": [
+      "ehliyet"
+     ],
+     "bGeomatik Mühendisliği": [
+      "ehliyet"
+     ],
+     "bİnşaat Mühendisliği": [
+      "ehliyet"
+     ]
+    },
+    "e": [
+     "b"
+    ],
+    "o": [
+     "ehliyet"
+    ],
+    "kd": [
+     {
+      "ad": "Mühendis",
+      "n": 1,
+      "s": {
+       "b": {
+        "Harita Mühendisliği": "ans düzeyinde eğitim veren fakültelerin harita mühendisliği, jeodezi ve fotogrametri mühendisliği, jeodezi ve",
+        "Jeodezi ve Fotogrametri Mühendisliği": "veren fakültelerin harita mühendisliği, jeodezi ve fotogrametri mühendisliği, jeodezi ve haritacılık, geomatik mühendisliği ve",
+        "Jeodezi ve Haritacılık": ", jeodezi ve fotogrametri mühendisliği, jeodezi ve haritacılık, geomatik mühendisliği veya inşaat mühendisliği p",
+        "Geomatik Mühendisliği": "i mühendisliği, jeodezi ve haritacılık, geomatik mühendisliği veya inşaat mühendisliği programlarının birinden",
+        "İnşaat Mühendisliği": "haritacılık, geomatik mühendisliği veya inşaat mühendisliği programlarının birinden mezun olmak. -En az (B) s"
+       },
+       "k": {
+        "P3": [
+         65,
+         65
+        ]
+       },
+       "e": [
+        "b"
+       ],
+       "o": [
+        "ehliyet"
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "tarih": "2026-12-29",
@@ -94,7 +164,148 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2bIIs%2bvJSYMe6UmeC%2f8rWfqhWDD0K6WRtARvNSpNPMZP3ykqTxOo4MJMxtVDH8FSbO0uVBOPraMbseC5A8UPekWgflknbGmucejW5Gk%2bsi8CoyXVmvLCwq3eW3GuPWuun",
    "kontrol_edildi": false,
    "metin": "dae3bb04d1dc",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 25,
+    "b": {
+     "Sağlık Hizmetleri": "r. ANABİLİM DALI AÇIKLAMA AHMET ERDOĞAN SAĞLIK HİZMETLERİ MESLEK YÜKSEKOKULU Hemşirelik alanında doktora ya",
+     "Hemşirelik": "AN SAĞLIK HİZMETLERİ MESLEK YÜKSEKOKULU Hemşirelik alanında doktora yapmış olmak. Hemşirelerde mesle",
+     "İlk ve Acil Yardım": "tres, mesleki tutum ve davranışlar veya İLK VE ACİL YARDIM 1 mesleki etik sorunlar üzerine bilimsel çalışmal",
+     "Sağlık Yönetimi": ". Diş hekimliği fakültesi mezunu olmak. Sağlık yönetimi veya toplum ağız diş sağlığı alanlarından birinde",
+     "Ağız Diş Sağlığı": "zunu olmak. Sağlık yönetimi veya toplum ağız diş sağlığı alanlarından birinde AĞIZ VE DİŞ SAĞLIĞI 1 doktor",
+     "Ağız ve Diş Sağlığı": "m ağız diş sağlığı alanlarından birinde AĞIZ VE DİŞ SAĞLIĞI 1 doktora yapmış olmak. Ağız ve diş sağlığı hizme",
+     "Bilgisayar Mühendisliği": "VE DİŞ SAĞLIĞI 1 doktora yapmış olmak. Bilgisayar mühendisliği veya işletme alanında doktora yapmış olmak. Sağlı",
+     "İşletme": "mış olmak. Bilgisayar mühendisliği veya işletme alanında doktora yapmış olmak. Sağlık hizmetlerin",
+     "Tıbbi Veri İşleme Teknikerliği": "Sağlık hizmetlerinde dijitalleşme veya TIBBİ VERİ İŞLEME TEKNİKERLİĞİ 1 kalite yönetimi üzerine bilimsel çalışmalar yap",
+     "Anestezi": "çleri, ağrı yönetimi ve koruyucu sağlık ANESTEZİ 1 uygulamaları üzerine bilimsel çalışmalar yapmış",
+     "Sağlık Bilimleri": "erine bilimsel çalışmalar yapmış olmak. Sağlık bilimleri fizyoloji anabilim dalında doktora yapmış olmak.",
+     "Patoloji Laboratuvar Teknikleri": "r sistem ve sinir sistemi fonksiyonları PATOLOJİ LABORATUVAR TEKNİKLERİ 1 üzerine deneysel çalışmalar yapmış olmak. Sağlı",
+     "Makine Mühendisliği": ". ALAPLI MESLEK YÜKSEKOKULU Doktorasını Makine Mühendisliği alanında yapmış olmak. Metalik malzemelerin geliş",
+     "Muhasebe ve Vergi Uygulamaları": "erine bilimsel çalışmalar yapmış olmak. MUHASEBE VE VERGİ UYGULAMALARI 1 Dokorasını Maliye, İşletme, İktisat veya Muhase",
+     "Maliye": "SEBE VE VERGİ UYGULAMALARI 1 Dokorasını Maliye, İşletme, İktisat veya Muhasebe alanlarından biri",
+     "İktisat": "ULAMALARI 1 Dokorasını Maliye, İşletme, İktisat veya Muhasebe alanlarından birinde yapmış olmak B",
+     "Bankacılık ve Sigortacılık": "asebe alanlarından birinde yapmış olmak BANKACILIK VE SİGORTACILIK 1 Sigortacılık alanında doktora yapmış olmak. Sig",
+     "Sigortacılık": "pmış olmak BANKACILIK VE SİGORTACILIK 1 Sigortacılık alanında doktora yapmış olmak. Sigortacılık alanı",
+     "İşletme Yönetimi": "emler, kümeleme analizi ve çok kriterli İŞLETME YÖNETİMİ 1 karar verme yöntemleri üzerine bilimsel çalışma",
+     "Kimya": "AYCUMA GIDA VE TARIM MESLEK YÜKSEKOKULU Kimya alanında doktora yapmış olmak. Kontrollü radikal",
+     "Kimya Teknolojisi": "on ve radyasyon zırhlama amaçlı polimer KİMYA TEKNOLOJİSİ 1 esaslı kompozit malzemeler üzerine bilimsel çal",
+     "Gıda Mühendisliği": "el çalışmalar yapmış olmak. Doktorasını Gıda Mühendisliği alanında yapmış olmak. Bitkisel yağların modifika",
+     "Gıda Teknolojisi": "yağların modifikasyonu ve spektroskopik GIDA TEKNOLOJİSİ 1 yöntemlerle belirlenmesi üzerine bilimsel çalış",
+     "Bahçe Bitkileri": "el çalışmalar yapmış olmak. Doktorasını Bahçe Bitkileri alanında yapmış olmak. Sert kabuklu meyve türleri",
+     "Zootekni": "erine bilimsel çalışmalar yapmış olmak. Zootekni alanında doktora yapmış olmak. Küçükbaş hayvanlar",
+     "Kalite Kontrol": "özellikleri ile bunları etkileyen GIDA KALİTE KONTROL VE ANALİZİ 1 çevresel faktörler üzerine bilimsel",
+     "Çağrı Merkezi Hizmetleri": "apmış olmak. ÇAYCUMA MESLEK YÜKSEKOKULU ÇAĞRI MERKEZİ HİZMETLERİ 1 Çağrı merkezlerinde iş gücü yönetimi konularınd",
+     "Maden Mühendisliği": "netimi konularında çalışma yapmış olmak Maden Mühendisliği alanında doktora yapmış olmak. Kayaçların mekanik",
+     "Açık Deniz Tabanı Uygulamaları Teknolojisi": "anik özellikleri, kazı teknolojileri ve AÇIK DENİZ TABANI UYGULAMALARI TEKNOLOJİSİ 1 madencilikte modelleme üzerine bilimsel çalışma",
+     "Denizcilik": "alar yapmış olmak. DENİZCİLİK FAKÜLTESİ Denizcilik alanında doktora yapmış olmak. Deniz kazaları ve",
+     "Deniz Ulaştırma İşletme Mühendisliği": "e makine öğrenmesi uygulamaları üzerine DENİZ ULAŞTIRMA İŞLETME MÜHENDİSLİĞİ 1 çalışmaları olmak. Deniz Ulaştırma Mühendisliği",
+     "Ulaştırma Mühendisliği": "MÜHENDİSLİĞİ 1 çalışmaları olmak. Deniz Ulaştırma Mühendisliği programında doktora yapmış olmak. Denizyolu yük t",
+     "Gemi Makinaları": "ış olmak. Gemi operasyonları, gemilerde GEMİ MAKİNALARI İŞLETME MÜHENDİSLİĞİ 1 enerji verimliliği ve gemi",
+     "İşletme Mühendisliği": "perasyonları, gemilerde GEMİ MAKİNALARI İŞLETME MÜHENDİSLİĞİ 1 enerji verimliliği ve gemi direnci konularında",
+     "Türk Müziği": "alar yapmış olmak. DEVLET KONSERVATUARI Türk Müziği alanında doktora yapmış olmak. Organoloji ve çalg",
+     "Çalgı": "nda doktora yapmış olmak. Organoloji ve çalgı yapımı alanlarında bilimsel veya sanatsal ÇALGI Y",
+     "Çalgı Yapımı ve Onarımı": "pımı alanlarında bilimsel veya sanatsal ÇALGI YAPIMI VE ONARIMI 1 çalışmalar yapmış olmak. Çalgı yapımı alanında",
+     "Türk Sanat Müziği": "işimi, makamsal yapısı veya Türk müziği TÜRK SANAT MÜZİĞİ 1 bestecileri ve eser incelemeleri üzerine bilims",
+     "Turizm İşletmeciliği": "yapmış olmak. DEVREK MESLEK YÜKSEKOKULU Turizm İşletmeciliği alanında doktora yapmış olmak. Turizmde yenilikçi",
+     "Turizm ve Otel İşletmeciliği": "aşımlar ve yeni nesil turist profilleri TURİZM VE OTEL İŞLETMECİLİĞİ 1 üzerine bilimsel çalışmalar yapmış olmak. Gelen",
+     "Geleneksel Türk Sanatları": "erine bilimsel çalışmalar yapmış olmak. Geleneksel Türk Sanatları alanında sanatta yeterlik yapmış olmak. Gelenekse",
+     "Geleneksel El Sanatları": "k. Geleneksel ahşap işçiliği ve yöresel GELENEKSEL EL SANATLARI 1 dokuma sanatları üzerine bilimsel veya sanatsal",
+     "Seramik": "terlik yapmış olmak. Geleneksel çini ve seramik sanatı üzerine GELENEKSEL EL SANATLARI 1 bilimsel",
+     "Posta Hizmetleri": "ve posta dağıtım hizmetleri alanlarında POSTA HİZMETLERİ 1 bilimsel çalışmalar yapmış olmak. Gastronomi ve",
+     "Gastronomi ve Mutfak Sanatları": "ERİ 1 bilimsel çalışmalar yapmış olmak. Gastronomi ve Mutfak Sanatları alanında doktora yapmış olmak. Fonksiyonel gıdala",
+     "Aşçılık": "onksiyonel gıdalar ve yöresel mutfaklar AŞÇILIK 1 üzerine bilimsel çalışmalar yapmış olmak. Maliy",
+     "Bilgisayar": "ARI 1 bilimsel çalışmalar yapmış olmak. Bilgisayar, Yönetim bilişim sistemleri, Bilişim sistemleri,",
+     "Yönetim Bilişim Sistemleri": "el çalışmalar yapmış olmak. Bilgisayar, Yönetim bilişim sistemleri, Bilişim sistemleri, Veri bilimi ve Veri analitiğ",
+     "Büro Yönetimi": "temleri, Veri bilimi ve Veri analitiği, Büro yönetimi alanlarından OFİS TEKNOLOJİLERİ VE VERİ YÖNETİMİ",
+     "Ofis Teknolojileri ve Veri Yönetimi": "i analitiği, Büro yönetimi alanlarından OFİS TEKNOLOJİLERİ VE VERİ YÖNETİMİ 1 birinde lisans mezunu olmak ve bu alanlardan bi",
+     "Bilgisayar Programcılığı": "enme modelleri konusunda çalışma yapmış BİLGİSAYAR PROGRAMCILIĞI 1 olmak. DİŞ HEKİMLİĞİ FAKÜLTESİ Periodontoloji a",
+     "Rehberlik ve Psikolojik Danışmanlık": "r yapmış olmak. EREĞLİ EĞİTİM FAKÜLTESİ Rehberlik ve Psikolojik Danışmanlık alanında doktora yapmış olmak. Okul psikolojik da",
+     "Psikoloji": "r REHBERLİK VE PSİKOLOJİK DANIŞMANLIK 1 psikoloji alanlarında bilimsel çalışmalar yapmış olmak. (İn",
+     "İngilizce Öğretmenliği": "ında bilimsel çalışmalar yapmış olmak. (İngilizce Öğretmenliği alanında doktora yapmış olmak. Yabancı dilde dinl",
+     "Özel Eğitim": "apmış olmak. ZİHİN ENGELLİLER EĞİTİMİ 1 Özel Eğitim alanında doktora yapmış olmak. Eğitim Yönetimi al",
+     "Eğitim Programları ve Öğretim": "erine bilimsel çalışmalar yapmış olmak. Eğitim Programları ve Öğretim alanında doktora yapmış olmak. Öğretmen yetiştirm",
+     "Uygulamalı Matematik": "beden diferansiyel denklemler için ters UYGULAMALI MATEMATİK 1 problemler ve fark denklemleri üzerine bilimsel",
+     "Moleküler Biyoloji ve Genetik": "l çalışmalar yapmış olmak ORGANİK KİMYA Moleküler Biyoloji ve Genetik lisans, yüksek lisans ve doktora programlarından",
+     "Yazılım Mühendisliği": "NETİK bilimsel çalışmalar yapmış olmak. Yazılım Mühendisliği, Bilgisayar Mühendisliği, Elektrik-Elektronik Müh",
+     "Elektrik-Elektronik Mühendisliği": "Mühendisliği, Bilgisayar Mühendisliği, Elektrik-Elektronik Mühendisliği, Bilgisayar Bilimleri, Bilgisayar Teknolojisi ve",
+     "Bilgisayar Bilimleri": "liği, Elektrik-Elektronik Mühendisliği, Bilgisayar Bilimleri, Bilgisayar Teknolojisi ve Bilişim Sistemleri, Bi",
+     "Bilgisayar Teknolojisi ve Bilişim Sistemleri": "nik Mühendisliği, Bilgisayar Bilimleri, Bilgisayar Teknolojisi ve Bilişim Sistemleri, Bilişim Sistemleri, Bilişim Teknolojileri, Biliş",
+     "Bilişim Teknolojileri": "Bilişim Sistemleri, Bilişim Sistemleri, Bilişim Teknolojileri, Bilişim Sistemleri Mühendisliği, Bilişim 1 Siste",
+     "Bilişim Sistemleri Mühendisliği": "işim Sistemleri, Bilişim Teknolojileri, Bilişim Sistemleri Mühendisliği, Bilişim 1 Sistemleri ve Teknolojileri alanlarınd",
+     "Halkla İlişkiler": "EHMET-MİTHAT ÇANAKÇI MESLEK YÜKSEKOKULU Halkla ilişkiler veya işletme alanında doktora yapmış olmak. Örgüt",
+     "Halkla İlişkiler ve Tanıtım": "l davranış veya kurumsal marka yönetimi HALKLA İLİŞKİLER VE TANITIM 1 üzerine bilimsel çalışmalar yapmış olmak. Metal",
+     "Metalurji ve Malzeme Mühendisliği": "erine bilimsel çalışmalar yapmış olmak. Metalurji ve Malzeme Mühendisliği alanında doktora yapmış olmak. Bakır esaslı alaşı",
+     "Sağlık Kurumları İşletmeciliği": ", işyeri yalnızlığı ve liderlik üzerine SAĞLIK KURUMLARI İŞLETMECİLİĞİ 1 bilimsel çalışmalar yapmış olmak. Sağlık Yöneti",
+     "Resim İş Öğretmenliği": "yapmış olmak. GÜZEL SANATLAR FAKÜLTESİ Resim-İş Öğretmenliği Lisans Mezunu olmak. İlgili alanda tezli yüksek l",
+     "Resim": "i yüksek lisans yapmış olmak ve sanatta RESİM 1 yeterlilik/doktora derecesine sahip olmak. Graf",
+     "Grafik Tasarımı": "erlilik/doktora derecesine sahip olmak. Grafik Tasarımı Lisans Mezunu olmak. İlgili alanda tezli yüksek l",
+     "Grafik": "i yüksek lisans yapmış olmak ve sanatta GRAFİK 1 yeterlilik/doktora derecesine sahip olmak. Graf",
+     "Siyaset Bilimi ve Kamu Yönetimi": "k. İKTİSADİ VE İDARİ BİLİMLER FAKÜLTESİ Siyaset Bilimi ve Kamu Yönetimi ana bilim dalında doktora yapmış olmak. Yerel yön",
+     "Yerel Yönetimler": "ana bilim dalında doktora yapmış olmak. Yerel yönetimler, yönetişim ve kamu YÖNETİM BİLİMLERİ 1 yatırım pr",
+     "Uluslararası Ticaret ve İşletmecilik": "erine bilimsel çalışmalar yapmış olmak. Uluslararası Ticaret ve İşletmecilik ana bilim dalında doktora yapmış olmak. Ticari kü",
+     "İşletmecilik": "elleşme, ekonomik ULUSLARASI TİCARET VE İŞLETMECİLİK 1 bütünleşme ve çevresel sürdürülebilirlik üzerin",
+     "Muhasebe ve Finansman": "uhasebe ve finansal raporlama ile katkı MUHASEBE VE FİNANSMAN 1 muhasebesi üzerine bilimsel çalışmalar yapmış o",
+     "Hukuk": "e bilimsel çalışmalar yapmış olmak Özel Hukuk alanında doktora yapmış olmak. Sözleşmeler hukuku",
+     "Çalışma Ekonomisi ve Endüstri İlişkileri": "erine bilimsel çalışmalar yapmış olmak. Çalışma Ekonomisi ve Endüstri İlişkileri ana bilim dalında doktora yapmış olmak. Yerel eme",
+     "Çalışma Ekonomisi": "yapmış olmak. Yerel emek piyasaları ve ÇALIŞMA EKONOMİSİ 1 dezavantajlı gruplar üzerine bilimsel çalışmala",
+     "İslam Bilimleri": "yapmış olmak. İLAHİYAT FAKÜLTESİ Temel İslam Bilimleri alanında doktora yapmış olmak. İsnad ve hadis lit",
+     "İletişim Bilimleri": "şmalar yapmış olmak. İLETİŞİM FAKÜLTESİ İletişim Bilimleri Alanında doktora yapmış olmak.Medya okuryazarlığı",
+     "Yeni Medya ve İletişim": ", dijital iletişim , iletişim ve toplum YENİ MEDYA VE İLETİŞİM 1 konularında çalışmaları bulunmak. İşletme, Paza",
+     "Pazarlama": "ularında çalışmaları bulunmak. İşletme, Pazarlama yada, Reklamcılık, alanında doktora yapmış olmak.",
+     "Reklamcılık": "ları bulunmak. İşletme, Pazarlama yada, Reklamcılık, alanında doktora yapmış olmak. Pazarlama iletişi",
+     "İnsan Kaynakları Yönetimi": "ında doktora yapmış olmak. Denizcilikte insan kaynakları yönetimi DENİZ VE LİMAN İŞLETMECİLİĞİ 1 ve kurumsallaşma ü",
+     "Deniz ve Liman İşletmeciliği": "Denizcilikte insan kaynakları yönetimi DENİZ VE LİMAN İŞLETMECİLİĞİ 1 ve kurumsallaşma üzerine bilimsel çalışmalar ya",
+     "Bilgisayar ve Öğretim Teknolojileri Eğitimi": "erine bilimsel çalışmalar yapmış olmak. Bilgisayar ve Öğretim Teknolojileri Eğitimi alanında doktora yapmış olmak. Çoklu ortam teknol",
+     "Bilgisayar Teknolojisi": "k. Çoklu ortam teknolojileri ve dijital BİLGİSAYAR TEKNOLOJİSİ 1 öğrenme ortamları ve metin madenciliği üzerine",
+     "Turist Rehberliği": "Medyanın turizm üzerindeki etkileri ve turist rehberliği 1 TURİZM REHBERLİĞİ üzerine bilimsel çalışmalar y",
+     "Turizm Rehberliği": "rindeki etkileri ve turist rehberliği 1 TURİZM REHBERLİĞİ üzerine bilimsel çalışmalar yapmış olmak. Turizm",
+     "Cevher Hazırlama": "lar yapmış olmak. MÜHENDİSLİK FAKÜLTESİ Cevher Hazırlama ana bilim dalında doktora yapmış olmak. Kömür ve",
+     "Bilgisayar Donanımı": "olmak. Ağ izleme ve endüstriyel kontrol BİLGİSAYAR DONANIMI 1 sistemlerinin siber güvenliği üzerine bilimsel",
+     "Üretim": "rbin tasarımı ve optimizasyonu, malzeme üretim MAKİNA MÜHENDİSLİĞİ 1 süreçleri ve akışkanların ı",
+     "Malzeme Bilimi ve Mühendisliği": "erine bilimsel çalışmalar yapmış olmak. Malzeme Bilimi ve Mühendisliği alanında doktora yapmış olmak. Pil sistemlerinde",
+     "İnşaat Mühendisliği": "rinde bilimsel çalışmalar yapmış olmak. İnşaat Mühendisliği alanında doktora yapmış olmak. Trafik güvenliği,",
+     "Jeoloji Mühendisliği": "erine bilimsel çalışmalar yapmış olmak. Jeoloji Mühendisliği ana bilim dalında doktora yapmış olmak. Maden yat",
+     "Sosyal Hizmet": "erine bilimsel çalışmalar yapmış olmak. Sosyal Hizmet alanında doktora yapmış olmak. Gençlerin sosyoeko",
+     "Fizyoterapi ve Rehabilitasyon": "erine bilimsel çalışmalar yapmış olmak. Fizyoterapi ve Rehabilitasyon alanında doktora yapmış olmak. Geriatrik rehabili",
+     "Fizyoterapi": "abilitasyon uygulamaları ve 1 GERİATRİK FİZYOTERAPİ yazılım tabanlı öğretim konularında bilimsel çalı",
+     "Spor Bilimleri": "FAKÜLTESİ SPORDA PSİKO-SOSYAL ALANLAR 1 Spor Bilimleri Alanında Doktora yapmış olmak. Sporda Psiko-Sosya",
+     "Ortaçağ Tarihi": "dinî kurumlar ve eğitim tarihi üzerine ORTAÇAĞ TARİHİ 1 bilimsel çalışmalar yapmış olmak. Türk Dili ve",
+     "Türk Dili": "İHİ 1 bilimsel çalışmalar yapmış olmak. Türk Dili ve Lehçeleri ana bilim dalında doktora yapmış olm",
+     "Sosyoloji": "lışmalar 1 ESKİÇAĞ TARİHİ yapmış olmak. Sosyoloji alanında doktora yapmış olmak. Veri temelli sosyo",
+     "Protohistorya ve Önasya Arkeolojisi": "erine bilimsel çalışmalar yapmış olmak. Protohistorya ve Önasya Arkeolojisi ana bilim dalında doktora yapmış olmak. Erken Tun",
+     "İngiliz Dili ve Edebiyatı": "erine bilimsel çalışmalar yapmış olmak. İngiliz Dili ve Edebiyatı alanında doktora yapmış olmak. İngiliz tiyatrosu",
+     "Türk Dili ve Edebiyatı": "ULAMALI PSİKOLOJİ çalışmaları bulunmak. Türk Dili ve Edebiyatı anabilim dalında doktora yapmış olmak. Modern ede",
+     "Yeni Türk Edebiyatı": "dern edebiyatın tematik ve anlatımsal 1 YENİ TÜRK EDEBİYATI özellikleri üzerine bilimsel çalışmalar yapmış ol",
+     "Elektronik Mühendisliği": "yar Mühendisliği, Yazılım Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, 1 Elektronik v",
+     "Elektronik ve Haberleşme Mühendisliği": "ği, Elektrik-Elektronik Mühendisliği, 1 Elektronik ve Haberleşme Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar tekn",
+     "Bilişim Sistemleri ve Teknolojileri": "liği, Bilgisayar teknolojisi ve bilişim BİLİŞİM SİSTEMLERİ VE TEKNOLOJİLERİ sistemleri, veya Mekatronik Mühendisliği lisans m",
+     "Mekatronik Mühendisliği": "MLERİ VE TEKNOLOJİLERİ sistemleri, veya Mekatronik Mühendisliği lisans mezunu olup bu alanlardan birinde doktora",
+     "Rekreasyon": "lmak. Örgütsel tutum ve davranışlar ile rekreasyon üzerine TURİZM VE OTEL İŞLETMECİLİĞİ 1 bilimsel ç"
+    },
+    "bk": [
+     "Makine",
+     "Muhasebe",
+     "Tarım",
+     "Ulaştırma",
+     "Enerji",
+     "Eğitim",
+     "Dokuma",
+     "Sosyal",
+     "Yabancı Dil",
+     "Matematik",
+     "Yönetim Bilimleri",
+     "İletişim",
+     "Turizm",
+     "Endüstri",
+     "Bilgisayar",
+     "Malzeme",
+     "Maden",
+     "Çevre",
+     "Yönetim"
+    ],
+    "f": "sanatta 1 GRAFİK yeterlilik/doktora derecesine sahip olmak. İKTİSADİ VE İDARİ BİLİMLER FAKÜLTESİ Siyaset Bilimi ve Kamu Yönetimi ana bilim dalında doktora yapmış olmak. Yerel",
+    "l": "alanlarından OFİS TEKNOLOJİLERİ VE VERİ YÖNETİMİ 1 birinde lisans mezunu olmak ve bu alanlardan birinde doktora yapmış olmak Bilgisa"
+   }
   },
   {
    "tarih": "2026-12-29",
@@ -110,7 +321,53 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=vYHpKYNpCpOfrA73qvvsWhKaHUkKMZjBKd0zVFvdhnhDEPA6dD%2baZ1MSCNBSN4UB5ZAzX0wLeXGU8vnnNXYDBlFT8dc1LK8fiWw8IVU9KGV3vadYxJB%2fUHGYAnsS30cG",
    "kontrol_edildi": false,
    "metin": "b7588daab5c5",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 25,
+    "b": {
+     "Uluslararası İlişkiler": "lgili dilde; yükseköğretim kurumlarının uluslararası ilişkiler ile atamalarında, yabancı dille ilgili uygulamalı",
+     "Sağlık Hizmetleri": "İM DALI/PROGRAMI AÇIKLAMA AHMET ERDOĞAN SAĞLIK HİZMETLERİ MESLEK YÜKSEKOKULU AĞIZ VE DİŞ SAĞLIĞI 1 Diş Heki",
+     "Ağız ve Diş Sağlığı": "AN SAĞLIK HİZMETLERİ MESLEK YÜKSEKOKULU AĞIZ VE DİŞ SAĞLIĞI 1 Diş Hekimliği Fakültesinden mezun olmak. ODYOME",
+     "Odyometri": "iş Hekimliği Fakültesinden mezun olmak. ODYOMETRİ 1 Odyoloji alanında lisans ve tezli yüksek lisans",
+     "Odyoloji": "Fakültesinden mezun olmak. ODYOMETRİ 1 Odyoloji alanında lisans ve tezli yüksek lisans mezunu olm",
+     "Muhasebe ve Vergi Uygulamaları": "mezunu olmak. ALAPLI MESLEK YÜKSEKOKULU MUHASEBE VE VERGİ UYGULAMALARI 1 Maliye lisans mezunu olup bu alanda tezli yükse",
+     "Maliye": "KOKULU MUHASEBE VE VERGİ UYGULAMALARI 1 Maliye lisans mezunu olup bu alanda tezli yüksek lisans",
+     "Metalurji ve Malzeme Mühendisliği": "landa tezli yüksek lisans yapmış olmak. Metalurji ve Malzeme Mühendisliği lisans mezunu olmak ve Metalurji ve Malzeme Mühen",
+     "Metalürji": "e Metalurji ve Malzeme Mühendisliği ana METALURJİ 1 bilim dalında tezli yüksek lisans yapmış olmak",
+     "Büro Yönetimi Öğretmenliği": "yapmış olmak ÇAYCUMA MESLEK YÜKSEKOKULU Büro Yönetimi Öğretmenliği,Yönetim Bilişim Sistemleri veya Siyaset Bilimi ve",
+     "Yönetim Bilişim Sistemleri": "YÜKSEKOKULU Büro Yönetimi Öğretmenliği,Yönetim Bilişim Sistemleri veya Siyaset Bilimi ve Kamu Yönetimi OFİS TEKNOLO",
+     "Siyaset Bilimi ve Kamu Yönetimi": "menliği,Yönetim Bilişim Sistemleri veya Siyaset Bilimi ve Kamu Yönetimi OFİS TEKNOLOJİLERİ VE VERİ YÖNETİMİ 1 alanlarının",
+     "Ofis Teknolojileri ve Veri Yönetimi": "ri veya Siyaset Bilimi ve Kamu Yönetimi OFİS TEKNOLOJİLERİ VE VERİ YÖNETİMİ 1 alanlarının birinden lisans mezunu olup ilgili",
+     "Makine Mühendisliği": "rinde tezli yüksek lisans yapmış olmak. Makine Mühendisliği lisans mezunu olup Makine Mühendisliği alanında t",
+     "Sondaj Teknolojisi": "ezli yüksek lisans yapmış AÇIK DENİZ VE SONDAJ TEKNOLOJİSİ 1 olmak. Petrol ve Doğalgaz Mühendisliği lisans m",
+     "Petrol ve Doğalgaz Mühendisliği": "IK DENİZ VE SONDAJ TEKNOLOJİSİ 1 olmak. Petrol ve Doğalgaz Mühendisliği lisans mezunu olup , Petrol ve Doğalgaz Mühendisl",
+     "Bilgisayar Mühendisliği": "yapmış olmak. DEVREK MESLEK YÜKSEKOKULU Bilgisayar Mühendisliği, Yazılım ve Bilgisayar Mühendisliği, Yazılım Mühe",
+     "Yazılım Mühendisliği": "ği, Yazılım ve Bilgisayar Mühendisliği, Yazılım Mühendisliği, Yapay Zekâ Mühendisliği,Yapay Zekâ ve VeriMühend",
+     "Yapay Zeka Mühendisliği": "yar Mühendisliği, Yazılım Mühendisliği, Yapay Zekâ Mühendisliği,Yapay Zekâ ve VeriMühendisliği, BilişimSistemleri",
+     "Bilgisayar": "disliği, BilişimSistemleri Mühendisliği,Bilgisayar BİLGİSAYAR PROGRAMCILIĞI 1 Öğretmenliği, Bilgisay",
+     "Bilgisayar Programcılığı": "lişimSistemleri Mühendisliği,Bilgisayar BİLGİSAYAR PROGRAMCILIĞI 1 Öğretmenliği, Bilgisayar ve Öğretim Teknolojile",
+     "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği": "İLGİSAYAR PROGRAMCILIĞI 1 Öğretmenliği, Bilgisayar ve Öğretim Teknolojileri Öğretmenliği, Bilgisayar Teknolojisi ve Bilişim Sistemleri vey",
+     "Bilgisayar Teknolojisi ve Bilişim Sistemleri": "ve Öğretim Teknolojileri Öğretmenliği, Bilgisayar Teknolojisi ve Bilişim Sistemleri veya Bilgisayar Bilimleri bölümlerinden birinde l",
+     "Bilgisayar Bilimleri": "Teknolojisi ve Bilişim Sistemleri veya Bilgisayar Bilimleri bölümlerinden birinde lisans mezunu olup, bu alan",
+     "İnternet ve Ağ Teknolojileri": "lişimSistemleri Mühendisliği,Bilgisayar İNTERNET VE AĞ TEKNOLOJİLERİ 1 Öğretmenliği, Bilgisayar ve Öğretim Teknolojile",
+     "Devlet Konservatuvarı": "rinde tezli yüksek lisans yapmış olmak. DEVLET KONSERVATUVARI Tiyatro veya Oyunculuk programı lisans mezunu olm",
+     "Tiyatro": "ans yapmış olmak. DEVLET KONSERVATUVARI Tiyatro veya Oyunculuk programı lisans mezunu olmak. Sahn",
+     "Oyunculuk": "mak. DEVLET KONSERVATUVARI Tiyatro veya Oyunculuk programı lisans mezunu olmak. Sahne Sanatları ala",
+     "Sahne Sanatları": "Oyunculuk programı lisans mezunu olmak. Sahne Sanatları alanında tezli yüksek lisans TİYATRO 1 yapmış olm",
+     "Modern Dans": "i yüksek lisans TİYATRO 1 yapmış olmak. Modern dans alanında bilimsel veya sanatsal çalışmalar yapmış"
+    },
+    "bk": [
+     "İletişim",
+     "Fotoğraf",
+     "Personel",
+     "Yabancı Dil",
+     "Eğitim"
+    ],
+    "l": "arda en az tezli yüksek lisans derecesine sahip olmak ya da lisans mezunu olup belgelendirmek kaydıyla alanında en az iki yıl tecrübe",
+    "o": [
+     "deneyim"
+    ]
+   }
   },
   {
    "tarih": "2026-12-29",
@@ -219,7 +476,30 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=m3R6Pctbu9nS4tsWbgq%2blmBB3CsqtNUdPg5n%2f1jqj8gUmS1CASYkUJIXHZsYaiU5vc%2b5Wog7KTnXkfBp054tPRKSttL69p71iqrpIiihEIbPX2v51VwFW9rGuWNPOXek",
    "kontrol_edildi": false,
    "metin": "f156be1e530f",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 25,
+    "b": {
+     "Devlet Konservatuvarı": "Ş.GÖR. Türü Dil Puanı Başvuru Koşulları DEVLET KONSERVATUVARI Yaylı Çalgılar bölümü lisans mezunu olup müzik an",
+     "Yaylı Çalgılar": "Başvuru Koşulları DEVLET KONSERVATUVARI Yaylı Çalgılar bölümü lisans mezunu olup müzik anasanat dalında",
+     "Müzik": "aylı Çalgılar bölümü lisans mezunu olup müzik anasanat dalında tezli yüksek lisans yapmış ve SÖ",
+     "Sosyal Bilimler": "ÇALGILAR 1 EA. 50 vermiş olmak. EDİRNE SOSYAL BİLİMLER MESLEK YÜKSEKOKULU İşletme lisans mezunu olup işl",
+     "İşletme": "İRNE SOSYAL BİLİMLER MESLEK YÜKSEKOKULU İşletme lisans mezunu olup işletme anabilim dalında tezli",
+     "Pazarlama": "ında en az beş eğitim-öğretim yılı ders PAZARLAMA 1 EA. MUAF vermiş olmak. MÜHENDİSLİK FAKÜLTESİ Bi",
+     "Bilgisayar Mühendisliği": "UAF vermiş olmak. MÜHENDİSLİK FAKÜLTESİ Bilgisayar Mühendisliği lisans ve tezli yüksek lisans programı mezunu olu",
+     "Bilgisayar Bilimleri": "isliği anabilim dalında doktora yapıyor BİLGİSAYAR BİLİMLERİ 1 SAY. 50 olmak. Makine Mühendisliği lisans mezun",
+     "Makine Mühendisliği": "r BİLGİSAYAR BİLİMLERİ 1 SAY. 50 olmak. Makine Mühendisliği lisans mezunu olup Makine Mühendisliği anabilim d",
+     "Grafik Tasarımı": "RIZA GÜZEL SANATLAR MESLEK YÜKSEKOKULU Grafik Tasarımı bölümü lisans mezunu olup Grafik Tasarımı anasana",
+     "İktisat": "UNKÖPRÜ MESLEK YÜKSEKOKULU İşletme veya İktisat lisans mezunu olup bu alanların birinde tezli yük"
+    },
+    "bk": [
+     "Personel",
+     "Yabancı Dil",
+     "Fotoğraf",
+     "Eğitim"
+    ],
+    "l": "şvuru Koşulları DEVLET KONSERVATUVARI Yaylı Çalgılar bölümü lisans mezunu olup müzik anasanat dalında tezli yüksek lisans yapmış ve S"
+   }
   },
   {
    "tarih": "2026-12-29",
@@ -249,7 +529,102 @@
    "ilan_no": "2342035",
    "kontrol_edildi": false,
    "metin": "0817715fcef0",
-   "mk": "ilan"
+   "mk": "ilan",
+   "sart": {
+    "v": 25,
+    "b": {
+     "İktisat": "lisans eğitimi veren siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerin",
+     "İşletme": "ğitimi veren siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinin birind",
+     "Hukuk": "S P32 KPSS P33 KPSS P47 KPSS P48 ALAN-2 HUKUK En az dört yıllık lisans eğitimi veren yükseköğre",
+     "Endüstri Mühendisliği": "ölümünden mezun olmak 9 KPSS P14 ALAN-4 ENDÜSTRİ MÜHENDİSLİĞİ/ İSTATİSTİK En az dört yıllık lisans eğitimi vere",
+     "İstatistik": "KPSS P14 ALAN-4 ENDÜSTRİ MÜHENDİSLİĞİ/ İSTATİSTİK En az dört yıllık lisans eğitimi veren yükseköğre",
+     "Maliye": "İşletme İktisadı, Uluslararası İktisat, Maliye Teorisi, Kamu Harcamaları ve Bütçe, Kamu Gelirler",
+     "İşletme Yönetimi": "r Muhasebesi, Temel İşletme Kavramları, İşletme Yönetimi, İşletme Finansmanı, Mali Tablolar Analizi, Türk",
+     "Kamu Yönetimi": "Finansmanı, Mali Tablolar Analizi, Türk Kamu Yönetimi, Kamu Politikası, Yönetim Bilimi. b) ALAN-2 HUKUK",
+     "Ekonometri": "ve İktisadi Kuruluşlar, Para ve Banka, Ekonometri. ç) ALAN-4 ENDÜSTRİ MÜHENDİSLİĞİ/İSTATİSTİK: Endü",
+     "Fizik": "düstri Mühendisliğine Giriş, Matematik, Fizik, Malzeme Bilimi, Olasılık, Sayısal Analiz, Üretim",
+     "Üretim": "lzeme Bilimi, Olasılık, Sayısal Analiz, Üretim Yöntemleri, Yöneylem, Üretim ve Planlama, Proje Y"
+    },
+    "k": {
+     "P17": [
+      75,
+      75
+     ],
+     "P18": [
+      75,
+      75
+     ],
+     "P22": [
+      75,
+      75
+     ],
+     "P23": [
+      75,
+      75
+     ],
+     "P27": [
+      75,
+      75
+     ],
+     "P28": [
+      75,
+      75
+     ],
+     "P32": [
+      75,
+      75
+     ],
+     "P33": [
+      75,
+      75
+     ],
+     "P47": [
+      75,
+      75
+     ],
+     "P48": [
+      75,
+      75
+     ],
+     "P4": [
+      75,
+      75
+     ],
+     "P14": [
+      75,
+      75
+     ],
+     "P1": [
+      75,
+      75
+     ],
+     "P2": [
+      75,
+      75
+     ]
+    },
+    "bk": [
+     "Kargo",
+     "Muhasebe",
+     "Yönetim",
+     "Sosyal Güvenlik",
+     "Matematik",
+     "Malzeme",
+     "İletişim",
+     "Yabancı Dil",
+     "Eğitim"
+    ],
+    "f": "an Türü ALAN-1 GENEL En az dört yıllık lisans eğitimi veren siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinin birinden mezun olmak 36 KPSS P17 KPSS P18 KPSS P22 KPSS P23 KPSS P27 KPS",
+    "y": [
+     35,
+     "doldurmamis",
+     1
+    ],
+    "o": [
+     "dil"
+    ],
+    "kk": 1
+   }
   },
   {
    "tarih": "2026-12-29",
@@ -265,7 +640,11 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=BYAcPjTJcUyG0EBjFHA1XA5YdT9gC14hL%2fa%2fakPjV5r%2f2HJw1WlHI935XDvCD1dcQ43KFx%2b6ATnV%2fRyGSnUozgQgNymPJsaF0v7leqyCWvlXziHJp0xHDookDOTZ23K4",
    "kontrol_edildi": false,
    "metin": "6fbf3b457b54",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 25,
+    "bos": 1
+   }
   },
   {
    "tarih": "2026-12-29",
@@ -283,7 +662,30 @@
    "bit": "2027-01-12",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=XzAR4KBz3Lw6%2byjgYKxw1kcZsZlnFojPQdDT1t8XksRmXinCmnY6JF0PAIGzL42Vqn5D1fmAgvwMpu%2buchGUoDSuK7%2bcQr6iVV5JINuYl5VpGJLH5PG26EMPYhQXjr5s",
    "metin": "7575ee550fdd",
-   "mk": "ilan"
+   "mk": "ilan",
+   "sart": {
+    "v": 25,
+    "b": {
+     "İşletme": "R HUSUSLAR 1-Yükseköğretim Kurumlarının İşletme, İktisat, Maliye, İşletme-Maliye, İşletme ve Mali",
+     "İktisat": "R 1-Yükseköğretim Kurumlarının İşletme, İktisat, Maliye, İşletme-Maliye, İşletme ve Maliye, Maliy",
+     "Maliye": "köğretim Kurumlarının İşletme, İktisat, Maliye, İşletme-Maliye, İşletme ve Maliye, Maliye-Muhase",
+     "İşletme-Maliye": "Kurumlarının İşletme, İktisat, Maliye, İşletme-Maliye, İşletme ve Maliye, Maliye-Muhasebe, Kamu Yönetim",
+     "Maliye-Muhasebe": "iye, İşletme-Maliye, İşletme ve Maliye, Maliye-Muhasebe, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi,",
+     "Kamu Yönetimi": "ye, İşletme ve Maliye, Maliye-Muhasebe, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi, Uluslararası İl",
+     "Siyaset Bilimi ve Kamu Yönetimi": "Maliye, Maliye-Muhasebe, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi, Uluslararası İlişkiler lisans programlarının bir",
+     "Uluslararası İlişkiler": "etimi, Siyaset Bilimi ve Kamu Yönetimi, Uluslararası İlişkiler lisans programlarının birinden mezun olmak. 2-202"
+    },
+    "k": {
+     "P3": [
+      70,
+      70
+     ]
+    },
+    "bk": [
+     "Güvenlik"
+    ],
+    "kk": 1
+   }
   },
   {
    "tarih": "2026-12-29",
@@ -299,7 +701,52 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=8b0P3osTgZla09k9fkEqh2kDibEk5g0N%2b3yqv70EXXiBYUa8hjYz1idmK17aNFvVT2DyJbriVyNv0%2ftfWzyBNhyAsxFQniYT35gyu6HK9rxgcOIPxs%2bkOLsRzriZGVQi",
    "kontrol_edildi": false,
    "metin": "640abc661913",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 25,
+    "b": {
+     "Gastronomi": "NI BAŞVURU ŞARTI NO DALI ADEDİ DERECESİ GASTRONOMİ VE GASTRONOMİ VE 2026/40 ARDEŞEN TURİZM PROFESÖR",
+     "Rehberlik ve Psikolojik Danışmanlık": ". SANATLARI ANA BİLİM DALI REHBERLİK VE Rehberlik ve Psikolojik Danışmanlık alanında doçent ünvanı almış EĞİTİM PSİKOLOJİK 20",
+     "Eğitim Bilimleri": "ünvanı almış EĞİTİM PSİKOLOJİK 2026/41 EĞİTİM BİLİMLERİ PROFESÖR 1 1 olup kariyer danışmanlığı konusunda",
+     "Makine Mühendisliği": "KÜLTESİ MÜHENDİSLİK VE KONSTRÜKSİYON VE Makine Mühendisliğı alanında doçent ünvanı almış olup hafif 2026/44 M",
+     "Mimarlık": "olup hafif 2026/44 MAKİNE PROFESÖR 1 1 MİMARLIK İMALAT ANA BİLİM alaşımların işlenebilirliği ile",
+     "Psikolojik Danışmanlık ve Rehberlik": "LI ADEDİ DERECESİ REHBERLİK VE Eğitimde Psikolojik Danışmanlık ve Rehberlik alanında doktora EĞİTİM PSİKOLOJİK yapmış olup Re",
+     "Kimya": "alar yapmış olmak. FEN EDEBİYAT ORGANİK KİMYA ANA Kimya alanında doçent ünvanı almış olup azabe",
+     "Fizik": "limsel çalışmalar yapmış olmak. GÜNEYSU FİZİK Fizyoterapi ve Rehabilitasyon lisans mezunu olup",
+     "Fizyoterapi ve Rehabilitasyon": "çalışmalar yapmış olmak. GÜNEYSU FİZİK Fizyoterapi ve Rehabilitasyon lisans mezunu olup Fizyoterapi MUSKULOSKELETAL TE",
+     "Fizyoterapi": "pi ve Rehabilitasyon lisans mezunu olup Fizyoterapi MUSKULOSKELETAL TEDAVİ VE FİZYOTERAPİ VE ve Rehab",
+     "Beslenme": "M DALI YÜKSEKOKULU yapmış olmak. SAĞLIK BESLENME VE BESLENME VE Beslenme ve Diyetetik alanında doç",
+     "Beslenme ve Diyetetik": "ş olmak. SAĞLIK BESLENME VE BESLENME VE Beslenme ve Diyetetik alanında doçent ünvanı almış olup diyet 2026/51 B",
+     "Biyokimya": "t 2026/53 TIP FAKÜLTESİ TEMEL TIP TIBBİ BİYOKİMYA ANA DOÇENT 1 1 metabolizması ve moleküler biyokim",
+     "Bilgisayar Mühendisliği": "ERİ BİLİM DALI çalışmalar yapmış olmak. Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendi",
+     "Yazılım Mühendisliği": "yapmış olmak. Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Kontrol ve Bilg",
+     "Bilişim Sistemleri Mühendisliği": "yar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Kontrol ve Bilgisayar Mühendisliği, Matematik Bİ",
+     "Kontrol ve Bilgisayar Mühendisliği": "sliği, Bilişim Sistemleri Mühendisliği, Kontrol ve Bilgisayar Mühendisliği, Matematik BİLGİSAYAR VE İSTATİSTİK VE VERİ Mühen",
+     "Matematik-Bilgisayar": "ği, Kontrol ve Bilgisayar Mühendisliği, Matematik BİLGİSAYAR VE İSTATİSTİK VE VERİ Mühendisliği, Bilgisayar Te",
+     "İstatistik": "r Mühendisliği, Matematik BİLGİSAYAR VE İSTATİSTİK VE VERİ Mühendisliği, Bilgisayar Teknolojisi ve B",
+     "Bilgisayar Teknolojisi ve Bilişim Sistemleri": "YAR VE İSTATİSTİK VE VERİ Mühendisliği, Bilgisayar Teknolojisi ve Bilişim Sistemleri, 2026/54 BİLİŞİM VERİ BİLİMİ VE DOKTOR 2 1-3 ANAL",
+     "Matematik ve Bilgisayar Bilimleri": "LİMİ VE DOKTOR 2 1-3 ANALİTİĞİ ANABİLİM Matematik ve Bilgisayar Bilimleri, Bilgisayar Bilimleri, Bilişim BİLİMLERİ ANALİTİĞ",
+     "Bilgisayar Bilimleri": "İLİM Matematik ve Bilgisayar Bilimleri, Bilgisayar Bilimleri, Bilişim BİLİMLERİ ANALİTİĞİ ÖĞRETİM ÜYESİ FAKÜLT",
+     "Yönetim Bilişim Sistemleri": "mleri ve Teknolojileri, İstatistik veya Yönetim Bilişim Sistemleri lisans mezunu olup bu alanlardan birinde doktora",
+     "Diş Hekimliği": "bilimsel çalışma yapmış olmak. 2026/55 DİŞ HEKİMLİĞİ KLİNİK BİLİMLER ORTODONTİ ANA BİLİM DOKTOR 1 1 Or",
+     "Tarih": "bilimsel çalışmalar yapmış olmak. DALI Tarih Bölümü lisans mezunu olup Eskiçağ Tarihi Programı",
+     "Eskiçağ Tarihi": "k. DALI Tarih Bölümü lisans mezunu olup Eskiçağ Tarihi Programında FEN EDEBİYAT ESKİÇAĞ TARİHİ ANA DOKTO",
+     "Elektrik-Elektronik Mühendisliği": "NDİSLİK VE Bilgisayar Mühendisliği veya Elektrik- Elektronik Mühendisliği BİLGİSAYAR BİLGİSAYAR DONANIMI DOKTOR 2026/59 MİM",
+     "Bilgisayar": "veya Elektrik- Elektronik Mühendisliği BİLGİSAYAR BİLGİSAYAR DONANIMI DOKTOR 2026/59 MİMARLIK 1 1 l",
+     "Bilgisayar Donanımı": "rik- Elektronik Mühendisliği BİLGİSAYAR BİLGİSAYAR DONANIMI DOKTOR 2026/59 MİMARLIK 1 1 lisans mezunu olup Bi"
+    },
+    "bk": [
+     "Personel",
+     "Bilgisayar",
+     "Turizm",
+     "Rehberlik",
+     "Eğitim",
+     "Makine",
+     "Edebiyat",
+     "Tarih"
+    ],
+    "l": "r yapmış olmak. GÜNEYSU FİZİK Fizyoterapi ve Rehabilitasyon lisans mezunu olup Fizyoterapi MUSKULOSKELETAL TEDAVİ VE FİZYOTERAPİ VE v"
+   }
   },
   {
    "tarih": "2026-12-29",
@@ -315,7 +762,25 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=e3CBr%2bPsKPmE6BzmnV9Q2d7gCFkR%2bvZFri7MRr4hBQIR%2fiCafqhz93mIMtTK1Uv8suEitnHJswez3qw4KXAelM5SGaYiXdNDwxePmvokxlQntEdBIXb%2bkALsfhJU9wSe",
    "kontrol_edildi": false,
    "metin": "94738ee9b765",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 25,
+    "b": {
+     "Bilgisayar": "Rİ BİLİM DALI olmak. (Uygulamalı Birim) BİLGİSAYAR Bilgisayar Mühendisliği lisans MÜHENDİSLİK BİLGİS",
+     "Bilgisayar Mühendisliği": "LI olmak. (Uygulamalı Birim) BİLGİSAYAR Bilgisayar Mühendisliği lisans MÜHENDİSLİK BİLGİSAYAR DONANIMI ARAŞTIRMA",
+     "Bilgisayar Donanımı": "gisayar Mühendisliği lisans MÜHENDİSLİK BİLGİSAYAR DONANIMI ARAŞTIRMA mezunu olup Bilgisayar Mühendisliği 202",
+     "Mimarlık": "olup Bilgisayar Mühendisliği 2026/8 VE MİMARLIK 1 4 SAY/70 50 MÜHENDİSLİĞİ ANA GÖREVLİSİ Programı"
+    },
+    "bk": [
+     "Personel",
+     "Yabancı Dil",
+     "Türkçe"
+    ],
+    "o": [
+     "sertifika",
+     "deneyim"
+    ]
+   }
   },
   {
    "tarih": "2026-12-29",
@@ -331,7 +796,85 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=HZEirG3LQUxIMmcld2on%2fo9tuBnZtrZI2gnNpHQtREg0rOLc3iIZSNWgPKJYsvWnks8dCqOaOnVA5S18ZL1t5c2TLyU1iPO5v6Mpdc%2buH9pF7lCjB50fqfeBItzH1n%2fg",
    "kontrol_edildi": false,
    "metin": "f5c8d4aacf16",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 25,
+    "b": {
+     "Eğitim Bilimleri": "tlik unvanını Eğitim 1 Eğitim Fakültesi Eğitim Bilimleri Rehberlik ve Psikolojik Danışmanlık Profesör 1 1",
+     "Rehberlik ve Psikolojik Danışmanlık": "tim 1 Eğitim Fakültesi Eğitim Bilimleri Rehberlik ve Psikolojik Danışmanlık Profesör 1 1 Psikolojisi alanında almış olmak. Do",
+     "Sosyal Bilimler": "anında almış olmak. Gagne’nin Türkçe ve Sosyal Bilimler 3 Eğitim Fakültesi Sosyal Bilgiler Eğitimi Profes",
+     "Coğrafya": "i bilimsel çalışmaları bulunmak. Fiziki coğrafya alanında doktora yapmış olmak. Göl kıyı morfoloji",
+     "Psikoloji": "ları bulunmak. 7 Fen Edebiyat Fakültesi Psikoloji Maneviyat Psikolojisi Doçent 3 1 Doçentlik unvanı",
+     "Üretim": "oçentlik unvanını alanında almış olmak. Üretim sistemlerinde dijital ve yeşil dönüşümün bütünleş",
+     "İşletme": "mi üzerine İktisadi ve İdari Bilimler 8 İşletme Üretim Yönetimi ve Pazarlama Dr. Öğr. Üyesi 4 1 b",
+     "Pazarlama": "i Bilimler 8 İşletme Üretim Yönetimi ve Pazarlama Dr. Öğr. Üyesi 4 1 bilimsel araştırmalar yürütmüş",
+     "Model": "araştırmalar yürütmüş olmak. Fakültesi Model fabrikalar alanında bilimsel çalışmaları bulunmak",
+     "Felsefe": "teistik delillere 9 İlahiyat Fakültesi Felsefe ve Din Bilimleri İslam Felsefesi Dr. Öğr. Üyesi 5",
+     "Din Bilimleri": "lillere 9 İlahiyat Fakültesi Felsefe ve Din Bilimleri İslam Felsefesi Dr. Öğr. Üyesi 5 1 dair görüşleri",
+     "İslam Bilimleri": "tı Anabilim Dalında tamamlamış ve Temel İslam Bilimleri alanında doçentlik 10 İlahiyat Fakültesi Temel İs",
+     "Rekreasyon": "nmak. Lisans ve Yüksek Lisans eğitimini rekreasyon alanında almış olmak, Beden Eğitimi ve Spor alanı",
+     "Spor Yöneticiliği": "or alanında 12 Spor Bilimleri Fakültesi Spor Yöneticiliği Spor Yöneticiliği Dr. Öğr. Üyesi 5 1 almış olmak.",
+     "Bilgisayar Mühendisliği": "imsel çalışmaları bulunmak. Doktorasını Bilgisayar Mühendisliği alanında tamamlamış olmak. Derin sinir Mühendisli",
+     "Mimarlık": "mamlamış olmak. Derin sinir Mühendislik Mimarlık 14 Yazılım Mühendisliği Yazılım Mühendisliği Dr.",
+     "Yazılım Mühendisliği": "ak. Derin sinir Mühendislik Mimarlık 14 Yazılım Mühendisliği Yazılım Mühendisliği Dr. Öğr. Üyesi 1 1 ağlarında",
+     "Hemşirelik": "rıklar ve 15 Sağlık Bilimleri Fakültesi Hemşirelik Cerrahi Hastalıklar Hemşireliği Doçent 1 1 titany",
+     "Cerrahi": "5 Sağlık Bilimleri Fakültesi Hemşirelik Cerrahi Hastalıklar Hemşireliği Doçent 1 1 titanyum impla",
+     "Maliye": "timini tamamlamış olmak Doktor unvanını maliye alanında almış Sosyal Bilimler Meslek olmak. Salg",
+     "Muhasebe ve Vergi Uygulamaları": "ın vergi sistemine 23 Muhasebe ve Vergi Muhasebe ve Vergi Uygulamaları Dr. Öğr. Üyesi 2 1 Yüksekokulu etkisi ve yaşlı is",
+     "Turizm İşletmeciliği": "bulunmak. Yüksek lisans ve doktorasını Turizm İşletmeciliği alanında yapmış olmak. Sosyal Bilimler Meslek Ote",
+     "İkram": "Sosyal Bilimler Meslek Otel, Lokanta ve İkram Yiyecek-içecek işletmelerinde davranışsal 24 Aşçı",
+     "Aşçılık": "ek-içecek işletmelerinde davranışsal 24 Aşçılık Dr. Öğr. Üyesi 3 1 Yüksekokulu Hizmetleri niyet v",
+     "Sağlık Hizmetleri": "k. Doktora unvanını Hemşirelik Anabilim Sağlık Hizmetleri Meslek Dalında almış olmak. Afet yönetimi, flor 2",
+     "İlk ve Acil Yardım": "i, flor 25 Tıbbi Hizmetler ve Teknikler İlk ve Acil Yardım Dr. Öğr. Üyesi 1 1 Yüksekokulu ve deneysel yara i",
+     "İş Sağlığı ve Güvenliği": "çalışmaları bulunmak. Doktor eğitimini İş Sağlığı ve Güvenliği alanında almış olmak. Ambulans trafik Sağlık Hizm",
+     "Tıbbi Laboratuvar Teknikleri": "iği ile 26 Tıbbi Hizmetler ve Teknikler Tıbbi Laboratuvar Teknikleri Dr. Öğr. Üyesi 2 1 Yüksekokulu sağlık çalışanları",
+     "Fizyoterapi ve Rehabilitasyon": "l çalışmaları bulunmak. Doktor unvanını Fizyoterapi ve Rehabilitasyon alanında almış olmak. Sağlık Hizmetleri Meslek 27",
+     "Fizyoterapi": "leri Meslek 27 Terapi ve Rehabilitasyon Fizyoterapi Dr. Öğr. Üyesi 2 1 Hemodiyaliz ve Miyofasiyal Ağr",
+     "İktisat": "a çalışmaları bulunmak. Doktor unvanını iktisat alanında almış olmak. Dolarizasyon ve istihdam il",
+     "Bankacılık ve Sigortacılık": "lazgirt Meslek Finans, Bankacılık ve 31 Bankacılık ve Sigortacılık Dr. Öğr. Üyesi 3 1 ekonomik büyüme ilişkisi alanı",
+     "Sigortacılık": "yüme ilişkisi alanında; dış Yüksekokulu Sigortacılık ticaret yönetiminde bilgi-iletişim teknolojileri",
+     "İnşaat Mühendisliği": "l çalışmaları bulunmak. Doktor unvanını İnşaat Mühendisliği alanında almış olmak; kendiliğinden Teknik Biliml",
+     "Raylı Sistemler Yol Teknolojisi": "Meslek Motorlu Araçlar ve Ulaştırma 32 Raylı Sistemler Yol Teknolojisi Dr. Öğr. Üyesi 2 1 yerleşen betonların düşük sıca",
+     "Acil Durum ve Afet Yönetimi": "dana Gelen Bulaşıcı Hastalıklar veya 33 Acil Durum ve Afet Yönetimi Dr. Öğr. Üyesi 1 1 Yüksekokulu Güvenlik ebeveyn m",
+     "Spor Yönetimi": "da taktiksel 34 Yönetim ve Organizasyon Spor Yönetimi Dr. Öğr. Üyesi 3 1 Meslek Yüksekokulu beceriler v",
+     "Uluslararası İlişkiler": "lgili dilde; yükseköğretim kurumlarının uluslararası ilişkiler ile yabancı dille ilgili uygulamalı birimlerinde",
+     "Türk Dili": "NAN ÖZEL ŞARTLAR NO UNVANI DERECE ADEDİ Türk Dili Edebiyatı Lisans mezunu olmak. Eski Türk 1 Fen Ed",
+     "Türk Dili ve Edebiyatı": "mak. Eski Türk 1 Fen Edebiyat Fakültesi Türk Dili ve Edebiyatı Eski Türk Edebiyatı Arş. Gör. 6 1 Edebiyatı alanı",
+     "Eski Türk Edebiyatı": "ebiyat Fakültesi Türk Dili ve Edebiyatı Eski Türk Edebiyatı Arş. Gör. 6 1 Edebiyatı alanında Yüksek Lisans ya",
+     "Halkla İlişkiler ve Tanıtım": "la Hafızlık eğitimini tamamlamış olmak. Halkla İlişkiler ve Tanıtım lisans programından mezun Sosyal Bilimler Meslek",
+     "İletişim Bilimleri": "rsel-İşitsel Teknikler Öğr. Gör. olmak, İletişim Bilimleri alanında tezli yüksek lisans 3 Fotoğrafçılık ve K",
+     "Fotoğrafçılık ve Kameramanlık": "ilimleri alanında tezli yüksek lisans 3 Fotoğrafçılık ve Kameramanlık 6 1 Yüksekokulu ve Medya Yapımcılığı (Ders Verece",
+     "Ağız ve Diş Sağlığı": "Meslek Öğr. Gör. 4 Dişçilik Hizmetleri Ağız ve Diş Sağlığı 6 1 olmak, diş genetiği ve antropolojisi konusund",
+     "Türkçe Öğretmenliği": "törlük (Türkçe ve Yabancı Dil Öğr. Gör. Türkçe Öğretmenliği Lisans mezunu olmak. Türkçe 5 Öğretimi Uygulama v",
+     "Sanat Tarihi": "Rektörlük (Selçuklu ve Malazgirt Tarih, Sanat Tarihi, Arkeoloji, Antropoloji Öğr. Gör. bölümlerinin bi",
+     "Arkeoloji": "çuklu ve Malazgirt Tarih, Sanat Tarihi, Arkeoloji, Antropoloji Öğr. Gör. bölümlerinin birinden lisa",
+     "Antropoloji": "lazgirt Tarih, Sanat Tarihi, Arkeoloji, Antropoloji Öğr. Gör. bölümlerinin birinden lisans ve Yüksek",
+     "Diş Hekimliği": "si (Uygulamalı 6 1 mezuniyetinden sonra Diş Hekimliği alanında en az 1 Birim) yıllık iş deneyimine sahi"
+    },
+    "bk": [
+     "Eğitim",
+     "Sosyal",
+     "Türkçe",
+     "Tarih",
+     "İdari Bilimler",
+     "Muhasebe",
+     "Turizm",
+     "Finans",
+     "Bankacılık",
+     "İletişim",
+     "Ulaştırma",
+     "Yabancı Dil"
+    ],
+    "l": "NAN ÖZEL ŞARTLAR NO UNVANI DERECE ADEDİ Türk Dili Edebiyatı Lisans mezunu olmak. Eski Türk 1 Fen Edebiyat Fakültesi Türk Dili ve Edeb",
+    "y": [
+     35,
+     "doldurmamis",
+     0
+    ],
+    "o": [
+     "deneyim"
+    ]
+   }
   },
   {
    "tarih": "2026-12-29",
@@ -347,7 +890,14 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=7jF343C8UCb2KzjwpouK3fV8xMZOoxyuV%2fgdVfetibxL9hqbVutvejGIF9uFHf1HxHrw017j4rZJqpQ0TuqDQr%2fN5FWAnr3XTcZcn2k6SryWZQjoRwgQ%2fN5q%2f38EhSua",
    "kontrol_edildi": false,
    "metin": "eb56b5ed40da",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 25,
+    "bk": [
+     "Elektronik"
+    ],
+    "dis": 1
+   }
   },
   {
    "tarih": "2026-12-29",
@@ -384,7 +934,18 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=tEJEBnYZN6PzAKnfv%2fLT39nFYsVGg7achbCM2zJfOCBdPwDwaQlq%2bDtayB0vx%2bDg%2fHlfxtdBQSTxpHUMKibDgPBmkx8TcwBe8f8ya9JOlP%2bdNfrFdH77HbAkepM2mezQ",
    "kontrol_edildi": false,
    "metin": "0bec644c7d78",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 25,
+    "b": {
+     "Çevre Mühendisliği": "L ÖZEL ŞARTLAR DALI UNVANI SAYISI DER. -Çevre Mühendisliği lisans mezunu olmak Çevre Çevre Mühendisliği Araş"
+    },
+    "bk": [
+     "Tarih",
+     "Çevre"
+    ],
+    "l": "İL ÖZEL ŞARTLAR DALI UNVANI SAYISI DER. -Çevre Mühendisliği lisans mezunu olmak Çevre Çevre Mühendisliği Araştırma -Çevre Mühendisliğ"
+   }
   },
   {
    "tarih": "2026-12-29",
@@ -400,7 +961,31 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=JMIiR2XyjTNvOQa5QlwxrTlqR7iSOgwC3grtRjPKwqMhszZIrDy9Ihuc1MnH0Th3dQ%2fAwbITUdEY1VzuL%2baTjTlFjX7ykV2BRtyy0%2fvJBf9OTABqGEZh7FBLbUWmafNs",
    "kontrol_edildi": false,
    "metin": "5ab068dfb7f4",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 25,
+    "b": {
+     "Temel Bilimler": "ş sensörlerin geliştirilmesi ve 2026/66 Temel Bilimler Profesör 1 1 Bilimleri Fakültesi Temel Bilimleri",
+     "Elektrik-Elektronik Mühendisliği": ", Yüksek lisans ve Doktora derecelerini Elektrik- Elektronik Mühendisliği alanında almış olmak. Doçentlik Elektromanyetik ü",
+     "Elektrik-Elektronik": "mak. Doçentlik Elektromanyetik ünvanını Elektrik-Elektronik ve Haberleşme Mühendisliği Mühendislik ve Doğa El",
+     "Haberleşme Mühendisliği": "anyetik ünvanını Elektrik-Elektronik ve Haberleşme Mühendisliği Mühendislik ve Doğa Elektrik Elektronik Alanlar v",
+     "Elektrik": "Mühendisliği alanında lisans ve yüksek Elektrik lisans, Devreler ve Sistemler ana bilim dalında d",
+     "Bilgisayar Bilimleri": "lanında almış olmak. Doçentlik unvanını Bilgisayar Bilimleri ve Mühendisliği bilim alanında almış Yapay Zeka v",
+     "Siber Güvenlik": "Zeka ve olmak. Yapay zekâ yöntemlerinin siber güvenlik alanında Mühendislik ve Doğa Yapay Zeka ve Veri 2",
+     "Bilgisayar Mühendisliği": ", yüksek lisans ve doktora derecelerini Bilgisayar Mühendisliği alanında almış olmak. Yapay zekâ, makine Yapay Ze"
+    },
+    "bk": [
+     "Fotoğraf",
+     "Personel",
+     "Matematik",
+     "Elektronik",
+     "Makine",
+     "Sosyal"
+    ],
+    "o": [
+     "deneyim"
+    ]
+   }
   },
   {
    "tarih": "2026-12-29",
@@ -416,7 +1001,37 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Xr9C%2fy7v1wXJNxOSDdLRsY1QdmDhdjNlsVKLramOyTxrqjs1LZlGUPCnlcrGE5rhCrEwkd8xDj%2brF7%2flEiouh5qwZYeY7DM6V40wgKfzpUqBotVRJvE6W8bayEiyPRgl",
    "kontrol_edildi": false,
    "metin": "684fa6513c8b",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 25,
+    "b": {
+     "Bilgisayar Mühendisliği": "det Türü ve Y.Dil Açıklama No ABD Puanı Bilgisayar Mühendisliği, Yazılım Mühendislik ve Mühendisliği veya Yapay Z",
+     "Bilgisayar": "ndislik ve Mühendisliği veya Yapay Zeka Bilgisayar Bilgisayar Araştırma 2026/73 Doğa Bilimleri 7 1 S",
+     "Arapça Mütercim ve Tercümanlık": "inde tezli yüksek lisans yapıyor olmak. Arapça Mütercim ve Tercümanlık, Arap Dili ve Edebiyatı veya Arapça Öğretmenliği",
+     "Arap Dili ve Edebiyatı": "olmak. Arapça Mütercim ve Tercümanlık, Arap Dili ve Edebiyatı veya Arapça Öğretmenliği bölümlerinin birinden ya",
+     "Arapça Öğretmenliği": "ercümanlık, Arap Dili ve Edebiyatı veya Arapça Öğretmenliği bölümlerinin birinden ya da İlahiyat Fakültesinde",
+     "İngilizce Mütercim ve Tercümanlık": "rinde tezli yüksek lisans yapmış olmak. İngilizce Mütercim ve Tercümanlık, İngiliz Dili ve Edebiyatı, İngiliz Dili Yabancı",
+     "İngiliz Dili ve Edebiyatı": "mak. İngilizce Mütercim ve Tercümanlık, İngiliz Dili ve Edebiyatı, İngiliz Dili Yabancı Öğretim Eğitimi, İngilizce",
+     "İngiliz Dili": "Tercümanlık, İngiliz Dili ve Edebiyatı, İngiliz Dili Yabancı Öğretim Eğitimi, İngilizce Öğretmenliği v",
+     "İngilizce Öğretmenliği": ", İngiliz Dili Yabancı Öğretim Eğitimi, İngilizce Öğretmenliği veya Yabancı Diller Yabancı 2026/75 Diller Görevl",
+     "Yaşlı Bakımı": "Lisans Hizmetleri Sağlık Bakım 2026/76 Yaşlı Bakımı Görevlisi 6 1 SAY/70 Muaf mezuniyeti sonrası yüks",
+     "Yazılım Mühendisliği": "hip olmak. Bilgisayar Mühendisliği veya Yazılım Mühendisliği bölümlerinin birinden lisans mezunu, bu alanlarda"
+    },
+    "bk": [
+     "Yabancı Dil",
+     "Elektronik",
+     "İngilizce"
+    ],
+    "l": "ezun olanların, meslek yüksekokullarının en az tezli yüksek lisans mezunu olmak şartı aranan öğretim görevlisi kadrolarına başvurular",
+    "y": [
+     35,
+     "doldurmamis",
+     0
+    ],
+    "o": [
+     "deneyim"
+    ]
+   }
   },
   {
    "tarih": "2026-12-29",
@@ -432,7 +1047,92 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KnvQicXKh38KPCAQwNLZv%2baytN89TfYn9yqyOzcFEmfTpjl7bZiSYXUNaO5J2XrhvrNfIsZ1Ghk3SWqITJyjimUFXq1SgP%2b%2bETX%2bAQDRK0FmbUMs50m%2bgZkxJ2jFHNDX",
    "kontrol_edildi": false,
    "metin": "d38ac0a5b002",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 25,
+    "b": {
+     "Bahçe Bitkileri": "AÇIKLAMASI NO DERECE ADET DALI/PROGRAM Bahçe Bitkileri Yetiştirme ve Islahı bilim alanında doçent olmak.",
+     "Hayvansal Üretim": "ent olmak. Süs bitkilerinde Bitkisel ve Hayvansal Üretim 199 1 1 DOÇENT Bayındır Meslek Yüksekokulu Seracı",
+     "Seracılık": "1 1 DOÇENT Bayındır Meslek Yüksekokulu Seracılık Programı tuzluluk ve kuraklık stresi ile ekolojik",
+     "Peyzaj ve Süs Bitkileri": "ölümü bulunmak. Park ve Bahçe Bitkileri Peyzaj ve Süs Bitkileri Peyzaj Mimarlığı bilim alanında doçent olmak. Pey",
+     "Peyzaj Mimarlığı": "Bahçe Bitkileri Peyzaj ve Süs Bitkileri Peyzaj Mimarlığı bilim alanında doçent olmak. Peyzaj uygulamaların",
+     "Peyzaj": "Mimarlığı bilim alanında doçent olmak. Peyzaj uygulamalarında yaklaşık 200 1 1 DOÇENT Bayındır",
+     "İslam Bilimleri": "endisliği Anabilim Dalı bulunmak. Temel İslam Bilimleri Kur'anı Kerim Okuma ve Kıraat Tefsir alanında doç",
+     "Felsefe": "ltesi Bölümü Dalı çalışmaları bulunmak. Felsefe ve Din Bilimleri Din Felsefesi alanında doktora y",
+     "Din Bilimleri": "ü Dalı çalışmaları bulunmak. Felsefe ve Din Bilimleri Din Felsefesi alanında doktora yapmış olmak. Din",
+     "Turizm Rehberliği": "ı Bölümü bilimsel çalışmaları bulunmak. Turizm Rehberliği Anabilim Arkeoloji alanında doçent olmak. Turizm",
+     "Arkeoloji": "rı bulunmak. Turizm Rehberliği Anabilim Arkeoloji alanında doçent olmak. Turizm Rehberliği, kültür",
+     "Türk Musikisi": "a akademik çalışmaları bulunmak. Devlet Türk Musikisi Türk Sanat Müziği Anasanat Müzik alanında doçent",
+     "Türk Sanat Müziği": "ışmaları bulunmak. Devlet Türk Musikisi Türk Sanat Müziği Anasanat Müzik alanında doçent olmak. Müzik Yönet",
+     "Müzik": "ürk Musikisi Türk Sanat Müziği Anasanat Müzik alanında doçent olmak. Müzik Yöneticiliği alanınd",
+     "Türk Müziği": "ında yayın ve sanatsal 207 1 1 PROFESÖR Türk Müziği Bölümü Konservatuvarı Dalı çalışmaları bulunmak.",
+     "Eczacılık": "i mezunu olmak. Farmakoloji veya Klinik Eczacılık alanında doçent Eczacılık Meslek Bilimleri 213 1",
+     "Biyoteknoloji": "ılık Fakültesi mezunu olmak. Farmasötik Biyoteknoloji alanında doktora yapmış 214 1 1 PROFESÖR Eczacılı",
+     "Kimya": "acılık Fakültesi mezunu olmak. Analitik Kimya anabilim dalında doktora yapmış 217 1 1 DR.ÖĞR.ÜY",
+     "Seramik": "çent olmak. Osmanlı Mimarisi ve Osmanlı Seramik 218 1 1 PROFESÖR Edebiyat Fakültesi Sanat Tarihi",
+     "Sanat Tarihi": "mik 218 1 1 PROFESÖR Edebiyat Fakültesi Sanat Tarihi Bölümü Anabilim Dalı Sanatı konularında çalışmala",
+     "Genel Türk Tarihi": "ROFESÖR Edebiyat Fakültesi Tarih Bölümü Genel Türk Tarihi Anabilim Dalı Genel Türk Tarihi alanında doçent o",
+     "Amerikan Kültürü ve Edebiyatı": "lışmaları bulunmak. Amerikan Kültürü ve Amerikan Kültürü ve Edebiyatı Yüksek Lisans ve Doktora derecelerini Amerikan Kü",
+     "Klasik Arkeoloji": ". Arkeoloji Bölümü Lisans mezunu olmak. Klasik Arkeoloji Anabilim Dalında doktora 222 1 1 DR.ÖĞR.ÜYESİ Ede",
+     "Bilgisayar ve Öğretim Teknolojileri Eğitimi": "isayar ve Öğretim Bilgisayar ve Öğretim Bilgisayar ve Öğretim Teknolojileri Eğitimi bilim alanında doçent olmak. E-mentorluk 223 1 1",
+     "Resim İş Öğretmenliği": "ers verme yeterliğine sahip olmak. Dalı Resim-İş Öğretmenliği alanında doktora yapmış olmak. Doçentlik unvanını",
+     "Resim-İş Eğitimi": "Eğitimi 224 1 1 DOÇENT Eğitim Fakültesi Resim-İş Eğitimi Anabilim Dalı Sanatlar bilim/sanat alanında almış",
+     "Heykel": "atlar bilim/sanat alanında almış olmak. Heykel alanında akademik ve sanatsal Bölümü çalışmaları",
+     "Rehberlik ve Psikolojik Danışmanlık": "e sanatsal Bölümü çalışmaları bulunmak. Rehberlik ve Psikolojik Danışmanlık bilim dalında doçent olmak. Rehberlik ve Psikoloj",
+     "Eğitim Bilimleri": "kolojik 225 1 1 DOÇENT Eğitim Fakültesi Eğitim Bilimleri Bölümü Psikolojik danışma süreç ve sonuç araştırm",
+     "İstatistik": "AÇIKLAMASI NO DERECE ADET DALI/PROGRAM İstatistik doçenti olmak ve İstatistik alanında özgün çalışm",
+     "Fizik": "l Fiziği alanında doktora yapmış olmak. Fizik alanında doçent olmak. Metal oksit 228 1 1 DOÇENT",
+     "Görsel İletişim Tasarımı": "ik unvanını Güzel Sanatlar temel alanı, Görsel İletişim Tasarımı bilim/sanat Güzel Sanatlar,Tasarım ve Görsel İlet",
+     "Tasarım": "şim Tasarımı bilim/sanat Güzel Sanatlar,Tasarım ve Görsel İletişim Tasarımı Görsel İletişim Tasar",
+     "Sinema": "ik unvanını Güzel Sanatlar temel alanı, Sinema bilim/sanat alanında almış Güzel Sanatlar,Tasarım",
+     "Hemşirelik": "e 232 1 1 PROFESÖR Hemşirelik Fakültesi Hemşirelik Bölümü Hemşireliği Anabilim Dalı hastalıkları hem",
+     "Cerrahi": "emşirelik lisans programı mezunu olmak. Cerrahi hastalıkları hemşireliği alanında Cerrahi Hastalı",
+     "Uluslararası İlişkiler": "Bilimler Uluslararası Siyaset Anabilim Uluslararası ilişkiler alanında doçent olmak. Balkanlar ve Doğu Akdeniz",
+     "Gazetecilik": "/PROGRAM İnternet Gazeteciliği Anabilim Gazetecilik ve Medya Çalışmaları alanında doçent olmak. İnter",
+     "Basın-Yayın": "iliği konularında çalışmaları bulunmak. Basın-Yayın Tekniği Anabilim Gazetecilik ve Medya Çalışmaları",
+     "Halkla İlişkiler ve Tanıtım": "etecilik alanında çalışmaları bulunmak. Halkla İlişkiler ve Tanıtım Halkla İlişkiler alanında doçent olmak. Kültürel",
+     "Halkla İlişkiler": "ı bulunmak. Halkla İlişkiler ve Tanıtım Halkla İlişkiler alanında doçent olmak. Kültürel diplomasi, dijita",
+     "Yeni Medya ve İletişim": "oçent olmak. Dijital medyanın toplumsal Yeni Medya ve İletişim Yeni Medya ve İletişim 240 1 1 PROFESÖR İletişim",
+     "Deri Mühendisliği": "abilim Dalı bulunmak. Doktora eğitimini Deri Mühendisliği anabilim dalında tamamlamış olmak. Mühendislik De",
+     "Elektrik-Elektronik Mühendisliği": "iği alanında çalışmaları Dalı bulunmak. Elektrik Elektronik Mühendisliği Bölümü lisans mezunu olmak. Elektrik Tesisleri El",
+     "Elektrik": "ühendisliği Bölümü lisans mezunu olmak. Elektrik Tesisleri Elektrik-Elektronik alanında doktora ya",
+     "Elektrik-Elektronik": "lisans mezunu olmak. Elektrik Tesisleri Elektrik-Elektronik alanında doktora yapmış olmak. Elektrik-Elektroni",
+     "Haberleşme Mühendisliği": "ra yapmış olmak. Elektrik-Elektronik ve Haberleşme Mühendisliği 242 1 1 DOÇENT Mühendislik Fakültesi Elektrik Tes",
+     "Model": "n Mühendisliği Bölümü Dalı sensörsüz ve model öngörülü kontrolü konularında çalışmaları bulunma",
+     "Kimya Mühendisliği": "arında çalışmaları bulunmak. Kimya veya Kimya Mühendisliği alanında doçent olmak. Polimerler, biyopolimerler",
+     "İnşaat Mühendisliği": "ı ortalaması ilan şartı alanında olmak. İnşaat Mühendisliği Geoteknik alanında doktora yapmış olmak. Rüzgâr t",
+     "Geoteknik": "rtı alanında olmak. İnşaat Mühendisliği Geoteknik alanında doktora yapmış olmak. Rüzgâr türbinlerin",
+     "Tekstil Mühendisliği": "AÇIKLAMASI NO DERECE ADET DALI/PROGRAM Tekstil Mühendisliği alanında doktora yapmış olmak. Geri dönüştürülmüş",
+     "Tekstil Teknolojisi": "k Fakültesi Tekstil Mühendisliği Bölümü Tekstil Teknolojisi Anabilim kumaşların konfor özellikleri ve iletken",
+     "Su Ürünleri": "ansı üzerine çalışmaları Dalı bulunmak. Su Ürünleri Avlama ve İşleme Avlama Teknolojisi Anabilim Su Ü",
+     "İş Sağlığı ve Güvenliği": "i Teknolojisi Bölümü Dalı Endüstrisinde İş Sağlığı ve Güvenliği üzerine çalışmaları bulunmak. Su Ürünleri Temel B",
+     "Radyoloji": "p Fakültesi Dahili Tıp Bilimleri Bölümü Radyoloji Anabilim Dalı Radyoloji uzmanı olmak. Meme Radyol",
+     "Türk Halk Bilimi": "rk Dünyası Araştırmaları 272 1 1 DOÇENT Türk Halk Bilimi Anabilim Dalı Türk Halk Bilimi alanında doçent ol",
+     "Süt Teknolojisi": "diyet 273 1 1 PROFESÖR Ziraat Fakültesi Süt Teknolojisi Bölümü Süt Teknolojisi Anabilim Dalı lifi kullanı",
+     "Tarım Ekonomisi": "onusunda deneysel çalışmaları bulunmak. Tarım Ekonomisi mezunu olmak. Tarım Politikası bilim dalında dokt",
+     "Dış Ticaret": "mak.Tarım politikası, tarım ürünlerinde dış ticaret ve rekabet Anabilim Dalı analizi tarım ve makro e",
+     "Ekonomi": "et Anabilim Dalı analizi tarım ve makro ekonomi arasındaki ilişkiler, konularında çalışmaları bul",
+     "Bitki Koruma": "bulunmak. Yüksek lisans ve doktorasını Bitki Koruma anabilim dalında yapmış olmak. Böceklerle 275 1 1"
+    },
+    "bk": [
+     "Elektronik",
+     "Fotoğraf",
+     "Yabancı Dil",
+     "Eğitim",
+     "Bilgisayar",
+     "Edebiyat",
+     "Tarih",
+     "İngilizce",
+     "Sanat",
+     "Rehberlik",
+     "İdari Bilimler",
+     "Çevre",
+     "İletişim",
+     "Enerji",
+     "Tarım"
+    ],
+    "l": "ültürü ve Edebiyatı alanında doçent olmak. Arkeoloji Bölümü Lisans mezunu olmak. Klasik Arkeoloji Anabilim Dalında doktora 222 1 1 DR"
+   }
   },
   {
    "tarih": "2026-12-29",
@@ -448,7 +1148,24 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Le7vWGqJUNg6oi9AY9HkceXsPUWDSZsfY4vRlwn2E7KLB38szPkmmsV5uLJxBY%2bDkDJw%2fvI8dQGqxD58saUL0KfaDWkWOk1XY3JPUUtUdECau3AHPg6huDJGhQ2DATU6",
    "kontrol_edildi": false,
    "metin": "a30fe0c4ebde",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 25,
+    "b": {
+     "Bilgisayar Mühendisliği": "gili (Romatoloji) çalışmaları bulunmak. Bilgisayar Mühendisliği, Yazılım Mühendisliği ya da Matematik ve Bilgisay",
+     "Yazılım Mühendisliği": "ları bulunmak. Bilgisayar Mühendisliği, Yazılım Mühendisliği ya da Matematik ve Bilgisayar Bilimleri Bölümü li",
+     "Matematik ve Bilgisayar Bilimleri": "ühendisliği, Yazılım Mühendisliği ya da Matematik ve Bilgisayar Bilimleri Bölümü lisans Siber Güvenlik Analistliği Siber Gü",
+     "Siber Güvenlik": "k ve Bilgisayar Bilimleri Bölümü lisans Siber Güvenlik Analistliği Siber Güvenlik Veri Tabanı, Ağ Tasarı"
+    },
+    "bk": [
+     "İletişim",
+     "Yabancı Dil",
+     "Fotoğraf"
+    ],
+    "o": [
+     "deneyim"
+    ]
+   }
   },
   {
    "tarih": "2026-12-29",
@@ -462,7 +1179,74 @@
    "metin": "dc472ce097f2",
    "ilan_no": "2342071",
    "ozel_baslik": true,
-   "mk": "ilan"
+   "mk": "ilan",
+   "sart": {
+    "v": 25,
+    "b": {
+     "Ekonometri": "ısı (İdari ve Mali İşler) Öğrenim Dalı: Ekonometri, Ekonomi, Ekonomi ve Finans, İşletme-Ekonomi, İkt",
+     "Ekonomi": "e Mali İşler) Öğrenim Dalı: Ekonometri, Ekonomi, Ekonomi ve Finans, İşletme-Ekonomi, İktisat, Çal",
+     "Ekonomi ve Finans": "ler) Öğrenim Dalı: Ekonometri, Ekonomi, Ekonomi ve Finans, İşletme-Ekonomi, İktisat, Çalışma Ekonomisi ve E",
+     "İşletme-Ekonomi": "Ekonometri, Ekonomi, Ekonomi ve Finans, İşletme-Ekonomi, İktisat, Çalışma Ekonomisi ve Endüstri İlişkiler",
+     "İktisat": "mi, Ekonomi ve Finans, İşletme-Ekonomi, İktisat, Çalışma Ekonomisi ve Endüstri İlişkileri, Maliye",
+     "Çalışma Ekonomisi ve Endüstri İlişkileri": "mi ve Finans, İşletme-Ekonomi, İktisat, Çalışma Ekonomisi ve Endüstri İlişkileri, Maliye, Küresel Siyaset ve Uluslararası İlişkile",
+     "Maliye": "lışma Ekonomisi ve Endüstri İlişkileri, Maliye, Küresel Siyaset ve Uluslararası İlişkiler, İslam",
+     "Küresel Siyaset ve Uluslararası İlişkiler": "onomisi ve Endüstri İlişkileri, Maliye, Küresel Siyaset ve Uluslararası İlişkiler, İslam Ekonomisi ve Finans, İslam İktisadı ve Fin",
+     "İslam Ekonomisi ve Finans": "esel Siyaset ve Uluslararası İlişkiler, İslam Ekonomisi ve Finans, İslam İktisadı ve Finans, Küresel Siyaset ve Ulu",
+     "İslam İktisadı ve Finans": "ı İlişkiler, İslam Ekonomisi ve Finans, İslam İktisadı ve Finans, Küresel Siyaset ve Uluslararası İlişkiler, Ulusl",
+     "Uluslararası İlişkiler": "esel Siyaset ve Uluslararası İlişkiler, Uluslararası İlişkiler, Uluslararası Çalışmalar, Avrupa Birliği İlişkile",
+     "Uluslararası Çalışmalar": "rası İlişkiler, Uluslararası İlişkiler, Uluslararası Çalışmalar, Avrupa Birliği İlişkileri, Siyaset Bilimi ve Ulu",
+     "Avrupa Birliği İlişkileri": "ası İlişkiler, Uluslararası Çalışmalar, Avrupa Birliği İlişkileri, Siyaset Bilimi ve Uluslararası İlişkiler, Siyase",
+     "Siyaset Bilimi ve Uluslararası İlişkiler": "Çalışmalar, Avrupa Birliği İlişkileri, Siyaset Bilimi ve Uluslararası İlişkiler, Siyaset Bilimi ve Kamu Yönetimi, Siyaset Bilimi,",
+     "Siyaset Bilimi ve Kamu Yönetimi": "yaset Bilimi ve Uluslararası İlişkiler, Siyaset Bilimi ve Kamu Yönetimi, Siyaset Bilimi, Kamu Yönetimi, İşletme, Yönetim",
+     "Siyaset Bilimi": "kiler, Siyaset Bilimi ve Kamu Yönetimi, Siyaset Bilimi, Kamu Yönetimi, İşletme, Yönetim Bilimleri, Muhas",
+     "Kamu Yönetimi": "ilimi ve Kamu Yönetimi, Siyaset Bilimi, Kamu Yönetimi, İşletme, Yönetim Bilimleri, Muhasebe ve Finans Y",
+     "İşletme": "önetimi, Siyaset Bilimi, Kamu Yönetimi, İşletme, Yönetim Bilimleri, Muhasebe ve Finans Yönetimi,",
+     "Yönetim Bilimleri": "Siyaset Bilimi, Kamu Yönetimi, İşletme, Yönetim Bilimleri, Muhasebe ve Finans Yönetimi, İnsan Kaynakları Yö",
+     "Muhasebe ve Finans Yönetimi": "u Yönetimi, İşletme, Yönetim Bilimleri, Muhasebe ve Finans Yönetimi, İnsan Kaynakları Yönetimi veya Hukuk lisans bölü",
+     "İnsan Kaynakları Yönetimi": "Bilimleri, Muhasebe ve Finans Yönetimi, İnsan Kaynakları Yönetimi veya Hukuk lisans bölümlerinin birinden mezun olm",
+     "Hukuk": "önetimi, İnsan Kaynakları Yönetimi veya Hukuk lisans bölümlerinin birinden mezun olmak Kadro Sa",
+     "Müzecilik": ".Grup: Milli Saraylar Uzman Yardımcısı (Müzecilik) Öğrenim Dalı: Müzecilik, Müzecilik ve Eski Eserl",
+     "Sanat Tarihi": ", Müzecilik ve Kültürel Miras Yönetimi, Sanat Tarihi, Tarih, Arkeoloji, Arkeoloji ve Sanat Tarihi, Tür",
+     "Tarih": "Kültürel Miras Yönetimi, Sanat Tarihi, Tarih, Arkeoloji, Arkeoloji ve Sanat Tarihi, Türk-İslam",
+     "Arkeoloji": "el Miras Yönetimi, Sanat Tarihi, Tarih, Arkeoloji, Arkeoloji ve Sanat Tarihi, Türk-İslam Arkeolojis",
+     "Arkeoloji ve Sanat Tarihi": "netimi, Sanat Tarihi, Tarih, Arkeoloji, Arkeoloji ve Sanat Tarihi, Türk-İslam Arkeolojisi, Klasik Arkeoloji, Protoh",
+     "Türk İslam Arkeolojisi": ", Arkeoloji, Arkeoloji ve Sanat Tarihi, Türk-İslam Arkeolojisi, Klasik Arkeoloji, Protohistorya ve Önasya Arkeol",
+     "Klasik Arkeoloji": "e Sanat Tarihi, Türk-İslam Arkeolojisi, Klasik Arkeoloji, Protohistorya ve Önasya Arkeolojisi veya Tarih Ö",
+     "Protohistorya ve Önasya Arkeolojisi": "rk-İslam Arkeolojisi, Klasik Arkeoloji, Protohistorya ve Önasya Arkeolojisi veya Tarih Öncesi Arkeolojisi lisans bölümlerinin",
+     "Tarih Öncesi Arkeolojisi": "rotohistorya ve Önasya Arkeolojisi veya Tarih Öncesi Arkeolojisi lisans bölümlerinin birinden mezun olmak Kadro Sa",
+     "Restorasyon": ".Grup: Milli Saraylar Uzman Yardımcısı (Restorasyon) Öğrenim Dalı: İnşaat Mühendisliği, Mimarlık, İç",
+     "İnşaat Mühendisliği": "Yardımcısı (Restorasyon) Öğrenim Dalı: İnşaat Mühendisliği, Mimarlık, İç Mimarlık, Kültür Varlıklarını Korum",
+     "Mimarlık": "yon) Öğrenim Dalı: İnşaat Mühendisliği, Mimarlık, İç Mimarlık, Kültür Varlıklarını Koruma ve Onarı",
+     "İç Mimarlık": "im Dalı: İnşaat Mühendisliği, Mimarlık, İç Mimarlık, Kültür Varlıklarını Koruma ve Onarım, Restorasyo",
+     "Kültür Varlıklarını Koruma ve Onarım": "at Mühendisliği, Mimarlık, İç Mimarlık, Kültür Varlıklarını Koruma ve Onarım, Restorasyon ve Konservasyon, Rölöve-Restorasyon,",
+     "Restorasyon ve Konservasyon": ", Kültür Varlıklarını Koruma ve Onarım, Restorasyon ve Konservasyon, Rölöve-Restorasyon, Taşınabilir Kültür Varlıklar",
+     "Taşınabilir Kültür Varlıklarını Koruma ve Onarım": "on ve Konservasyon, Rölöve-Restorasyon, Taşınabilir Kültür Varlıklarını Koruma ve Onarım veya Sanat Eserleri Konservasyonu ve Restorasyonu",
+     "Sanat Eserleri Konservasyonu ve Restorasyonu": "ltür Varlıklarını Koruma ve Onarım veya Sanat Eserleri Konservasyonu ve Restorasyonu lisans bölümlerinin birinden mezun olmak Kadro Sa",
+     "Halkla İlişkiler ve Tanıtım": "eti Tarihi • Sanat Tarihi • Müzecilik • Halkla İlişkiler ve Tanıtım • Temel İletişim • T.C. Anayasası • 12 Sayılı Cum",
+     "Konservasyon": "e Ve Uygulama Süreçleri, • Restorasyon, Konservasyon ve Tarihi Esere Yaklaşım Ve Bilinç (Koruma Bilinc",
+     "Tasarım": "i ve Mevzuat) • Tarihi Alanlarda Mimari Tasarım (Saray, Köşk, Kasır, Saray Bahçeleri Vb.) • Tarih"
+    },
+    "k": {
+     "P32": [
+      0,
+      0
+     ],
+     "P3": [
+      0,
+      0
+     ]
+    },
+    "bk": [
+     "Kargo",
+     "İletişim"
+    ],
+    "y": [
+     35,
+     "doldurmamis",
+     1
+    ],
+    "kk": 1
+   }
   },
   {
    "tarih": "2026-12-29",
@@ -519,7 +1303,30 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2bnO652kStWhZ%2fxsmz%2bxc6va%2bUIrGjKpwcUTkTdwOpxhq6XTYJjnIfx85d0A0h5q5wbd9FlcrkaDUDLVz74GPang%2fRfPAn%2bfJVikNMIQP7CJWv%2fAlfcP%2fXlhUv9q2%2bP%2fy",
    "kontrol_edildi": false,
    "metin": "610e813eec61",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 25,
+    "b": {
+     "Biyoloji": "Özel Şartlar No. Programı Doçentliğini Biyoloji alanında almış olmak. Mikrobiyal Moleküler Biyolo",
+     "Moleküler Biyoloji": "yoloji alanında almış olmak. Mikrobiyal Moleküler Biyoloji 2026/66 Fen Fakültesi Biyoteknoloji Profesör 1 1",
+     "Biyoteknoloji": "oleküler Biyoloji 2026/66 Fen Fakültesi Biyoteknoloji Profesör 1 1 Biyoteknoloji ve Metagenomik konular",
+     "Biyomühendislik": "ımlanmış makaleleri olmak. Doçentliğini Biyomühendislik alanında almış olmak. Mühendislik 2026/67 Biyomüh",
+     "Diş Hekimliği": "Hekimliği (Pedodonti) alanında uzmanlık Diş Hekimliği Dr. Öğr. yapmış olmak. Vital Pulpa Tedavisi Mater",
+     "İslam Bilimleri": ". Öğr. 2026/75 İlahiyat Fakültesi Temel İslam Bilimleri Kelam 5 1 İlişkisi ve Mücerret Akıl konularında h",
+     "Türk Dili": "t Özel Şartlar No. Programı Doktorasını Türk Dili alanında yapmış olmak. Çuvaşça İnsan ve Toplum Dr",
+     "Türk Dili ve Edebiyatı": "uvaşça İnsan ve Toplum Dr. Öğr. 2026/76 Türk Dili ve Edebiyatı Yeni Türk Dili 5 1 ve Türkçenin Dil Bilgisi konul",
+     "İnşaat Mühendisliği": "yımlanmış makaleleri olmak. Doktorasını İnşaat Mühendisliği alanında yapmış olmak. Meslek Dr. Öğr. 2026/77 İn",
+     "İnşaat": "a yapmış olmak. Meslek Dr. Öğr. 2026/77 İnşaat İnşaat Teknolojisi 5 1 Zemin İyileştirme ve Deste",
+     "İnşaat Teknolojisi": "ş olmak. Meslek Dr. Öğr. 2026/77 İnşaat İnşaat Teknolojisi 5 1 Zemin İyileştirme ve Destek Sistemleri konula"
+    },
+    "bk": [
+     "Fotoğraf",
+     "Yabancı Dil",
+     "Elektronik",
+     "Sanat",
+     "Türkçe"
+    ]
+   }
   },
   {
    "tarih": "2026-12-29",
@@ -535,7 +1342,11 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=XFXceROeSJHiCLjxcKX%2bhe6WkYZmbgN%2f%2b5cbfwCfK%2fjIWCj3gKkLCiFw5%2fQY%2fgYInNDo1PdNsbsdsb61qMtZ8T%2bqkK33lQ8Z54Tzj4GSnNPEfRK20RbkCf8FPVWLcV8O",
    "kontrol_edildi": false,
    "metin": "ec9cde917446",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 25,
+    "bos": 1
+   }
   },
   {
    "tarih": "2026-12-29",
