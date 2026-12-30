@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T09:04Z",
+ "guncelleme": "2026-12-30T10:21Z",
  "hatalar": [],
  "gizli": [
   "2307838",
@@ -2189,15 +2189,34 @@
    "ozel_baslik": true,
    "bas": "2026-12-30",
    "bit": "2027-01-13",
-   "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "ozet": "Malatya Turgut Ozal Üniversitesi Rektörlüğünden: SÖZLEŞMELİ PERSONEL ALIM İLANI 657 sayılı Devlet Memurları Kanunu'nun 4 üncü maddesinin (B) fıkrası ile 06.06.1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Sözleşmeli Personcl Çalıştırılmasına İlişkin Esasların Ek 2 nci m",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-41.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=9%2bJ4OXi639npWdIouicJo4xgltS69EkIqkqwkkVRc1FVgxnjObByCdsVdDY%2fYZuEyOwB4U9GkqylgKerlg4u0posrEhPDqvcioY6uKC3TcgXhDJm2kPwD3WtPVs4Pkqf",
    "kontrol_edildi": false,
-   "metin": "e97f8de74f45",
    "mk": "pdf",
+   "metin": "2496e9a7fc9a",
    "sart": {
     "v": 30,
-    "bos": 1
+    "g": {
+     "onlisans": "ğretim Kurumlarının herhangi bir ön lisans programından mezun olmak. * Bupozisyonda istihdam edilecek personel, vardiyalı"
+    },
+    "k": {
+     "P93": [
+      0,
+      0
+     ]
+    },
+    "bk": [
+     "Güvenlik",
+     "Personel"
+    ],
+    "c": "erkek",
+    "o": [
+     "guvenlik",
+     "boy"
+    ],
+    "kk": 1,
+    "kv": 1
    }
   },
   {
