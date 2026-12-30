@@ -7,7 +7,7 @@ uygulama boş bırakılanı uygun saymaz. Çıktı alanları:
  k: KPSS {tür: [en düşük, en yüksek taban]}                      o: ilanda geçen özel şartlar   e: ehliyet sınıfları   c: yalnızca bu cinsiyet   dg: doğum tarihi aralığı
  y: [yaş, 'doldurmamis'|'gun', herkes_için_mi]"""
 import datetime, json, os, re
-SURUM = 30
+SURUM = 31
 AY = 'ocak subat mart nisan mayis haziran temmuz agustos eylul ekim kasim aralik'.split()
 _CEV = str.maketrans('çğışöüâîû', 'cgisouaiu')
 def nor(s): return s.replace('İ', 'i').replace('I', 'ı').lower().translate(_CEV)
@@ -400,7 +400,7 @@ def rg_tekrar(duyurular):
     """Ayni alim hem SBB/ilan.gov.tr'de hem Resmî Gazete'de cikar. Tarihsiz Resmî Gazete kaydi asil kayda katilir:
     calisan belge baglantisi ve (asil kayit okunamadiysa) sartlar ondan alinir."""
     def gun(t): return datetime.date.fromisoformat(t)
-    at = []
+    at, yeniden = [], []
     for r in [d for d in duyurular if d['kaynak'] == 'Resmî Gazete' and d['tur'] == 'personel' and d.get('baslik') == 'Personel alımı ilanı' and not d.get('bit')]:
         rs = r.get('sart') or {}
         if not rs.get('b') and not rs.get('g'): continue
@@ -410,12 +410,11 @@ def rg_tekrar(duyurular):
         if len(A) != 1: continue
         x = A[0]
         if (x.get('sart') or {}).get('bos'):
-            for k in ('metin', 'sart', 'kadrolar'):
-                x.pop(k, None)
-                if k in r: x[k] = r[k]
+            x.pop('sart', None); x['metin'] = r['metin']; yeniden.append(x)   # kisi sayisi asil basliktan: yeniden okunur
         x['url'], x['ozet'] = r['url'], r.get('ozet', '')
         at.append(r)
     for r in at: duyurular.remove(r)
+    if yeniden: isle(yeniden)
     for x in duyurular: x.pop('duz', None)
     for r in duyurular:   # duzeltme ilani asil ilana baglanir
         if not (r.get('sart') or {}).get('duz'): continue
