@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T14:58Z",
+ "guncelleme": "2026-12-30T06:11Z",
  "hatalar": [],
  "gizli": [
   "2307838",
@@ -11,6 +11,573 @@
   "2333787"
  ],
  "duyurular": [
+  {
+   "tarih": "2026-12-30",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Yıldız Teknik Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Yıldız Teknik Üniversitesi Rektörlüğünden: ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ve \"Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esasla",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-56.pdf",
+   "kontrol_edildi": false,
+   "metin": "f454b6009fa1",
+   "sart": {
+    "v": 25,
+    "b": {
+     "Elektrik": "TELİK NO ÜNVANI DERECESİ ADEDİ DİL DALI ELEKTRİK- Haberleşme Mühendisliği veya ELEKTRİK- ELEKTRONİ",
+     "Haberleşme Mühendisliği": "NVANI DERECESİ ADEDİ DİL DALI ELEKTRİK- Haberleşme Mühendisliği veya ELEKTRİK- ELEKTRONİK VE ELEKTRONİK VE ARAŞTI",
+     "Elektrik-Elektronik": "ELEKTRİK- Haberleşme Mühendisliği veya ELEKTRİK- ELEKTRONİK VE ELEKTRONİK VE ARAŞTIRMA ELEKTRONİK Telekomünik",
+     "Telekomünikasyon Mühendisliği": "K VE ELEKTRONİK VE ARAŞTIRMA ELEKTRONİK Telekomünikasyon Mühendisliği 2627 4 1 ELEKTRONİK HABERLEŞME HABERLEŞME 70 50 G",
+     "Elektronik Haberleşme": "Telekomünikasyon Mühendisliği 2627 4 1 ELEKTRONİK HABERLEŞME HABERLEŞME 70 50 GÖREVLİSİ FAKÜLTESİ programında",
+     "Kontrol ve Otomasyon Mühendisliği": "MÜHENDİSLİĞİ DEKANLIĞINA yapıyor olmak. Kontrol ve Otomasyon Mühendisliği, Elektrik Mühendisliği, Elektronik ve Haberleşme",
+     "Elektrik Mühendisliği": "mak. Kontrol ve Otomasyon Mühendisliği, Elektrik Mühendisliği, Elektronik ve Haberleşme Mühendisliği, Bilgisaya",
+     "Elektronik ve Haberleşme Mühendisliği": "on Mühendisliği, Elektrik Mühendisliği, Elektronik ve Haberleşme Mühendisliği, Bilgisayar ELEKTRİK- ELEKTRİK- KONTROL VE KONTRO",
+     "Mekatronik": "İK- KONTROL VE KONTROL VE Mühendisliği, Mekatronik ARAŞTIRMA ELEKTRONİK 2628 4 1 ELEKTRONİK OTOMASYO",
+     "Elektronik": "L VE Mühendisliği, Mekatronik ARAŞTIRMA ELEKTRONİK 2628 4 1 ELEKTRONİK OTOMASYON OTOMASYON 70 50 Müh",
+     "Otomasyon": "RAŞTIRMA ELEKTRONİK 2628 4 1 ELEKTRONİK OTOMASYON OTOMASYON 70 50 Mühendisliği veya Biyomedikal GÖR",
+     "Bilgisayar Mühendisliği": "yüksek lisans yapıyor olmak. ELEKTRİK- Bilgisayar Mühendisliği veya Yapay ELEKTRİK- YAPAY ZEKA VE ARAŞTIRMA YAPA",
+     "Edebiyat": "ESİ MÜHENDİSLİĞİ DEKANLIĞINA olmak. FEN-EDEBİYAT Matematik Bölümü lisans mezunu ARAŞTIRMA FEN-EDEB",
+     "Matematik": "DİSLİĞİ DEKANLIĞINA olmak. FEN-EDEBİYAT Matematik Bölümü lisans mezunu ARAŞTIRMA FEN-EDEBİYAT 2630",
+     "İstatistik": "VİRME” “ÇEŞİTLİ İlanlar” 2 FEN-EDEBİYAT İstatistik veya Veri Bilimi ve Büyük ARAŞTIRMA FEN-EDEBİYAT",
+     "Gemi İnşaatı ve Gemi Makineleri Mühendisliği": "EKANLIĞINA yüksek lisans yapıyor olmak. Gemi İnşaatı ve Gemi Makineleri Mühendisliği programı veya Gemi GEMİ iNŞAATI GEMİ İNŞAATI VE G",
+     "Gemi İnşaatı": "ineleri Mühendisliği programı veya Gemi GEMİ iNŞAATI GEMİ İNŞAATI VE GEMİ İNŞAATI GEMİ iNŞAATI VE Maki",
+     "İşletme Mühendisliği": "GEMİ İNŞAATI GEMİ iNŞAATI VE Makineleri İşletme Mühendisliği ARAŞTIRMA VE GEMİ DENİZCİLİK 2632 4 1 VE DENİZCİL",
+     "Denizcilik": "İşletme Mühendisliği ARAŞTIRMA VE GEMİ DENİZCİLİK 2632 4 1 VE DENİZCİLİK GEMİ MAKİNELERİ 70 50 prog",
+     "Gemi Makineleri": "GEMİ DENİZCİLİK 2632 4 1 VE DENİZCİLİK GEMİ MAKİNELERİ 70 50 programı lisans mezunu olup Gemi GÖREVLİSİ",
+     "Gemi Makineleri Mühendisliği": "LTESİ FAKÜLTESİ MÜHENDİSLİĞİ İnşaatı ve Gemi Makineleri MÜHENDİSLİĞİ DEKANLIĞINA Mühendisliği programında tezli yüksek",
+     "Çevre Mühendisliği": "ında tezli yüksek lisans yapıyor olmak. Çevre Mühendisliği lisans mezunu olup Çevre Mühendisliği veya Enerji",
+     "İnşaat": "unu olup Çevre Mühendisliği veya Enerji İNŞAAT ARAŞTIRMA İNŞAAT ÇEVRE ÇEVRE Bilim ve Teknoloji A",
+     "Metalurji ve Malzeme Mühendisliği": "ders aşamasında doktora yapıyor olmak. Metalurji ve Malzeme Mühendisliği KİMYA- METALURJİ VE METALURJİ VE KİMYA-METALURJİ",
+     "Kimya": "lmak. Metalurji ve Malzeme Mühendisliği KİMYA- METALURJİ VE METALURJİ VE KİMYA-METALURJİ ARAŞTI",
+     "Metalürji": "etalurji ve Malzeme Mühendisliği KİMYA- METALURJİ VE METALURJİ VE KİMYA-METALURJİ ARAŞTIRMA bölümü",
+     "Metalurji Malzeme": "A bölümü lisans mezunu olup bu 2634 4 1 METALURJİ MALZEME MALZEME FAKÜLTESİ 85 70 GÖREVLİSİ alanda tezli yü",
+     "Makine": "sında doktora yapıyor olmak. Mekatronik,Makine, Elektrik, Elektronik, Elektronik Haberleşme, MAK",
+     "Mekatronik Mühendisliği": "ENDİSLİĞİ MÜHENDİSLİĞİ DEKANLIĞINA olup Mekatronik Mühendisliği Anabilim Dalında tezli yüksek lisans yapıyor olma",
+     "Mimarlık": "ında tezli yüksek lisans yapıyor olmak. Mimarlık lisans mezunu olup MİMARLIK Mimarlık Anabilim Dal",
+     "Kimya Mühendisliği": "YS‐PDF’DEN ÇEVİRME” “ÇEŞİTLİ İlanlar” 3 Kimya Mühendisliği, Makine Mühendisliği veya Elektrik Mühendisliği b",
+     "Makine Mühendisliği": "“ÇEŞİTLİ İlanlar” 3 Kimya Mühendisliği, Makine Mühendisliği veya Elektrik Mühendisliği bölümlerinin birinden",
+     "Enerji": "ühendisliği bölümlerinin birinden TEMİZ ENERJİ lisans mezunu olup Kimya TEMİZ ENERJİ ARAŞTIRMA İ",
+     "Spor Yöneticiliği": "ders aşamasında doktora yapıyor olmak. Spor Yöneticiliği veya Egzersiz ve Spor Bilimleri bölümü lisans mez",
+     "Spor Bilimleri": "mak. Spor Yöneticiliği veya Egzersiz ve Spor Bilimleri bölümü lisans mezunu ÖĞRETİM olup Spor Yöneticili",
+     "Rekreasyon": "2638 5 1 REKTÖRLÜK BEDEN EĞİTİMİ 70 50 Rekreasyon alanında tezli yüksek (DERS BAŞKANLIĞINA lisans y",
+     "İşletme": "EZİ (TÖMER ) Sertifikasına sahip olmak. İşletme, İktisat, Ekonomi, Finans, ÖĞRETİM ULUSLARARASI U",
+     "İktisat": "R ) Sertifikasına sahip olmak. İşletme, İktisat, Ekonomi, Finans, ÖĞRETİM ULUSLARARASI Uluslarara",
+     "Ekonomi": "fikasına sahip olmak. İşletme, İktisat, Ekonomi, Finans, ÖĞRETİM ULUSLARARASI Uluslararası İlişki",
+     "Finans": "sahip olmak. İşletme, İktisat, Ekonomi, Finans, ÖĞRETİM ULUSLARARASI Uluslararası İlişkiler bölü",
+     "Uluslararası İlişkiler": ", Ekonomi, Finans, ÖĞRETİM ULUSLARARASI Uluslararası İlişkiler bölümlerinin GÖREVLİSİ PERSONEL DAİRE 2640 6 1 RE"
+    },
+    "bk": [
+     "Yabancı Dil",
+     "Elektronik",
+     "Haberleşme",
+     "Bilgisayar",
+     "Edebiyat",
+     "Matematik",
+     "Enerji",
+     "Çevre",
+     "Türkçe"
+    ],
+    "l": "ESİ FAKÜLTESİ MÜHENDİSLİĞİ MÜHENDİSLİĞİ Mühendisliği bölümü lisans mezunu DEKANLIĞINA olup Kontrol ve Otomasyon Mühendisliği Anabilim",
+    "y": [
+     35,
+     "doldurmamis",
+     0
+    ],
+    "ek": {
+     "bİşletme": [
+      "sertifika"
+     ],
+     "bİktisat": [
+      "sertifika"
+     ],
+     "bEkonomi": [
+      "sertifika"
+     ],
+     "bUluslararası İlişkiler": [
+      "sertifika"
+     ]
+    },
+    "o": [
+     "sertifika"
+    ]
+   }
+  },
+  {
+   "tarih": "2026-12-30",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Türk-Alman Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Türk-Alman Üniversitesi Rektörlüğünden: ÖĞRETİM ELEMANI İLANI Üniversitemize “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik” hükümleri uyarınca açıktan veya yeniden atama yoluyla, 2",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-53.pdf",
+   "kontrol_edildi": false,
+   "metin": "2f369d66501d",
+   "sart": {
+    "v": 25,
+    "b": {
+     "Alman Dili ve Edebiyatı": "I NİTELİK YABANCI NO ÜNVANI (en az) DİL Alman Dili ve Edebiyatı/ Alman Dili Kültür ve Alman Eğitimi veya Yabancı",
+     "Alman Dili": "NI (en az) DİL Alman Dili ve Edebiyatı/ Alman Dili Kültür ve Alman Eğitimi veya Yabancı Dil Olarak S",
+     "Bilgisayar Mühendisliği": "yüksek lisans yapıyor Fakültesi olmak. Bilgisayar Mühendisliği lisans Almanca Mühendislik Bilgisayar Bilgisayar",
+     "Hukuk": "oktor Öğretim Üyesi kadroları için Fen, Hukuk, İktisadi ve İdari Bilimler, Kültür ve Sosyal Bil",
+     "Sosyal Bilimler": ", İktisadi ve İdari Bilimler, Kültür ve Sosyal Bilimler ve Mühendislik Fakülteleri Dekanlıkları. Profesör",
+     "Seramik": "ÜNVANI Doktora veya doktora sonrasında seramik ve ileri seramik Doktor Malzeme Bilimi Elektronik",
+     "İktisat": "nda Üyesi ilkeler üzerine yapmış olmak. İktisat alanında doktora yapmış Doktor olmak. Davranışsal",
+     "Ekonometri": "orisi ve 3 İktisat Öğretim 1 Uygulamalı Ekonometri alanlarında Bilimler Fakültesi Politikası Üyesi ç",
+     "İşletme": "rında bilimsel çalışmalar yapmış olmak. İşletme Bölümü lisans mezunu olmak. Yüksek lisans ve dokt",
+     "Üretim": "ve doktorasını Doktor İktisadi ve İdari Üretim Yönetimi pazarlama alanında tamamlamış 5 İşletme",
+     "Pazarlama": "oktor İktisadi ve İdari Üretim Yönetimi pazarlama alanında tamamlamış 5 İşletme Öğretim 1 Bilimler",
+     "Gazetecilik": "da Üyesi çalışmaları olmak. Doktorasını Gazetecilik Ana Bilim Doktor Dalında yapmış olmak. Dijital Kü",
+     "İletişim Bilimleri": "tüketimi ve izleyici Bilimler Fakültesi İletişim Bilimleri Üyesi çalışmaları alanında çalışmalar yapmış olma",
+     "Psikoloji": "tor Kültür ve Sosyal Doktorasını Klinik Psikoloji alanında 9 Psikoloji Klinik Psikoloji Öğretim 1 B",
+     "Sosyoloji": "pmış olmak. Lisans ve doktora eğitimini sosyoloji alanında tamamlamış olmak, nicel Doktor Kültür ve",
+     "Türk Dili": "rliliğine sahip olmak. Doktorasını Yeni Türk Dili alanında yapmış olmak, Yeni Türk Dili Doktor Kült",
+     "Siber Güvenlik": "Mühendisliği alanında yüksek lisans 13 Siber Güvenlik Öğretim 1 Fakültesi Mühendisliği ve doktora yapmı",
+     "İşletme Mühendisliği": "birisini Endüstri Doktor Mühendisliği, İşletme Mühendisliği, Mühendislik Endüstri Yöneylem 14 Öğretim 1 Siste",
+     "Sistem Mühendisliği": "endislik Endüstri Yöneylem 14 Öğretim 1 Sistem Mühendisliği, Makina Fakültesi Mühendisliği Araştırma Üyesi Mü",
+     "Mekatronik Mühendisliği": "endisliği Araştırma Üyesi Mühendisliği, Mekatronik Mühendisliği alanlarından birinde tamamlamış olmak. Lisans, yü",
+     "İnşaat Mühendisliği": ", yüksek lisans ve doktora derecelerini İnşaat Mühendisliği Mühendislik İnşaat 15 Mekanik Profesör 1 üzerine",
+     "İnşaat": "elerini İnşaat Mühendisliği Mühendislik İnşaat 15 Mekanik Profesör 1 üzerine almış olmak, İnşaat"
+    },
+    "bk": [
+     "Yabancı Dil",
+     "Sosyal",
+     "Bilgisayar",
+     "İngilizce",
+     "Fotoğraf",
+     "İdari Bilimler",
+     "Malzeme",
+     "Elektronik",
+     "İletişim",
+     "Türkçe",
+     "Güvenlik",
+     "Endüstri"
+    ],
+    "f": "Başkanlığı, Doktor Öğretim Üyesi kadroları için Fen, Hukuk, İktisadi ve İdari Bilimler, Kültür ve Sosyal Bilimler ve Mühendislik Fakülteleri Dekanlıkları. Profesör ve Doçent kadrosuna başvuracaklar için: -Adayların",
+    "l": "onularında bilimsel çalışmalar yapmış olmak. İşletme Bölümü lisans mezunu olmak. Yüksek lisans ve doktorasını Doktor İktisadi ve İdar",
+    "y": [
+     35,
+     "doldurmamis",
+     0
+    ],
+    "o": [
+     "dil"
+    ]
+   }
+  },
+  {
+   "tarih": "2026-12-30",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Ondokuz Mayıs Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Ondokuz Mayıs Üniversitesi Rektörlüğünden: 2547 sayılı Kanunun ilgili maddeleri, 657 sayılı Devlet Memurları Kanunu'nun 48. Maddesi ve 09.11.2018 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren \"Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav il",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-45.pdf",
+   "kontrol_edildi": false,
+   "metin": "f5716d596293",
+   "sart": {
+    "v": 25,
+    "b": {
+     "Sanat": "NA BİLİM İLAN ADET ÜNVAN BİRİM DALI/ANA SANAT AÇIKLAMA NO DALI/PROGRAM Fizik Eğitimi alanında l",
+     "Sağlık Hizmetleri": "a lisans ve yüksek lisans mezunu olmak. Sağlık Hizmetleri Meslek 2026/3 1 Öğretim Görevlisi Optisyenlik Pro",
+     "Optisyenlik": "tleri Meslek 2026/3 1 Öğretim Görevlisi Optisyenlik Programı Optisyenlik alanında refraksiyon kusurla",
+     "Tarih": "mak. Araştırma Çarşamba İnsan ve Toplum Tarih bölümü lisans mezunu olup, Yakın Çağ Tarihi bilim",
+     "Yakın Çağ Tarihi": "Toplum Tarih bölümü lisans mezunu olup, Yakın Çağ Tarihi bilim 2026/4 1 Yakınçağ Tarihi Görevlisi Bilimler",
+     "Bilgisayar Mühendisliği": "apıyor olmak. Araştırma Bilgi Güvenliği Bilgisayar Mühendisliği veya Yazılım Mühendisliği lisans 2026/6 1 Fen Fak",
+     "Yazılım Mühendisliği": "Güvenliği Bilgisayar Mühendisliği veya Yazılım Mühendisliği lisans 2026/6 1 Fen Fakültesi Görevlisi Teknoloji",
+     "İlahiyat": "yüksek lisans yapıyor olmak. Araştırma İlahiyat veya İslami İlimler fakültesi mezunu olup, alanın",
+     "İnsan ve Toplum Bilimleri": "yüksek lisans yapıyor olmak. Araştırma İnsan ve Toplum Bilimleri İngilizce Mütercim ve İngilizce Mütercim ve Tercü",
+     "İngilizce": "ak. Araştırma İnsan ve Toplum Bilimleri İngilizce Mütercim ve İngilizce Mütercim ve Tercümanlık lis",
+     "İngilizce Mütercim ve Tercümanlık": "Toplum Bilimleri İngilizce Mütercim ve İngilizce Mütercim ve Tercümanlık lisans mezunu olup, 2026/8 1 Görevlisi Fakültesi",
+     "Elektrik-Elektronik Mühendisliği": "k alanında yüksek lisans yapıyor olmak. Elektrik Elektronik Mühendisliği bölümünden lisans mezunu Araştırma 2026/9 1 Mühen",
+     "Elektrik": "raştırma 2026/9 1 Mühendislik Fakültesi Elektrik Makineleri olup, Elektrik Makineleri veya Güç Ele",
+     "Otomasyon": "aat Fakültesi Robotik ve Otonom Kontrol-Otomasyon ve Robot Sistemleri konularında yüksek Görevlisi"
+    },
+    "bk": [
+     "Fotoğraf",
+     "Sosyal Güvenlik",
+     "İletişim"
+    ],
+    "l": "AMA NO DALI/PROGRAM Fizik Eğitimi alanında lisans ve yüksek lisans mezunu olmak. Sağlık Hizmetleri Meslek 2026/3 1 Öğretim Görevlisi",
+    "o": [
+     "deneyim"
+    ]
+   }
+  },
+  {
+   "tarih": "2026-12-30",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Milli Savunma Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Milli Savunma Üniversitesi Rektörlüğünden: AKADEMİK KADRO İLANI 2026-3 Milli Savunma Üniversitesi (MSÜ) Rektörlüğüne bağlı akademik birimlere aşağıda belirtilen kadrolarda 6756 sayılı Olağanüstü Hal Kapsamında Bazı Tedbirler Alınması ve Milli Savunma Üniversitesi Kurulması ile Bazı Kanunlarda Değişi",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-42.pdf",
+   "kontrol_edildi": false,
+   "metin": "cfea2a5c6e0d",
+   "sart": {
+    "v": 25,
+    "bk": [
+     "Yabancı Dil"
+    ],
+    "dg": [
+     "1992-01-01",
+     "9999-12-31"
+    ]
+   }
+  },
+  {
+   "tarih": "2026-12-30",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Hatay Mustafa Kemal Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Hatay Mustafa Kemal Üniversitesi Rektörlüğünden: Üniversitemiz birimlerine, 2547 Sayılı Yükseköğretim Kanunu ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliğinin ilgili maddeleri uyarınca, Üniversitemiz Öğretim Üyeliğine Yükseltilme ve Atanma Kriterlerini (www.mku.edu.tr. adresinde Personel Dai",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-33.pdf",
+   "kontrol_edildi": false,
+   "metin": "4315fcd5cdf5",
+   "sart": {
+    "v": 25,
+    "b": {
+     "Yerel Yönetimler": "LI/PROGRAM ÜNVAN DERECE ADET NİTELİKLER Yerel Yönetimler, Kent ve Çevre Politikaları bilim ANTAKYA MESLEK",
+     "Emlak Yönetimi": "tikaları bilim ANTAKYA MESLEK TOPTAN VE EMLAK YÖNETİMİ PR. PROFESÖR 1 1 alanında doçent ünvanı almış olu",
+     "Fizik": "ahip olup; Metal FEN EDEBİYAT FAKÜLTESİ FİZİK NÜKLEER FİZİK PROFESÖR 1 1 matrisli kompozitlerin",
+     "Türk Dili": "anda doçent ünvanına sahip olup; göçmen TÜRK DİLİ VE FEN EDEBİYAT FAKÜLTESİ TÜRK HALK BİLİMİ PROFES",
+     "Türk Halk Bilimi": "men TÜRK DİLİ VE FEN EDEBİYAT FAKÜLTESİ TÜRK HALK BİLİMİ PROFESÖR 1 1 folkloru ve anlatıcılık geleneği kon",
+     "İktisat": "a EDEBİYATI çalışma yapmış olmak. Makro İktisat alanında doçent ünvanı almış olup, İKTİSADİ VE İD",
+     "İşletme Muhasebe": "liğini almış İKTİSADİ VE İDARİ BİLİMLER İŞLETME MUHASEBE VE FİNANSMAN PROFESÖR 1 1 olmak; Finansal Muhaseb",
+     "Sağlık Bilimleri": "ğı ve hastalıkları hemşıreliği alanında SAĞLIK BİLİMLERİ ÇOCUK SAĞLIĞI VE Doçent ünvanı almış olmak. Çocuk",
+     "Hemşirelik": "ünvanı almış olmak. Çocuklarda Stres ve HEMŞİRELİK PROFESÖR 1 1 FAKÜLTESİ HASTALIKLARI HEMŞİRELİĞİ A",
+     "Spor Bilimleri": "Beden Eğitimi ve Spor Anabilim Dalında SPOR BİLİMLERİ DOKTOR ÖĞRETİM doktorasını tamamlamış olup, spord",
+     "Rekreasyon": "torasını tamamlamış olup, sporda karşıt REKREASYON REKREASYON 3 1 FAKÜLTESİ ÜYESİ görüş ve sporda öz",
+     "Sosyal Bilimler": "İTELİKLER DALI/PROGRAM PUANI TÜRÜ PUANI Sosyal Bilimler ile ilgili alanların birinde doktora eğitimini MÜ",
+     "Güvenlik ve Koruma": "i Sınıfı, Jandarma Hizmetleri Sınıfı ve GÜVENLİK VE KORUMA PR. YÜKSEKOKULU (Ders Verecek) Sahil Güvenlik Hiz",
+     "Çevre Mühendisliği": "inde en az 2 yıl BÖLÜMÜ çalışmış olmak. Çevre Mühendisliği, Kimya Mühendisliği, Makine ÇEVRESEL Mühendisliği",
+     "Kimya Mühendisliği": "ÜMÜ çalışmış olmak. Çevre Mühendisliği, Kimya Mühendisliği, Makine ÇEVRESEL Mühendisliği, Enerji Sistemleri",
+     "Makine": "Çevre Mühendisliği, Kimya Mühendisliği, Makine ÇEVRESEL Mühendisliği, Enerji Sistemleri Mühendis",
+     "Enerji Sistemleri Mühendisliği": "ndisliği, Makine ÇEVRESEL Mühendisliği, Enerji Sistemleri Mühendisliği, Endüstri ÖLÇÜM VE ÇEVRE KORUMA ÖĞRETİM Mühendisl",
+     "Çevre Koruma": "temleri Mühendisliği, Endüstri ÖLÇÜM VE ÇEVRE KORUMA ÖĞRETİM Mühendisliği, Harita Mühendisliği veya Ki",
+     "Harita Mühendisliği": "M VE ÇEVRE KORUMA ÖĞRETİM Mühendisliği, Harita Mühendisliği veya Kimya lisans HASSA MESLEK İZLEME TEKNOLOJİLE",
+     "Kimya": "Mühendisliği, Harita Mühendisliği veya Kimya lisans HASSA MESLEK İZLEME TEKNOLOJİLERİ GÖREVLİS",
+     "Çevresel Ölçüm ve İzleme Sistemleri Teknikerliği": "İ BÖLÜMÜ (Ders Verecek) yapmış olmak ve Çevresel Ölçüm ve İzleme Sistemleri TEKNİKERLİĞİ alanında lisans sonrası en az iki yıl sektör dene",
+     "Dijital Oyun Tasarımı": "YS‐PDF’DEN ÇEVİRME” “ÇEŞİTLİ İlanlar” 3 Dijital Oyun Tasarımı, Bilgisayar Mühendisliği, Yazılım Mühendisliği, E",
+     "Bilgisayar Mühendisliği": "ŞİTLİ İlanlar” 3 Dijital Oyun Tasarımı, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Ele",
+     "Yazılım Mühendisliği": "Oyun Tasarımı, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği,",
+     "Elektrik Mühendisliği": "yar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Müh",
+     "Elektronik Mühendisliği": "ım Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve",
+     "Elektrik-Elektronik Mühendisliği": "Mühendisliği, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği, Endüstri",
+     "Elektronik ve Haberleşme Mühendisliği": "liği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği, Endüstri Mühendisliği, Bilişim Sistemleri Mühend",
+     "Endüstri Mühendisliği": "Elektronik ve Haberleşme Mühendisliği, Endüstri Mühendisliği, Bilişim Sistemleri Mühendisliği, Matematik Mühen",
+     "Bilişim Sistemleri Mühendisliği": "me Mühendisliği, Endüstri Mühendisliği, Bilişim Sistemleri Mühendisliği, Matematik Mühendisliği, Fizik YAZILIM, Mühendisl",
+     "Matematik Mühendisliği": "sliği, Bilişim Sistemleri Mühendisliği, Matematik Mühendisliği, Fizik YAZILIM, Mühendisliği, Bilgisayar Teknoloj",
+     "Bilgisayar Teknolojisi ve Bilişim Sistemleri": "endisliği, Fizik YAZILIM, Mühendisliği, Bilgisayar Teknolojisi ve Bilişim Sistemleri, OYUN UYGULAMA ÖĞRETİM Matematik ve Bilgisayar Bi",
+     "Matematik ve Bilgisayar Bilimleri": "lişim Sistemleri, OYUN UYGULAMA ÖĞRETİM Matematik ve Bilgisayar Bilimleri, İstatistik ve Bilgisayar HASSA MESLEK GELİŞTİRME",
+     "İstatistik": "ETİM Matematik ve Bilgisayar Bilimleri, İstatistik ve Bilgisayar HASSA MESLEK GELİŞTİRME VE GELİŞTİR",
+     "Bilgisayar Bilimleri": "ME VE GÖREVLİSİ 6 1 70 SAY - Bilimleri, Bilgisayar Bilimleri, Bilişim Sistemleri ve YÜKSEKOKULU PROGRAMLAMA ÇÖ",
+     "Yazılım Geliştirme": "ÇÖZÜMLEME (Ders Verecek) Teknolojileri, Yazılım Geliştirme, Yönetim Bilişim Sistemleri, PR. BÖLÜMÜ Bilgisaya",
+     "Yönetim Bilişim Sistemleri": "cek) Teknolojileri, Yazılım Geliştirme, Yönetim Bilişim Sistemleri, PR. BÖLÜMÜ Bilgisayar ve Öğretim Teknolojileri Ö",
+     "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği": "Yönetim Bilişim Sistemleri, PR. BÖLÜMÜ Bilgisayar ve Öğretim Teknolojileri Öğretmenliği veya Elektronik Öğretmenliği lisans mezunu olup b",
+     "Elektronik Öğretmenliği": "Öğretim Teknolojileri Öğretmenliği veya Elektronik Öğretmenliği lisans mezunu olup bu alanlardan birinde tezli yü",
+     "Oyun Geliştirme ve Programlama": "k lisans yapmış olmak ve ilgili alanda (Oyun Geliştirme ve Programlama) lisans sonrası en az bir yıl deneyime sahip olma",
+     "Bitki Koruma": "veya ders verme deneyimine sahip olmak. Bitki koruma bölümü lisans mezunu olup, tezli yüksek lisans SA"
+    },
+    "bk": [
+     "Fotoğraf",
+     "İletişim",
+     "Çevre",
+     "İdari Bilimler",
+     "Muhasebe",
+     "Tarım",
+     "Makine",
+     "Güvenlik",
+     "Endüstri",
+     "Bilgisayar"
+    ],
+    "f": "mış olmak. Makro İktisat alanında doçent ünvanı almış olup, İKTİSADİ VE İDARİ BİLİMLER İKTİSAT İKTİSAT POLİTİKASI PROFESÖR 1 1 finansal gelişme konusunda çalışmalar yapmış FAKÜLTESİ olmak. Muhasebe bilim alanında doçentliğini almış İKTİSADİ VE İDARİ BİLİMLER",
+    "l": "n öğretim görevlisi kadrolarına başvuracak adaylarda, en az lisans mezunu olup belgelendirmek kaydıyla alanında en az iki yıl tecrübe",
+    "o": [
+     "deneyim"
+    ]
+   }
+  },
+  {
+   "tarih": "2026-12-30",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Fırat Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Fırat Üniversitesi Rektörlüğünden: Üniversitemiz Birimlerine, 2547 sayılı Kanunun ilgili maddeleri ile \"Öğretim Üyesi Dışındaki Öğretim Elemanı kadrolarına Naklen veya Açıktan Yapılacak Atamalarda Uygulanacak Merkezi Sınav İle Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik\" hükümleri ",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-29.pdf",
+   "kontrol_edildi": false,
+   "metin": "ebde29522512",
+   "sart": {
+    "v": 25,
+    "b": {
+     "Makine Mühendisliği": "ndislik Termodinamik Anabilim Araştırma Makine Mühendisliği lisans mezunu olmak. Makine Mühendisliği Anabilim",
+     "Sağlık Bilimleri": "yapıyor olmak. Doğum, Kadın Sağlığı ve Sağlık Bilimleri Araştırma Hemşirelik Bölümü lisans mezunu olmak.",
+     "Hemşirelik": "n Sağlığı ve Sağlık Bilimleri Araştırma Hemşirelik Bölümü lisans mezunu olmak. İlgili Anabilim Dalın",
+     "Cerrahi": "Hemşirelik Bölümü lisans mezunu olmak. Cerrahi Hastalıklar Hemşireliği Sağlık Hizmetleri Görevli",
+     "Sağlık Hizmetleri": "olmak. Cerrahi Hastalıklar Hemşireliği Sağlık Hizmetleri Görevlisi anabilim dalında tezli yüksek lisans ya",
+     "Anestezi": "Belgelendirmek kaydıyla Meslek 2026/20 Anestezi Programı 4 1 70 __ SAY (Ders kamu hastanelerinde",
+     "Bilgisayar Programcılığı": "Elazığ Organize Öğretim Sanayi Bölgesi Bilgisayar Programcılığı Görevlisi Bilgisayar Mühendisliği,Yazılım Mühendi",
+     "Bilgisayar Mühendisliği": "gesi Bilgisayar Programcılığı Görevlisi Bilgisayar Mühendisliği,Yazılım Mühendisliği veya Adli Bilişim Mühendisli",
+     "Yazılım Mühendisliği": "ılığı Görevlisi Bilgisayar Mühendisliği,Yazılım Mühendisliği veya Adli Bilişim Mühendisliği 2026/21 4 1 70 __",
+     "Adli Bilişim Mühendisliği": "Mühendisliği,Yazılım Mühendisliği veya Adli Bilişim Mühendisliği 2026/21 4 1 70 __ SAY Meslek Pr. (Ders lisans mez",
+     "İnşaat Mühendisliği": "ganize Öğretim Sanayi Bölgesi Görevlisi İnşaat Mühendisliği lisans mezunu olmak. İnşaat Mühendisliği Anabilim",
+     "İnşaat Teknolojisi": "t Mühendisliği Anabilim Dalında 2026/22 İnşaat Teknolojisi Pr. 4 1 70 __ SAY Meslek (Ders tezli yüksek lisan",
+     "Siber Güvenlik": "kokulu Verecek) Öğretim Teknik Bilimler Siber Güvenlik Analistliği Görevlisi Yazılım Mühendisliği, Bilgi",
+     "Müzikoloji": "T AÇIKLAMALAR Devlet Doçentlik ünvanını müzikoloji bilim alanında almış olmak. Müzikoloji konusunda",
+     "Türk Halk Müziği": "zikoloji konusunda bilimsel çalışmaları Türk Halk Müziği Anasanat Dalı Doçent 1 1 Konservatuvarı bulunmak.",
+     "Diş Hekimliği": "alı Doçent 1 1 Konservatuvarı bulunmak. Diş Hekimliği Restoratif Diş Tedavisi Anabilim İlgili alanda uz",
+     "Biyokimya": "konusunda bilimsel Eczacılık Fakültesi Biyokimya Anabilim Dalı Dr.Öğr.Üyesi 3 1 çalışmaları bulunm",
+     "Rehberlik ve Psikolojik Danışmanlık": "YALÇIN 13457 “EBYS‐ “ÇEŞİTLİ İlanlar” 4 Rehberlik ve Psikolojik Danışmanlık Doçentlik unvanını Rehberlik ve Psikolojik Danışm",
+     "Biyoloji": "alışmaları bulunmak. Doçentlik ünvanını Biyoloji bilim alanında almış olmak. Briyofitlerin sistema",
+     "Muhasebe ve Finansman": "Dalı Profesör 1 1 çalışmaları bulunmak. Muhasebe ve Finansman Anabilim Doçentlik ünvanını Muhasebe bilim alanın",
+     "İktisat": "isadi ve İdari Doçentlik ünvanını Makro İktisat bilim alanında almış olmak. Maliye Politikası kon",
+     "Maliye": "kro İktisat bilim alanında almış olmak. Maliye Politikası konusunda bilimsel Mali İktisat Anabil",
+     "Mali İktisat": "k. Maliye Politikası konusunda bilimsel Mali İktisat Anabilim Dalı Doçent 1 1 Bilimler Fakültesi çalış",
+     "Coğrafya": "ak. Arazi kullanımı analizleri Bölgesel Coğrafya Anabilim Dalı Doçent 1 1 konusunda bilimsel çalış",
+     "İngilizce Mütercim ve Tercümanlık": "onusunda bilimsel çalışmaları bulunmak. İngilizce Mütercim ve Tercümanlık Doçentlik ünvanını çeviribilim alanında almış olm",
+     "Çeviribilim": "ercim ve Tercümanlık Doçentlik ünvanını çeviribilim alanında almış olmak. Uyarlamalar konusunda bilim",
+     "Sanat Tarihi": "1 1 Anabilim Dalı bulunmak. Doktorasını Sanat Tarihi Anabilim Dalında yapmış olmak. Osmanlı Mimarisind",
+     "Yeni Türk Edebiyatı": "lmak. Tanzimat dönemi romalarında ahlak Yeni Türk Edebiyatı Anabilim Dalı Dr.Öğr.Üyesi 3 1 konusunda bilimsel",
+     "İngiliz Dili ve Edebiyatı": "Dalı Profesör 1 1 çalışmaları bulunmak. İngiliz Dili ve Edebiyatı Anabilim Doktorasını İngiliz Dili ve Edebiyatı al",
+     "Mimarlık": "alışmaları bulunmak. Doçentlik ünvanını Mimarlık Bilim Alanında almış olmak. Kültürel mirasın sayı",
+     "Elektrik-Elektronik Mühendisliği": "çent 1 1 bilimsel çalışmaları bulunmak. Elektrik-Elektronik Mühendisliği Anabilim Dalında doktora yapmış olmak. Derin öğre",
+     "Elektrik": "ühendisliği Bilim Alanında almış olmak. Elektrik güç Elektrik Tesisleri Anabilim Dalı Profesör 1 1",
+     "Kimya Mühendisliği": "ulunmak. Mühendislik Doçentlik ünvanını Kimya Mühendisliği Bilim Alanında almış olmak. Polimer esaslı nanoko",
+     "Sivil Havacılık": "onusunda bilimsel çalışmaları bulunmak. Sivil Havacılık Havacılık Elektrik ve Elektroniği Doçentlik ünvan",
+     "Havacılık Elektrik ve Elektroniği": "l çalışmaları bulunmak. Sivil Havacılık Havacılık Elektrik ve Elektroniği Doçentlik ünvanını Uçak-Havacılık-Uzay Mühendisli",
+     "Havacılık": "ve Elektroniği Doçentlik ünvanını Uçak-Havacılık-Uzay Mühendisliği Bilim Alanında almış olmak. Uça",
+     "Uzay Mühendisliği": "oniği Doçentlik ünvanını Uçak-Havacılık-Uzay Mühendisliği Bilim Alanında almış olmak. Uçaklarda gürültü Doç",
+     "Sosyal Bilimler": "ak. Finansal gelişme konusunda bilimsel Sosyal Bilimler Bankacılık ve Sigortacılık Pr. Doçent 1 1 çalışma",
+     "Bankacılık ve Sigortacılık": "işme konusunda bilimsel Sosyal Bilimler Bankacılık ve Sigortacılık Pr. Doçent 1 1 çalışmaları bulunmak. Meslek Matem",
+     "Spor Bilimleri": "n gen ekspresyonu etkileri Profesör 1 1 Spor Bilimleri Anabilim Dalı konusunda bilimsel çalışmaları bulu",
+     "Bilgisayar Bilimleri": "ühendisliği Anabilim Doçentlik ünvanını Bilgisayar Bilimleri ve Mühendisliği Bilim Alanında almış olmak. Veri"
+    },
+    "bk": [
+     "Tarih",
+     "Fotoğraf",
+     "Sosyal",
+     "Muhasebe",
+     "Makine",
+     "Yönetim",
+     "Matematik"
+    ],
+    "l": "ndislik Termodinamik Anabilim Araştırma Makine Mühendisliği lisans mezunu olmak. Makine Mühendisliği Anabilim 2026/16 7 1 70 50 SAY F",
+    "y": [
+     35,
+     "doldurmamis",
+     0
+    ],
+    "o": [
+     "deneyim"
+    ]
+   }
+  },
+  {
+   "tarih": "2026-12-30",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Düzce Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Düzce Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemiz birimlerine; 2547 sayılı Kanunun, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliğinin ve Üniversitemiz Öğretim Üyeliğine Yükseltilme ve Atanma Ölçütleri Yönergesinin ilgili maddelerine göre öğretim üyesi alınacaktır. Müraca",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-24.pdf",
+   "kontrol_edildi": false,
+   "metin": "60b9956198f4",
+   "sart": {
+    "v": 25,
+    "b": {
+     "İktisat": "kçakoca Bey Doktorasını ve Doçentliğini İktisat alanında yapmış, İktisat 1 Siyasal Bilgiler İktis",
+     "Eğitim Bilimleri": "ş, Eğitimde Ölçme ve 2 Eğitim Fakültesi Eğitim Bilimleri Doçent 1 1 Eğitimde Ölçme ve Değerlendirme alanın",
+     "Eğitimde Ölçme ve Değerlendirme": "m Fakültesi Eğitim Bilimleri Doçent 1 1 Eğitimde Ölçme ve Değerlendirme alanında çalışmış Değerlendirme olmak. Fen Edebiy",
+     "Psikoloji": "rlendirme olmak. Fen Edebiyat Lisansını Psikoloji, Yüksek Lisans ve Doktorasını Klinik 3 Psikoloji",
+     "Uluslararası İşletmecilik": "lgli alanda çalışmış olmak. Doktorasını Uluslararası İşletmecilik alanında yapmış, Uluslararası Ticaret ve Uluslara",
+     "Uluslararası Ticaret": "slararası İşletmecilik alanında yapmış, Uluslararası Ticaret ve Uluslararası Ticaret 4 İşletme Fakültesi Dokto"
+    },
+    "bk": [
+     "Eğitim",
+     "Edebiyat"
+    ]
+   }
+  },
+  {
+   "tarih": "2026-12-30",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Boğaziçi Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Boğaziçi Üniversitesi Rektörlüğünden: ÖĞRETİM GÖREVLİSİ ALIM İLANI Üniversitemize 2547 sayılı Yükseköğretim Kanunu, 657 sayılı Devlet Memurları Kanunu’nun 48. maddesinde belirtilen genel şartlar, 10/07/2018 tarih ve 30474 sayılı Resmî Gazete’de yayımlanan Genel Kadro ve Usulü Hakkında 2 Sayılı Cumhu",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-21.pdf",
+   "kontrol_edildi": false,
+   "metin": "64d1e9f7a72d",
+   "sart": {
+    "v": 25,
+    "o": [
+     "dil"
+    ]
+   }
+  },
+  {
+   "tarih": "2026-12-30",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Ankara Müzik ve Güzel Sanatlar Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Ankara Müzik ve Güzel Sanatlar Üniversitesi Rektörlüğünden: ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen akademik birimlerine, 2547 sayılı Yükseköğretim Kanunu’nun ilgili maddeleri, Devlet Yükseköğretim Kurumlarında Öğretim Elemanı Norm Kadrolarının Belirlenmesine ve Kullanılmasına ",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-14.pdf",
+   "kontrol_edildi": false,
+   "metin": "6c8746145725",
+   "sart": {
+    "v": 25,
+    "b": {
+     "Müzik": "k. Belgelendirmek kaydıyla Tezli Yüksek MÜZİK VE SAHNE ÖĞRETİM CAZ VE POPÜLER Lisans mezuniyeti",
+     "Caz ve Popüler Müzik": "AZ VE POPÜLER Lisans mezuniyeti sonrası Caz ve Popüler Müzik alanında SANATLARI SAHNE SANATLARI GÖREVLİSİ 1 6",
+     "Sahne Sanatları": "Caz ve Popüler Müzik alanında SANATLARI SAHNE SANATLARI GÖREVLİSİ 1 6 50 70 MÜZİK tuşlu çalgılarla repert",
+     "Çalgı Eğitimi": "KEREM 13498 “EBYS ” “ÇEŞİTLİ İLANLAR” 2 Çalgı Eğitimi alanında Lisans ve Türk Müziği alanında Tezli Yük",
+     "Türk Müziği": "LAR” 2 Çalgı Eğitimi alanında Lisans ve Türk Müziği alanında Tezli Yüksek Lisans mezunu olmak. Belgel",
+     "Sanat": "elendirmek kaydıyla MÜZİK VE SAHNE TÜRK SANAT ÖĞRETİM TÜRK SANAT Tezli Yüksek Lisans mezuniyeti",
+     "Klarnet": "k Lisans mezuniyeti sonrası Türk Müziği Klarnet SANATLARI MÜZİĞİ ÇALGI GÖREVLİSİ 1 5 50 70 MÜZİĞİ",
+     "Çalgı": "sı Türk Müziği Klarnet SANATLARI MÜZİĞİ ÇALGI GÖREVLİSİ 1 5 50 70 MÜZİĞİ İcrası konusunda akade",
+     "Türk Din Musikisi": "(üç) yıl mesleki deneyime sahip olmak. Türk Din Musikisi alanında Lisans ve Tezli Yüksek Lisans MÜZİK VE S",
+     "Sinema": "vlendirilmek üzere;Radyo, Televizyon ve Sinema alanında Lisans ve ÖĞRETİM İletişim Bilimleri ala",
+     "İletişim Bilimleri": "on ve Sinema alanında Lisans ve ÖĞRETİM İletişim Bilimleri alanında Tezli Yüksek lisans mezunu GÖREVLİSİ REK",
+     "Gazetecilik": "RLÜK - - 1 7 50 70 olmak. Yapay zeka ve gazetecilik alanında çalışmaları (Uygulamalı bulunmak. Belgel",
+     "Bestecilik": "eBatı Müziği MÜZİK VE SAHNE alanlarında bestecilik çalışmaları ve yayımlanmış akademik çalışmaları S",
+     "Türk Halk Müziği": "hip olmak. Türk Halk MüziğiSes İcracısı TÜRK HALK MÜZİĞİ SANATLARI TÜRK HALK MÜZİĞİ DOÇENT 1 1 olmak. Türk",
+     "Piyano": "Doçent ünvanına sahip olmak. Yorumculuk(piyano) alanında SANATLARI SAHNE SANATLARI OPERA DOÇENT",
+     "Opera": "ano) alanında SANATLARI SAHNE SANATLARI OPERA DOÇENT 1 1 çalışmalar yapmış ve şan eşlikli konse",
+     "Türk Sanat Müziği": "ktora mezunu olmak. Dört MÜZİK VE SAHNE TÜRK SANAT MÜZİĞİ DOKTOR telli klasik kemençe icracısı olmak ve bu",
+     "Vurmalı Çalgılar": "E SAHNE TÜRK SANAT MÜZİĞİ DOKTOR Müziği Vurmalı Çalgılar icracısı olmak ve bu alanda Yükseköğretim SANATLA",
+     "Müzik Bilimleri": "u olmak. Türk Müziği çalgılarında en az MÜZİK BİLİMLERİ VE ÇALGI ÇALGI DOKTOR birinin yapımında deneyim s"
+    },
+    "bk": [
+     "Yabancı Dil",
+     "Fotoğraf",
+     "Sosyal Güvenlik",
+     "Sanat",
+     "İletişim",
+     "Eğitim"
+    ],
+    "l": "İLPUANI PUANI Müzik eğitimi alanında Lisans ve Tezli Yüksek Lisans mezunu olmak. Belgelendirmek kaydıyla Tezli Yüksek MÜZİK VE SAHNE",
+    "o": [
+     "deneyim",
+     "dil"
+    ]
+   }
+  },
+  {
+   "tarih": "2026-12-30",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Ankara Hacı Bayram Veli Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Ankara Hacı Bayram Veli Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemiz akademik birimlerine 657 sayılı Devlet Memurları Kanunu’nun 48. maddesi, 2547 sayılı Yükseköğretim Kanunu’nun 23. 24. ve 26. maddeleri, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği’nin ilgili maddeleri",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-13.pdf",
+   "kontrol_edildi": false,
+   "metin": "7ee1c1daa990",
+   "sart": {
+    "v": 25,
+    "b": {
+     "Doğu Dilleri": "ROGRAM Edebiyat Fakültesi (Itri Öğretim DOĞU DİLLERİ VE Çin Dili ve Edebiyatı veya Yerleşkesi) Emniyet",
+     "Çin Dili ve Edebiyatı": "Fakültesi (Itri Öğretim DOĞU DİLLERİ VE Çin Dili ve Edebiyatı veya Yerleşkesi) Emniyet Mahallesi EDEBİYAT Görev",
+     "Sinoloji": "T Görevlisi 1 EDEBİYATLARI/ ÇİN 1 70 85 Sinoloji Bölümü Lisans ve Tezli Abant 1.Cad. No:10/2D FAKÜ",
+     "Hukuk": "0607 Hukuk Fakültesi mezunu olmak; ÖZEL HUKUK/ HUKUK Araştırma Özel Hukuk alanında/bu alandaki",
+     "Geleneksel Türk Sanatları": "inde Tezli Yüksek Lisans yapıyor olmak. Geleneksel Türk Sanatları Sanat ve Tasarım Fakültesi Öğretim SANAT VE GELEN",
+     "Tasarım": "Lisans (Gölbaşı Yerleşkesi) Görevlisi 4 TASARIM SANATLARI/ TEZHİP- 1 70 50 yapmış olmak; Tezhip a",
+     "Tezhip": "leşkesi) Görevlisi 4 TASARIM SANATLARI/ TEZHİP- 1 70 50 yapmış olmak; Tezhip alanında Bahçelievl",
+     "İngilizce Öğretmenliği": "a Verecek) bulunmak. Tel: 0312 546 1610 İngilizce Öğretmenliği/İngiliz Dili Yabancı Diller Yüksekokulu ve Edebiy",
+     "İngiliz Dili": "l: 0312 546 1610 İngilizce Öğretmenliği/İngiliz Dili Yabancı Diller Yüksekokulu ve Edebiyatı Lisans me",
+     "Fransızca Öğretmenliği": "MBA ÇEŞİTLİ İLAN 13585 (DİSKET) SALİH 5 Fransızca Öğretmenliği/Fransız Yabancı Diller Yüksekokulu Dili ve Edebiy",
+     "Eğitim Bilimleri": "ram Veli olmak. Üniversitesi Rektörlüğü Eğitim Bilimleri veya Sosyal Yücetepe Mahallesi 85.Cad. Bilimler a"
+    },
+    "bk": [
+     "Türkçe",
+     "İngilizce",
+     "Eğitim",
+     "Tarih",
+     "Sosyal",
+     "Sosyal Güvenlik",
+     "Yabancı Dil",
+     "Personel",
+     "Edebiyat",
+     "Sanat"
+    ],
+    "l": "nt 1.Cad. No:10/2D FAKÜLTESİ (Ders DİLİ VE EDEBİYATI Yüksek Lisans mezunu olmak. Yenimahalle / ANKARA Verecek) Tel:0312 546 0607 Huku",
+    "o": [
+     "deneyim",
+     "dil"
+    ]
+   }
+  },
+  {
+   "tarih": "2026-12-30",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Anadolu Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Anadolu Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen boş kadrolarına; 657 sayılı Kanunun 48. maddesi, 2547 sayılı Kanun ile Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ve Üniversitemiz Öğretim Üyeliği Kadrolarına Yükseltme ve Atama Ölçütlerinin ilg",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-16.pdf",
+   "kontrol_edildi": false,
+   "metin": "cabe5fab1aac",
+   "sart": {
+    "v": 25,
+    "b": {
+     "Bilgisayar": "AD. / ASD. / PR. ÜNVANI ADET ÖZEL ŞART Bilgisayar ve Veri Bilimi ve Veri Bilimi ve Bilgisayar Bilim",
+     "Bilgisayar Bilimleri": "isayar ve Veri Bilimi ve Veri Bilimi ve Bilgisayar Bilimleri programı doktora mezunu olmak. Türkçe 2026-3-1 Bi",
+     "Felsefe": "a çalışmalar yapmış olmak. Doçentliğini Felsefe bilim alanından almış olmak. Antik 2026-3-2 Edebi",
+     "Adalet": "1 Yunan felsefesinde teoloji, siyaset, adalet kavramları ve çağdaş hermeneutik üzerine çalışmal",
+     "Plastik Sanatlar": "e çalışmalar yapmış olmak. Doçentliğini Plastik Sanatlar bilim/sanat alanından almış olmak. Sıcak cam ve a",
+     "Bilgisayar ve Öğretim Teknolojileri Eğitimi": "ş olmak. Tasarımı Tasarımı Doçentliğini Bilgisayar ve Öğretim Teknolojileri Eğitimi bilim alanından almış olmak. Çoklu görev ve görev",
+     "Gazetecilik": "LAN 13591 (DİSKET) SALİH 2 Doçentliğini Gazetecilik ve Medya Çalışmaları bilim İletişim Bilimleri Sin",
+     "İletişim Bilimleri": "Gazetecilik ve Medya Çalışmaları bilim İletişim Bilimleri Sinema ve Televizyonda alanından almış olmak. Kar",
+     "Sinema": "ya Çalışmaları bilim İletişim Bilimleri Sinema ve Televizyonda alanından almış olmak. Karşılaştı",
+     "Ekonomi": "tesi Televizyon Yapım- Yönetim medyanın ekonomi politiği ve üretken yapay zeka konularında çalışm",
+     "Sosyal Hizmet": "ka konularında çalışmalar yapmış olmak. Sosyal Hizmet programı doktora mezunu olmak. Çalışan Sağlık Bil",
+     "Sağlık Bilimleri": "programı doktora mezunu olmak. Çalışan Sağlık Bilimleri 2026-3-8 Sosyal Hizmet Sosyal Hizmet Dr. Öğr. Üye",
+     "Müzik": "i çalışmalar yapmış olmak. Doçentliğini Müzik bilim/sanat alanından almış olmak. Yeni Devlet 20",
+     "Piyano": "almış olmak. Yeni Devlet 2026-3-9 Müzik Piyano Doçent 1 müziğin gelişimi, piyano başlangıç metod",
+     "Sahne Sanatları": "a çalışmalar yapmış olmak. Doçentliğini Sahne Sanatları bilim/sanat alanından almış Devlet 2026-3-10 Sahn",
+     "Opera": "almış Devlet 2026-3-10 Sahne Sanatları Opera Doçent 1 olmak. Operada çağdaş reji yaklaşımları,",
+     "Tiyatro": "ri, tiyatroda 2026-3-11 Sahne Sanatları Tiyatro Doçent 1 Konservatuvarı yönetmenlik ve sahnede an",
+     "Turizm İşletmeciliği": "tı konularında çalışmalar yapmış olmak. Turizm İşletmeciliği programı doktora mezunu olmak. Eskişehir Meslek O",
+     "Aşçılık": "şehir Meslek Otel, Lokanta ve 2026-3-12 Aşçılık Dr. Öğr. Üyesi 1 Aşçılık ve gastronomi eğitimi, m",
+     "İkram Hizmetleri": "mutfak kültürü konularında Yüksekokulu İkram Hizmetleri çalışmalar yapmış olmak. * 2547 sayılı Kanunun Ek",
+     "Eczacılık": "asötik Teknoloji basvuru.anadolu.edu.tr Eczacılık Eczacılık Farmasötik Araştırma 2026-2-1 6 1 veya",
+     "Hukuk": "Fakültesi mezunu basvuru.anadolu.edu.tr Hukuk Bilişim Araştırma olmak. Özel Hukuk 2026-2-3 Özel",
+     "Gastronomi ve Mutfak Sanatları": "sek yapılacaktır. lisans yapıyor olmak. Gastronomi ve Mutfak Sanatları bölümü lisans mezunu olmak. Gastronomi ve Gastron",
+     "Gastronomi": "k Sanatları bölümü lisans mezunu olmak. Gastronomi ve Gastronomi ve Gastronomi ve basvuru.anadolu.ed",
+     "Turizm": "ve Gastronomi ve basvuru.anadolu.edu.tr Turizm Araştırma Mutfak Sanatları programı 2026-2-4 Mutf",
+     "Zihin Engelliler Öğretmenliği": "MBA ÇEŞİTLİ İLAN 13591 (DİSKET) SALİH 5 Zihin Engelliler Öğretmenliği veya Özel Eğitim Öğretmenliği bölümü lisans mezun",
+     "Özel Eğitim Öğretmenliği": "İH 5 Zihin Engelliler Öğretmenliği veya Özel Eğitim Öğretmenliği bölümü lisans mezunu olmak. Engelliler Otizm Otiz",
+     "Özel Eğitim": "ğretmenliği bölümü lisans mezunu olmak. Özel Eğitim veya Zihin Engelliler Engelliler Eğitimi basvuru.",
+     "Geleneksel Türk Sanatları": "timi programında doktora yapıyor olmak. Geleneksel Türk Sanatları programı tezli yüksek lisans ve doktora/sanatta y",
+     "Animasyon": "MBA ÇEŞİTLİ İLAN 13591 (DİSKET) SALİH 6 Animasyon veya Çizgi Film ve Animasyon veya Sinema ve Telev",
+     "Sinema ve Televizyon": "asyon veya Çizgi Film ve Animasyon veya Sinema ve Televizyon programı tezli yüksek lisans mezunu olmak. Öğreti",
+     "Almanca Öğretmenliği": "yıl ders verme deneyimine sahip olmak. Almanca Öğretmenliği veya Alman Dili Eğitimi veya Alman Dili ve Edebiy",
+     "Alman Dili ve Edebiyatı": "retmenliği veya Alman Dili Eğitimi veya Alman Dili ve Edebiyatı Öğretim programlarının birinden basvuru.anadolu.e"
+    },
+    "bk": [
+     "Fotoğraf",
+     "Eğitim",
+     "İngilizce",
+     "Yabancı Dil",
+     "Türkçe",
+     "Makine",
+     "Sanat",
+     "Yönetim",
+     "Edebiyat"
+    ],
+    "l": "i yüksek lisans yapıyor yapılacaktır. olmak. Felsefe bölümü lisans mezunu basvuru.anadolu.edu.tr Edebiyat Sistematik Araştırma olmak.",
+    "y": [
+     35,
+     "doldurmamis",
+     1
+    ],
+    "o": [
+     "deneyim",
+     "ruhsat"
+    ]
+   }
+  },
   {
    "tarih": "2026-12-29",
    "kaynak": "Resmî Gazete",
