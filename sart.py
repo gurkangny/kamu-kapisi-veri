@@ -7,7 +7,7 @@ uygulama boş bırakılanı uygun saymaz. Çıktı alanları:
  k: KPSS {tür: [en düşük, en yüksek taban]}                      o: ilanda geçen özel şartlar   e: ehliyet sınıfları   c: yalnızca bu cinsiyet   dg: doğum tarihi aralığı
  y: [yaş, 'doldurmamis'|'gun', herkes_için_mi]"""
 import datetime, json, os, re
-SURUM = 25
+SURUM = 28
 AY = 'ocak subat mart nisan mayis haziran temmuz agustos eylul ekim kasim aralik'.split()
 _CEV = str.maketrans('çğışöüâîû', 'cgisouaiu')
 def nor(s): return s.replace('İ', 'i').replace('I', 'ı').lower().translate(_CEV)
@@ -82,7 +82,7 @@ def cikar(ham, baslik='', parca=False):
         if not 1 <= p <= 120: continue
         x = n[m.end():m.end() + 190]
         x2 = re.sub(r'^(?:[\s,;/]*(?:ve |veya )?(?:kpss)?[\s-]?p ?\d{1,3}\b)+', '', x)   # 'P1, P2, P3 ... 70': puan listenin sonunda
-        q = re.match(r'\s*\)?\s*(\d{2})\b(?!\s*[./])', x2) or re.search(r'(?:en az|asgari)\s*' + SAY, x) or re.search(SAY + r'(?:ve (?:uzeri|daha)|puan(?! tur))', x)
+        q = re.match(r'\s*\)?\s*(\d{2})\b(?!\s*[./])', x2) or min((z for z in (re.search(r'(?:en az|asgari)\s*' + SAY + r'(?!\s*cm)', x), re.search(SAY + r'(?:ve (?:uzeri|daha)|puan(?! tur))', x)) if z), key=lambda z: z.start(1), default=None)
         v = int(q[1]) if q else 0
         if not 40 <= v <= 95: v = 0
         if not v and GN:   # kendi yaninda yazmiyorsa ilandaki butun KPSS tabanlarinin araligi
@@ -125,12 +125,14 @@ def cikar(ham, baslik='', parca=False):
         if m: s['dg'] = ['%s-%s-%s' % (m[3], m[2], m[1]), '9999-12-31']
     if not s.get('dg'):   # '01.01.1991 ve sonrasinda dogmus', '13 Ocak 2002 ve oncesi dogumlu'
         ta = {}
-        for m in re.finditer(r'(\d{1,2})(?:[./](\d{1,2})[./]| (' + '|'.join(AY) + r') )(\d{4})(?: tarihi)? ve (sonra|once)\S* dog', n):
+        for m in re.finditer(r'(\d{1,2})(?:[./](\d{1,2})[./]| (' + '|'.join(AY) + r') )(\d{4})(?: tarihi)? ve (?:daha )?(sonra|once)\S* dog', n):
             if 1950 <= int(m[4]) <= 2012: ta.setdefault(m[5], set()).add('%s-%02d-%02d' % (m[4], int(m[2]) if m[2] else AY.index(m[3]) + 1, int(m[1])))
         if ta and all(len(v) == 1 for v in ta.values()):
             s['dg'] = [min(ta['sonra']) if 'sonra' in ta else '0000-01-01', min(ta['once']) if 'once' in ta else '9999-12-31']
             if 'sonra' in ta: s.pop('y', None)   # acik tarih yastan kesindir
-    if re.search(r'osym tarafindan (?:merkezi )?yerlestirme|merkezi yerlestirme', n) and not s['b'] and not s['g'] and not s.get('f'): s['m'] = 1
+    if re.search(r'osym tarafindan yapilacak merkezi yerlestirme', n) and 'tercih kilavuz' in n: s = {'v': SURUM, 'b': {}, 'g': {}, 'k': {}, 'm': 2}   # sartlar OSYM kilavuzunda
+    if re.search(r'personel alim ilani olmayip', n): s['m'] = 1; s.pop('dis', None)
+    if re.search(r'osym tarafindan (?:merkezi )?yerlestirme|merkezi yerlestirme', n) and not s['b'] and not s['g'] and not s.get('f'): s.setdefault('m', 1)
     if len(n) < 3500 and not s['b'] and not s['g'] and not s.get('f') and not s['k']: s['dis'] = 1
     # her bolum/duzey icin: yanindaki satirda gecen ozel sartlar ve yalnizca zabita/itfaiye kadrosu mu
     son = {}
@@ -186,29 +188,31 @@ def tablo(ham):
     for h, i in _basliklar(L):
         bul = lambda r: next((j for j, x in enumerate(h) if re.search(r, x)), None)
         u = bul(r'^(?!.*kod).*unvan')
-        if u is None: u = bul(r'^pozisyon(?! kod)')
+        if u is None: u = bul(r'^(?:kadro ?/ ?)?pozisyon(?! kod| sayi)')
         a, kon = bul(r'\badet|adedi|^kadro$|alinacak sayi'), False
         if a is None: a = bul(r'kontenjan'); kon = True
         q = bul(r'nitelik(?! kod)|sartlar|ogrenim dallari')
         if u is None or a is None or q is None or u == a: continue
-        c = bul(r'cinsiyet')
+        c = bul(r'cinsiyet'); il = bul(r'^il\b')
         def adet(x):
-            if not kon: return int(x) if re.fullmatch(r'\d{1,3}', x.strip()) else 0
+            if not kon or re.fullmatch(r'\s*\d{1,3}\s*', x): return int(x) if re.fullmatch(r'\d{1,3}', x.strip()) else 0
             return sum(int(y) for y in re.findall(r'\((\d{1,3})\)', x))
         R = []
         for l2 in _satir_birlestir(L[i:], len(h)):
             z = l2.split('\t')
-            if len(z) >= len(h) and adet(z[a]) and z[u].strip(): R.append((z, [l2]))
+            if len(z) >= len(h) and adet(z[a]) and z[u].strip(): R.append([z, [l2], adet(z[a]), []])
+            elif R and il and len(z) == 2 and adet(z[1]) and re.match(r'[A-ZÇĞİÖŞÜ][A-ZÇĞİÖŞÜ /.()-]+$', z[0].strip()) and not z[0].startswith('TOPLAM'): R[-1][2] += adet(z[1]); R[-1][3].append(z[0].strip())   # 'AĞRI 1': ayni kadronun diger illeri
             elif [' '.join(nor(x).split()) for x in z][:2] == h[:2]: continue
             elif re.match(r'\s*(?:\d{1,2}|[A-ZÇĞİÖŞÜ]|I{1,3}|IV)\s?[.)-]+\s*[A-ZÇĞİÖŞÜ ]{6}|TOPLAM|GENEL|BAŞVURU|AÇIKLAMA', l2): break
             elif R: R[-1][1].append(l2)
         if not R: continue
         cik = []
-        for z, sat in R:
+        for z, sat, say, _ in R:
             cn = nor(z[c]) if c is not None else nor(z[u])
             if c == u or c is None: cn = cn if re.search('erkek|kadin', cn) else ''
-            ad = re.sub(r'\s*[/(]\s*(?:Kadın|Erkek|KADIN|ERKEK).*$', '', ' '.join(z[u].split())).rstrip('*')
-            cik.append((ad, adet(z[a]), 'erkek' if 'erkek' in cn and 'kadin' not in cn else 'kadin' if 'kadin' in cn and 'erkek' not in cn else '', '\n'.join(sat)))
+            ad = re.sub(r'\s*-\s*(?:ERKEK|KADIN)\)$', ')', ' '.join(z[u].split()))
+            ad = re.sub(r'\s*[/(]\s*(?:Kadın|Erkek|KADIN|ERKEK).*$', '', ad).rstrip('*')
+            cik.append((ad, say, 'erkek' if 'erkek' in cn and 'kadin' not in cn else 'kadin' if 'kadin' in cn and 'erkek' not in cn else '', '\n'.join(sat)))
         return cik
     return []
 
