@@ -6,17 +6,17 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [topla.py, .github/workflows/topla.yml]
+    paths: [topla.py, resim.py, osym.py, .github/workflows/topla.yml]
 permissions:
   contents: write
 concurrency: topla
 jobs:
   topla:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-tur && pip install -q --break-system-packages opencv-python-headless numpy pdfplumber
       - name: topla ve yukle
         run: |
           git config user.name github-actions
@@ -24,7 +24,8 @@ jobs:
           for i in 1 2 3; do
             git fetch -q origin main && git reset -q --hard origin/main
             python3 -u topla.py
-            git add -A duyurular.json islenen.json metinler
+            python3 -u osym.py || echo "::warning::osym kilavuzu okunamadi"
+            git add -A duyurular.json islenen.json metinler osym.json
             git diff --cached --quiet && exit 0
             git commit -qm "ilanlar guncellendi"
             git push -q origin HEAD:main && exit 0

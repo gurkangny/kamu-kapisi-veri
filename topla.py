@@ -2,6 +2,7 @@
 Şartları yorumlamaz; her kayıt 'kontrol_edildi: false' olarak eklenir."""
 import datetime, hashlib, html, json, os, re, subprocess, sys, tempfile, time, urllib.request, urllib.error
 import sart
+import resim
 
 UA = {'User-Agent': 'KamuKapisi/1.0 (+https://github.com/gurkangny/kamu-kapisi-veri)', 'Accept-Language': 'tr'}
 RG = 'https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/%s/%s/'
@@ -41,15 +42,24 @@ def tur_bul(metin):
     if ALIM.search(m): return 'personel'
     return None
 
+_metin = {}
 def pdf_satirli(veri):
+    """PDF metni; sayfa resim olarak konmuşsa yazıyı resimden okur."""
+    k = hashlib.sha1(veri).hexdigest()
+    if k in _metin: return _metin[k]
     with tempfile.NamedTemporaryFile(suffix='.pdf') as f:
         f.write(veri); f.flush()
-        return subprocess.run(['pdftotext', '-layout', f.name, '-'], capture_output=True, text=True, timeout=60).stdout
+        t = subprocess.run(['pdftotext', '-layout', f.name, '-'], capture_output=True, text=True, timeout=60).stdout
+    if resim.az_yazi(t):
+        try:
+            r = resim.oku(veri)
+            print('resimden okundu: %d -> %d harf' % (len(t), len(r)), flush=True)
+            if len(r) > len(t): t = r
+        except Exception as e: hatalar.append('resim okunamadı: %s' % str(e)[:100])
+    _metin[k] = t
+    return t
 
-def pdf_metni(veri):
-    with tempfile.NamedTemporaryFile(suffix='.pdf') as f:
-        f.write(veri); f.flush()
-        return ' '.join(subprocess.run(['pdftotext', '-layout', f.name, '-'], capture_output=True, text=True, timeout=60).stdout.split())
+def pdf_metni(veri): return ' '.join(pdf_satirli(veri).split())
 
 def metin_yaz(u, metin):
     ad = hashlib.sha1(u.encode()).hexdigest()[:12]
