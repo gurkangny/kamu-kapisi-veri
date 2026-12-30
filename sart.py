@@ -7,7 +7,7 @@ uygulama boş bırakılanı uygun saymaz. Çıktı alanları:
  k: KPSS {tür: [en düşük, en yüksek taban]}                      o: ilanda geçen özel şartlar   e: ehliyet sınıfları   c: yalnızca bu cinsiyet   dg: doğum tarihi aralığı
  y: [yaş, 'doldurmamis'|'gun', herkes_için_mi]"""
 import datetime, json, os, re
-SURUM = 31
+SURUM = 34
 AY = 'ocak subat mart nisan mayis haziran temmuz agustos eylul ekim kasim aralik'.split()
 _CEV = str.maketrans('çğışöüâîû', 'cgisouaiu')
 def nor(s): return s.replace('İ', 'i').replace('I', 'ı').lower().translate(_CEV)
@@ -76,7 +76,8 @@ def cikar(ham, baslik='', parca=False):
     m = re.search(r'\b(?:lise|ortaogretim|ilkokul|ilkogretim|lisans)(?: veya dengi okul\S*)? mezunu|okuryazar', n)
     if m: s['l'] = al(m.start(), m.end())
     GN = sorted({int(m[1]) for m in re.finditer(r'(?:en az|asgari)\s*' + SAY + r'(?:ve \S+ )?(?:puan|kpss)', n) if 40 <= int(m[1]) <= 95 and re.search(r'kpss|puan tur|kamu personel', n[max(0, m.start() - 320):m.start()]) and not re.search(r'yds|yabanci dil|yazili|sozlu|basarili', n[max(0, m.start() - 110):m.start()])}
-        | {int(m[1]) for m in re.finditer(r'(?<!\d)(\d{2}) puandan (?:az|asagi)', n) if 40 <= int(m[1]) <= 95})
+        | {int(m[1]) for m in re.finditer(r'(?<!\d)(\d{2}) puandan (?:az|asagi)', n) if 40 <= int(m[1]) <= 95}
+        | {int(m[1]) for m in re.finditer(r'puan tur\S* (?:icin|bazinda|itibariyla) (?:en az )?(\d{2}) (?:\([^)]{0,16}\) )?ve (?:uzeri|uzerinde)', n) if 40 <= int(m[1]) <= 95})
     for m in re.finditer(r'(?:kpss|\b)[\s/(\-]*p\s?-?\(?(\d{1,3})\b', n):
         p = int(m[1])
         if not 1 <= p <= 120: continue
@@ -176,10 +177,11 @@ def _basliklar(L):
     """Tablo baslik satirlari; hucreleri alt satira gecmisse birlestirilir. (hucreler, ilk veri satiri)"""
     for i in range(len(L)):
         for j in range(5):
-            if j and (i + j >= len(L) or re.match(KOD, L[i + j])): break
+            if j and (i + j >= len(L) or re.match(KOD, L[i + j]) or not L[i].strip() or ('\t' not in L[i] and len(L[i]) > 30)): break
             b = '\n'.join(L[i:i + j + 1])
             if b.count('\t') < 3: continue
-            if j and not (i + j + 1 < len(L) and re.match(KOD, L[i + j + 1])): continue
+            ns = L[i + j + 1].split('\t') if i + j + 1 < len(L) else []
+            if j and not (ns and (re.match(KOD, L[i + j + 1]) or len(ns) == b.count('\t') + 1 and any(re.fullmatch(r'\s*\d{1,3}\s*', x) for x in ns))): continue
             yield [' '.join(nor(x).split()) for x in b.split('\t')], i + j + 1
 
 def tablo(ham):
@@ -189,7 +191,7 @@ def tablo(ham):
         bul = lambda r: next((j for j, x in enumerate(h) if re.search(r, x)), None)
         u = bul(r'^(?!.*kod).*unvan')
         if u is None: u = bul(r'^(?:kadro ?/ ?)?pozisyon(?! kod| sayi)')
-        a, kon = bul(r'\badet|adedi|^kadro$|alinacak sayi'), False
+        a, kon = bul(r'\badet|adedi|^kadro$|alinacak sayi|isci sayisi|personel sayisi'), False
         if a is None: a = bul(r'kontenjan'); kon = True
         q = bul(r'nitelik(?! kod)|sartlar|ogrenim dallari')
         if u is None or a is None or q is None or u == a: continue
@@ -244,8 +246,12 @@ def bolumlu(ham):
 def taban_yok(ham):
     """Ilanin hicbir yerinde taban puan yazmiyorsa True: KPSS yalnizca siralamada kullaniliyor."""
     n = ' '.join(nor(ham).split())
-    if re.search(r'(?<![\d.])[4-9]\d(?:[.,]\d+)? ?(?:\([^)]{0,16}\) ?)?(?:puan|ve (?:uzeri|daha)|tam puan)', n): return False
-    return not any(re.search(r'puan|kpss', n[max(0, m.start() - 70):m.end() + 40]) for m in re.finditer(r'(?:en az|asgari|taban|en dusuk)[^.;]{0,80}?\b[4-9]\d\b', n))
+    sinav = r'sozlu|yazili|mulakat|sinav kurulu|komisyon|aritmetik|basarili|uygulama|yds|yabanci dil|esdeger|soru|konu|tam puan'
+    for m in re.finditer(r'(?<![\d.])[4-9]\d(?:[.,]\d+)? ?(?:\([^)]{0,16}\) ?)?(?:puan|ve (?:uzeri|daha))|(?:en az|asgari|taban|en dusuk)[^.;]{0,80}?\b[4-9]\d\b', n):
+        c = n[max(0, m.start() - 160):m.end() + 60]
+        if re.search(r'puan|kpss', c) and not re.search(sinav, c): return False
+        if re.search(r'kpss', n[max(0, m.start() - 60):m.end() + 40]) and not re.search(r'aritmetik|sozlu sinav puan', c): return False
+    return True
 
 def kadro_metinden(ham, baslik):
     ham = ham.replace('\xa0', ' ')
@@ -464,6 +470,9 @@ def isle(duyurular):
         if d['tur'] == 'personel' and not baslik_uyuyor(d, t):   # metin baska bir ilana ait olabilir: karar verme
             d['sart'] = {'v': SURUM, 'bos': 1}; continue
         kd = (kadro_metinden(t, d.get('baslik', '')) or kadrolar(t, b)) if d['tur'] == 'personel' else []
+        say = re.match(r'\s*(\d+) ', d.get('baslik', ''))
+        if kd and say and all(k.get('n') for k in kd) and sum(k['n'] for k in kd) != int(say[1]):   # kisi toplami tutmuyorsa bolme guvenilmez
+            print('kadro toplami tutmadi:', d['kurum'], d['baslik'], sum(k.get('n') or 0 for k in kd)); kd = []
         if d['tur'] == 'personel':   # elle okunup dogrulanan ilanlar
             for q, v in ELLE.items():
                 q = q.split('|')
