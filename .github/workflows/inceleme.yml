@@ -1,0 +1,31 @@
+name: inceleme
+on:
+  workflow_dispatch:
+  push:
+    branches: [inceleme]
+jobs:
+  i:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: |
+          mkdir d; cd d
+          UA='KamuKapisi/1.0 (+https://github.com/gurkangny/kamu-kapisi-veri)'
+          S='https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar'
+          curl -sS -m 60 -A "$UA" -o sayfa.html -w '%{http_code} %{size_download}\n' "$S"
+          curl -sS -m 60 -A "$UA" -o ana.html -w '%{http_code} %{size_download}\n' https://www.osym.gov.tr/
+          curl -sS -m 60 -A "$UA" -o menu335.html -w '%{http_code} %{size_download}\n' https://www.osym.gov.tr/SinavGrubu/Menu/335
+          curl -sS -m 60 -A "$UA" -o menu338.html -w '%{http_code} %{size_download}\n' https://www.osym.gov.tr/SinavGrubu/Menu/338
+          grep -oE 'https?://dokuman[^"]+\.pdf' sayfa.html | sort -u | tee l.txt
+          i=0; while read u; do i=$((i+1)); curl -sS -m 90 -A "$UA" -o "$i.pdf" -w "$i %{http_code} %{size_download} $u\n" "$u"; sleep 1; done < l.txt | tee liste.txt
+          for n in 1 2 3 4 5; do curl -sS -m 60 -A "$UA" -o rg$n.htm -w "rg$n %{http_code} %{size_download}\n" "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-$n.htm"; done
+          python3 - <<'P'
+          import re,glob,html
+          for f in glob.glob('rg*.htm'):
+              s=open(f,'rb').read().decode('cp1254','replace')
+              for m in re.finditer(r'(?is)<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>',s):
+                  t=' '.join(html.unescape(re.sub('<[^>]+>',' ',m[2])).split())
+                  if re.search('Malatya|Turgut',t): print(f,m[1],t)
+          P
+      - uses: actions/upload-artifact@v4
+        with: {name: d, path: d}
