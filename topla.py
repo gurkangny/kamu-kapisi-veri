@@ -3,6 +3,7 @@
 import datetime, hashlib, html, json, os, re, subprocess, sys, tempfile, time, urllib.request, urllib.error
 import sart
 import resim
+import osym as _osym
 
 UA = {'User-Agent': 'KamuKapisi/1.0 (+https://github.com/gurkangny/kamu-kapisi-veri)', 'Accept-Language': 'tr'}
 RG = 'https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/%s/%s/'
@@ -139,7 +140,7 @@ def main():
     islenen = {k: v for k, v in islenen.items() if v >= sinir}
     if not islenen:
         sys.exit('Hiçbir kaynak okunamadı: ' + '; '.join(hatalar[:5]))
-    json.dump({'guncelleme': datetime.datetime.utcnow().strftime('%Y-%m-%dT%H:%MZ'), 'hatalar': hatalar[:20], 'gizli': gizli, 'duyurular': tum},
+    json.dump({'guncelleme': datetime.datetime.utcnow().strftime('%Y-%m-%dT%H:%MZ'), 'hatalar': hatalar[:20], 'gizli': gizli, 'osym': _osym.ozet(), 'duyurular': tum},
               open('duyurular.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     json.dump(islenen, open('islenen.json', 'w'), indent=0)
     print(len(yeni), 'yeni,', len(tum), 'toplam,', len(hatalar), 'hata')
@@ -150,5 +151,6 @@ if __name__ == '__main__':
         sart.esle(d['duyurular'], d.setdefault('gizli', []))
         sart.isle(d['duyurular'])
         sart.rg_tekrar(d['duyurular'])
+        d['osym'] = _osym.ozet()
         json.dump(d, open('duyurular.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     else: main()

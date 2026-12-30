@@ -416,6 +416,7 @@ def rg_tekrar(duyurular):
         x['url'], x['ozet'] = r['url'], r.get('ozet', '')
         at.append(r)
     for r in at: duyurular.remove(r)
+    for x in duyurular: x.pop('duz', None)
     for r in duyurular:   # duzeltme ilani asil ilana baglanir
         if not (r.get('sart') or {}).get('duz'): continue
         A = [x for x in duyurular if x is not r and x.get('bit') and x['tur'] == r['tur'] and _cekirdek(x['kurum']) == _cekirdek(r['kurum']) and not (x.get('sart') or {}).get('m') and x['tarih'] <= r['tarih']]

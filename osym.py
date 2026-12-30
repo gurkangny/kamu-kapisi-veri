@@ -1,9 +1,10 @@
 """ÖSYM tercih kılavuzunu (KPSS-YYYY/N) kendiliğinden bulur, tablolarını okur ve osym.json yazar.
 Kişi toplamı veya nitelik kodları tutmazsa hiçbir şey yazmaz: yarım okunan kılavuz yayımlanmaz."""
-import datetime, html, http.cookiejar, json, os, re, sys, tempfile, time, urllib.request
+import datetime, hashlib, html, http.cookiejar, json, os, re, sys, tempfile, time, urllib.request
 from multiprocessing import Pool
 from sart import nor
 
+SURUM = 2   # okuma kurallari degisince artirilir
 KOK = 'https://www.osym.gov.tr'
 UA = {'User-Agent': 'KamuKapisi/1.0 (+https://github.com/gurkangny/kamu-kapisi-veri)', 'Accept-Language': 'tr'}
 _ac = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
@@ -197,11 +198,11 @@ def kilavuz(no, baslik, D, U):
             'genel_sartlar': genel, 'kadrolar': [], 'notlar': 'Taban puan şartı yok; yerleştirme puan ve tercih sırasına göre yapılır.' + (' En çok %s tercih yapılabilir.' % cok[1] if cok else ''),
             'osym': {'kurum': kur, 'unvan': unv, 'kosul': kos, 'satir': sat, 'tablo': {str(t): U['t%d' % t] for t in (1, 2, 3) if 't%d' % t in U}}}
 
-def beklenen_kisi(no, duyurular):
-    for d in duyurular:
-        if (d.get('sart') or {}).get('m') == 2:
-            m = re.match(r'(\d+) ', d['baslik'])
-            if m: yield int(m[1])
+def ozet():
+    """duyurular.json icine yazilan kisa bilgi: uygulama osym.json'u yalnizca degisince indirir."""
+    if not os.path.exists('osym.json'): return None
+    o = json.load(open('osym.json', encoding='utf8')); i = o['ilan']
+    return {'v': o.get('v', ''), 'id': i['id'], 'bas': i['basvuru_baslangic'][:10], 'bit': i['basvuru_bitis'][:10], 'kisi': i['kisi']}
 
 def main():
     eski = json.load(open('osym.json', encoding='utf8')) if os.path.exists('osym.json') else {}
@@ -209,7 +210,7 @@ def main():
     if not b: print('kılavuz bulunamadı'); return
     no, baslik, B, sayfa = b
     imza = json.dumps(B, sort_keys=True)
-    if eski.get('imza') == imza: print('değişiklik yok', no); return
+    if eski.get('imza') == imza and eski.get('surum') == SURUM: print('değişiklik yok', no); return
     with tempfile.TemporaryDirectory() as T:
         D = {}
         for k, u in B.items():
@@ -218,7 +219,14 @@ def main():
                 f = '%s/%s%d.pdf' % (T, k, i); open(f, 'wb').write(al(x)[0]); F.append(f)
             D[k] = F if isinstance(u, list) else F[0]
         il = kilavuz(no, baslik, D, B)
-    json.dump({'surum': 1, 'imza': imza, 'ilan': il}, open('osym.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+    for d in json.load(open('duyurular.json', encoding='utf8'))['duyurular'] if os.path.exists('duyurular.json') else []:
+        m = re.match(r'(\d+) ', d.get('baslik', ''))
+        if (d.get('sart') or {}).get('m') == 2 and m and d.get('bit') == il['basvuru_bitis'][:10] and int(m[1]) != il['kisi']: raise ValueError('kişi sayısı tutmuyor: %s / %d' % (m[1], il['kisi']))
+    json.dump({'v': hashlib.sha1((imza + str(SURUM)).encode()).hexdigest()[:10], 'surum': SURUM, 'imza': imza, 'ilan': il}, open('osym.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
     print(no, len(il['osym']['satir']), 'satır', il['kisi'], 'kişi', il['basvuru_baslangic'], il['basvuru_bitis'])
 
-if __name__ == '__main__': main()
+if __name__ == '__main__':
+    main()
+    d = json.load(open('duyurular.json', encoding='utf8'))
+    if d.get('osym') != ozet():
+        d['osym'] = ozet(); json.dump(d, open('duyurular.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
