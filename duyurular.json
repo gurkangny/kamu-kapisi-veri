@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T14:59Z",
+ "guncelleme": "2026-12-31T06:15Z",
  "hatalar": [],
  "gizli": [
   "2307838",
@@ -18,6 +18,568 @@
   "kisi": 29061
  },
  "duyurular": [
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "ÖSYM",
+   "tur": "kpss",
+   "kurum": "ÖSYM",
+   "baslik": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+   "ozet": "",
+   "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi-20261230092040714",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "ÖSYM",
+   "tur": "kpss",
+   "kurum": "ÖSYM",
+   "baslik": "KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Sonuçları Açıklandı",
+   "ozet": "",
+   "url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-sonuclari-aciklandi",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "Resmî Gazete",
+   "tur": "personel",
+   "kurum": "Yükseköğretim Kurulu Başkanlığı",
+   "baslik": "Personel alımı ilanı",
+   "ozet": "Yükseköğretim Kurulu Başkanlığından: YÜKSEKÖĞRETİM KURULU UZMAN YARDIMCISI ALIM İLANI Yükseköğretim Kurulu Başkanlığında istihdam edilmek üzere 11 Yükseköğretim Kurulu Uzman Yardımcısı alınacaktır. SINAV KILAVUZU Giriş sınavı sadece sözlü sınav şeklinde yapılacaktır. Sözlü sınava katılmaya hak kazan",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-2.pdf",
+   "kontrol_edildi": false,
+   "metin": "0564748576bb",
+   "sart": {
+    "v": 34,
+    "b": {
+     "Kamu Yönetimi": "En az dört yıllık lisans eğitimi veren kamu yönetimi P29, P30, veya siyaset bilimi ve kamu yönetimi pr",
+     "Siyaset Bilimi ve Kamu Yönetimi": "timi veren kamu yönetimi P29, P30, veya siyaset bilimi ve kamu yönetimi programlarından A-2 P31, P32, veya bunlara denkli",
+     "Ekonomi": "En az dört yıllık lisans eğitimi veren ekonomi, iktisat P16, P17, veya maliye programlarından ve",
+     "İktisat": "rt yıllık lisans eğitimi veren ekonomi, iktisat P16, P17, veya maliye programlarından veya bunlar",
+     "Maliye": "i veren ekonomi, iktisat P16, P17, veya maliye programlarından veya bunlara A-3 P18, P21, denkli"
+    },
+    "k": {
+     "P4": [
+      80,
+      80
+     ],
+     "P29": [
+      80,
+      80
+     ],
+     "P30": [
+      80,
+      80
+     ],
+     "P31": [
+      80,
+      80
+     ],
+     "P32": [
+      80,
+      80
+     ],
+     "P33": [
+      80,
+      80
+     ],
+     "P16": [
+      80,
+      80
+     ],
+     "P17": [
+      80,
+      80
+     ],
+     "P18": [
+      80,
+      80
+     ],
+     "P21": [
+      80,
+      80
+     ],
+     "P22": [
+      80,
+      80
+     ],
+     "P23": [
+      80,
+      80
+     ]
+    },
+    "bk": [
+     "Bilgisayar"
+    ],
+    "y": [
+     35,
+     "doldurmamis",
+     1
+    ],
+    "kk": 1
+   }
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "Resmî Gazete",
+   "tur": "personel",
+   "kurum": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığından (TİKA)",
+   "baslik": "Personel alımı ilanı",
+   "ozet": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığından (TİKA): TİKA UZMAN YARDIMCILIĞI GİRİŞ SINAVI İLANI Il. GENEL Türk İşbirliği ve Koordinasyon Ajansı Başkanlığına sözlü giriş sınavı ile Genel İdare Hizmetleri sınıfında aşağıda belirtilen öğrenim dallarında ve sayılarda TİKA Uzman Yardımcısı alınac",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-3.pdf",
+   "kontrol_edildi": false,
+   "metin": "3515ab48c13c",
+   "sart": {
+    "v": 34,
+    "b": {
+     "İktisat": "tır. 1. Grup (3 Kişi) Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri",
+     "İşletme": "rup (3 Kişi) Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri mezunları",
+     "Elektrik-Elektronik Mühendisliği": "rup (1 Kişi) Mühendislik Fakültelerinin Elektrik-Elektronik Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği b",
+     "Elektrik Mühendisliği": "rinin Elektrik-Elektronik Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği bölümleri mezunları 3. G",
+     "Elektronik Mühendisliği": "ik Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği bölümleri mezunları 3. Grup (1 Kişi) Mühendislik"
+    },
+    "k": {
+     "P12": [
+      75,
+      75
+     ],
+     "P13": [
+      75,
+      75
+     ],
+     "P14": [
+      75,
+      75
+     ],
+     "P15": [
+      75,
+      75
+     ],
+     "P16": [
+      75,
+      75
+     ],
+     "P17": [
+      75,
+      75
+     ],
+     "P18": [
+      75,
+      75
+     ],
+     "P19": [
+      75,
+      75
+     ],
+     "P20": [
+      75,
+      75
+     ],
+     "P21": [
+      75,
+      75
+     ],
+     "P22": [
+      75,
+      75
+     ],
+     "P23": [
+      75,
+      75
+     ],
+     "P24": [
+      75,
+      75
+     ],
+     "P25": [
+      75,
+      75
+     ],
+     "P26": [
+      75,
+      75
+     ],
+     "P27": [
+      75,
+      75
+     ],
+     "P28": [
+      75,
+      75
+     ],
+     "P29": [
+      75,
+      75
+     ],
+     "P30": [
+      75,
+      75
+     ],
+     "P31": [
+      75,
+      75
+     ],
+     "P32": [
+      75,
+      75
+     ],
+     "P33": [
+      75,
+      75
+     ],
+     "P34": [
+      75,
+      75
+     ],
+     "P35": [
+      75,
+      75
+     ],
+     "P36": [
+      75,
+      75
+     ],
+     "P37": [
+      75,
+      75
+     ],
+     "P39": [
+      75,
+      75
+     ],
+     "P40": [
+      75,
+      75
+     ],
+     "P41": [
+      75,
+      75
+     ],
+     "P42": [
+      75,
+      75
+     ],
+     "P3": [
+      75,
+      75
+     ]
+    },
+    "bk": [
+     "Yabancı Dil",
+     "Elektronik",
+     "İngilizce"
+    ],
+    "f": "eğişiklik adaylara önceden duyurulacaktır. 1. Grup (3 Kişi) Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri mezunları 2. Grup (1 Kişi) Mühendislik Fakültelerinin Elektrik-Elektronik M",
+    "y": [
+     35,
+     "doldurmamis",
+     1
+    ],
+    "kk": 1,
+    "sr": [
+     {
+      "k": "kadrosart",
+      "a": "Kadroya özel şart",
+      "t": "Bazı kadrolarda isteniyor: yabancı dil puanı",
+      "q": "Bu ilanda birden çok kadro olabilir. Bazılarında şunlar isteniyor: yabancı dil puanı. Resmî ilana bak: öğrenimine uyan kadronun şartlarını taşıyor musun?"
+     }
+    ]
+   }
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Tekirdağ Namık Kemal Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Tekirdağ Namık Kemal Üniversitesi Rektörlüğünden: İPTAL İLANI 25.12.2026 tarihli ve 33471 sayılı Resmi Gazetede yayımlanan Akademik Personel Alım İlanımızda yer alan ve aşağıdaki tabloda belirtilen kadro ilanları iptal edilmiştir. Duyurulur. Unvan Birim Bölüm Anabilim Dalı /Anasanat Dalı / Program K",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-6.pdf",
+   "kontrol_edildi": false,
+   "metin": "200a5366c468",
+   "sart": {
+    "v": 34,
+    "b": {
+     "Cerrahi": "çalışmalar yapmış olmak. Tıp Fakültesi Cerrahi Tıp Bilimleri Genel Cerrahi Doktor Öğretim Üyesi"
+    },
+    "bk": [
+     "Personel"
+    ]
+   }
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "Resmî Gazete",
+   "tur": "personel",
+   "kurum": "Tarım ve Orman Bakanlığı Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+   "baslik": "Personel alımı ilanı",
+   "ozet": "Tarım ve Orman Bakanlığı Doğa Koruma ve Milli Parklar Genel Müdürlüğünden: DOĞA KORUMA VE MİLLİ PARKLAR UZMAN YARDIMCILIĞI GİRİŞ SINAVI İLANI Doğa Koruma ve Milli Parklar Genel Müdürlüğü bünyesinde istihdam edilmek üzerek, 9 adet “Doğa Koruma ve Milli Parklar Uzman Yardımcısı” alınacaktır. Giriş Sın",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-5.pdf",
+   "kontrol_edildi": false,
+   "metin": "a558d7318dc6",
+   "sart": {
+    "v": 34,
+    "b": {
+     "İşletme": "4, iktisadi ve idari KPSSP19, bilimler, işletme KPSSP24, 2.Grup 6 70 120 24 ve iktisat KPSSP29, f",
+     "İktisat": "işletme KPSSP24, 2.Grup 6 70 120 24 ve iktisat KPSSP29, fakülteleri KPSSP34, mezunları KPSSP39 O",
+     "Genel Kültür": "Konuları ve Ağırlıkları 1. Ortak Alan; genel kültür ve genel yetenek (%10) ile Genel Müdürlüğün yapıs",
+     "Hukuk": "Hukuk fakültesi mezunları için; Medeni Hukuk (Genel Hükümler, Eşya Hukuku), Uluslararası Hukuk",
+     "Uluslararası İlişkiler": "ve iktisat fakülteleri mezunları için; Uluslararası İlişkiler Kuramları, Uluslararası Hukuk, Uluslararası Örgüt",
+     "Kamu Yönetimi": "lararası Örgütler, Avrupa Bütünleşmesi, Kamu Yönetimi, Anayasa Hukuku, İdare Hukuku, Mikro İktisat, Mak",
+     "Maliye": "u Gelirleri, Bütçe ve Kamu Finansmanı), Maliye Politikası ile ilgili sorular (%60) 4. Orman mühe",
+     "Orman Mühendisliği": "Politikası ile ilgili sorular (%60) 4. Orman mühendisliği bölümü mezunları için; Orman Botaniği, Orman Mühe"
+    },
+    "k": {
+     "P4": [
+      70,
+      70
+     ],
+     "P14": [
+      0,
+      0
+     ],
+     "P19": [
+      0,
+      0
+     ],
+     "P24": [
+      0,
+      0
+     ],
+     "P29": [
+      0,
+      0
+     ],
+     "P34": [
+      0,
+      0
+     ],
+     "P39": [
+      0,
+      0
+     ],
+     "P3": [
+      70,
+      70
+     ]
+    },
+    "bk": [
+     "İngilizce",
+     "Yabancı Dil",
+     "Elektronik",
+     "İdari Bilimler"
+    ],
+    "f": "u (Genel Hükümler, İdari Yargı) ile ilgili sorular (%60) 3. Siyasal bilgiler, iktisadi ve idari bilimler, işletme ve iktisat fakülteleri mezunları için; Uluslararası İlişkiler Kuramları, Uluslararası Hukuk, Ulusl",
+    "kk": 1,
+    "sr": [
+     {
+      "k": "kadrosart",
+      "a": "Kadroya özel şart",
+      "t": "Bazı kadrolarda isteniyor: yabancı dil puanı, doğum tarihi sınırı",
+      "q": "Bu ilanda birden çok kadro olabilir. Bazılarında şunlar isteniyor: yabancı dil puanı, doğum tarihi sınırı. Resmî ilana bak: öğrenimine uyan kadronun şartlarını taşıyor musun?"
+     }
+    ]
+   }
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "Resmî Gazete",
+   "tur": "personel",
+   "kurum": "Danıştay Başkanlığı",
+   "baslik": "Personel alımı ilanı",
+   "ozet": "Danıştay Başkanlığından: KADROLU PERSONEL ALIM İLANI Danıştay Başkanlığı’nda görev yapmak üzere; 657 sayılı Devlet Memurları Kanunu’nun 4/A maddesi ve 2575 sayılı Danıştay Kanunu’nun 12’nci maddesi uyarınca 2026 Kamu Personeli Seçme Sınavı (KPSS) (B) Grubu (KPSS-P94) puanı ve Kurumumuz tarafından ge",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-1.pdf",
+   "kontrol_edildi": false,
+   "metin": "b49b13209851",
+   "sart": {
+    "v": 34,
+    "b": {
+     "Yiyecek İçecek Hizmetleri": "u şartları; a) Ortaöğretim kurumlarının Yiyecek İçecek Hizmetleri alanının aşçılık, kasaplık dallarından mezun olma",
+     "Aşçılık": "ının Yiyecek İçecek Hizmetleri alanının aşçılık, kasaplık dallarından mezun olmak veya herhangi b",
+     "Sıhhi Tesisat": "sü kabul edilmeyecektir.) 3) Teknisyen (Sıhhi Tesisat) kadrosunda çalıştırılacaklar için başvuru şartla",
+     "Tesisat Teknolojisi ve İklimlendirme": "u şartları; a) Ortaöğretim Kurumlarının Tesisat Teknolojisi ve İklimlendirme Alanı ve Dallarından mezun olmak veya herhangi bi"
+    },
+    "g": {
+     "ortaogretim": "an mezun olmak veya herhangi bir ortaöğretim kurumundan mezun olup İŞKUR, Milli Eğitim Bakanlığı, Mesleki Yeterlilik Kuru"
+    },
+    "k": {
+     "P94": [
+      60,
+      70
+     ]
+    },
+    "l": "etli kadrosunda çalıştırılacaklar için başvuru şartları; a) Lise veya dengi okul mezunu olmak. b) Başvurunun son günü itibarıyla bir yükseköğretim",
+    "y": [
+     35,
+     "doldurmamis",
+     1
+    ],
+    "kk": 1,
+    "sr": [
+     {
+      "k": "kadrosart",
+      "a": "Kadroya özel şart",
+      "t": "Bazı kadrolarda isteniyor: iş deneyimi",
+      "q": "Bu ilanda birden çok kadro olabilir. Bazılarında şunlar isteniyor: iş deneyimi. Resmî ilana bak: öğrenimine uyan kadronun şartlarını taşıyor musun?"
+     }
+    ]
+   }
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Ankara Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Ankara Üniversitesi Rektörlüğünden: Aşağıda Anabilim Dalı itibariyle ünvanı belirtilen Üniversitemiz akademik birimlerinde açık bulunan kadrolara 2914 sayılı Yükseköğretim Personel Kanunu ve 2547 sayılı Yükseköğretim Kanununun ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliğinin ilgili maddeler",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-12.pdf",
+   "kontrol_edildi": false,
+   "metin": "94a389a9cb9f",
+   "sart": {
+    "v": 34,
+    "b": {
+     "Ebelik": "çalışmaları olmak. HEMŞİRELİK FAKÜLTESİ Ebelik AD Dr.Öğr.Üyesi 1 Hemşirelik lisans mezunu olmak.",
+     "Hemşirelik": "ELİK FAKÜLTESİ Ebelik AD Dr.Öğr.Üyesi 1 Hemşirelik lisans mezunu olmak. Sağlık yönetimi alanında dok",
+     "Sağlık Yönetimi": "Üyesi 1 Hemşirelik lisans mezunu olmak. Sağlık yönetimi alanında doktora yapmış olmak. Kadın sağlığı ve s",
+     "Leh Dili ve Edebiyatı": "İL VE TARİH- COĞRAFYA FAKÜLTESİ Öğr.Gör Leh Dili ve Edebiyatı (Polonya Dili ve Kültürü) veya Dilbilim . vie ala",
+     "Polonya Dili ve Kültürü": "AKÜLTESİ Öğr.Gör Leh Dili ve Edebiyatı (Polonya Dili ve Kültürü) veya Dilbilim . vie alanında doktora yapmış olma",
+     "Dilbilim": "debiyatı (Polonya Dili ve Kültürü) veya Dilbilim . vie alanında doktora yapmış olmak. Yükseköğreti",
+     "Sümeroloji": "sahip https//www.dtefa Üzere) olmak. N Sümeroloji Anabilim Dalı lisans mezunu olmak. Aynı alanda te",
+     "Ceza İnfaz ve Güvenlik Hizmetleri": "AYAŞ MESLEK YÜKSEKOKULU | | a, i N maa Ceza İnfaz ve Güvenlik Hizmetleri Pr. Oör.Gör. (Ders Ver. Üzere) 5 Muaf Muaf Hukuk",
+     "Hukuk": "Oör.Gör. (Ders Ver. Üzere) 5 Muaf Muaf Hukuk lisans mezunu olmak. Kamu Hukuku alanında doktora",
+     "Siyaset Bilimi ve Kamu Yönetimi": "r.Gör. (Ders Ver. Üzere) I a) Muaf Muaf Siyaset Bilimi ve Kamu Yönetimi alanında tezli yüksek lisans ve doktora yapmış ol",
+     "Coğrafi Bilgi Sistemleri": "ş olmak. hütps-//ayasmyo.ankara.cdu.tr/ Coğrafi Bilgi Sistemleri Pr. Öğr.Gör. (Ders Ver. Üzere) 5 Muaf Muaf Mimarl",
+     "Mimarlık": "Öğr.Gör. (Ders Ver. Üzere) 5 Muaf Muaf Mimarlık alanında doktora yapmış olmak. Yükseköğretim kuru",
+     "Fizik": "OKULU Biyomedikal Cihaz Na 5 70SAY Muaf Fizik lisans mezunu olmak. Yüksek Enerji ve Plazma Fizi",
+     "İngiliz Dili ve Edebiyatı": "a tezli yüksek lisans yapmış olmak. tef İngiliz Dili ve Edebiyatı, Amerikan Kültürü ve Edebiyatı, İngilizce Öğretme",
+     "Amerikan Kültürü ve Edebiyatı": "ş olmak. tef İngiliz Dili ve Edebiyatı, Amerikan Kültürü ve Edebiyatı, İngilizce Öğretmenliği, o İngiliz Dili Eğitimi,",
+     "İngilizce Öğretmenliği": "ebiyatı, Amerikan Kültürü ve Edebiyatı, İngilizce Öğretmenliği, o İngiliz Dili Eğitimi, İngilizce Mütercim Öğr.G",
+     "Eğitim Bilimleri": "jik formasyon sahibi olmak. öneki RR KR Eğitim Bilimleri veya Sosyal Bilimler alanında lisans mezunu olmak",
+     "Sosyal Bilimler": "lmak. öneki RR KR Eğitim Bilimleri veya Sosyal Bilimler alanında lisans mezunu olmak. Bu alanların birind",
+     "İletişim ve Tasarım": "n bu puan muadili bir puan almış olmak. İletişim ve Tasarım Bölümü lisans mezunu olmak. Halkla İlişkiler Kuru",
+     "Halkla İlişkiler": "ve Tasarım Bölümü lisans mezunu olmak. Halkla İlişkiler Kurumsal İletişim Öğr.Gör. ve Tanıtım alanında te",
+     "Biyomedikal Cihaz Teknolojisi": "— —— i 1 | fi Kana ya 3 | e il İ il PAN Biyomedikal Cihaz Teknolojisi Pr. Öğr.Gör. (Ders Ver. Üzere) li! 5 70/SAY Muaf",
+     "İngilizce Mütercim ve Tercümanlık": "e Öğretmenliği, | İngiliz Dili Eğitimi, İngilizce Mütercim ve Tercümanlık veya İngiliz Dilbilimi programlarının birinden li",
+     "Protohistorya ve Önasya Arkeolojisi": "KLAMASI DİL VE TARİH-COĞRAFYA FAKÜLTESİ Protohistorya ve Önasya Arkeolojisi AD Profesör 1 Arkeoloji alanında doçent ünvanı al",
+     "Arkeoloji": "rya ve Önasya Arkeolojisi AD Profesör 1 Arkeoloji alanında doçent ünvanı almış olmak. Anadolu Tunç",
+     "Coğrafya": "afyası AD Profesör 1 Beşeri ve İktisadi Coğrafya alanında doçent ünvanı almış olmak. Arazi kullanı",
+     "Bilgi Teknolojileri": "almış olmak. Arazi kullanımı ve coğrafi bilgi teknolojileri üzerine çalışmaları olmak. Sinoloji AD Doçent 1 S",
+     "Sinoloji": "eknolojileri üzerine çalışmaları olmak. Sinoloji AD Doçent 1 Sinoloji alanında doktora yapmış ve a",
+     "Urdu Dili ve Edebiyatı": "ihi Metinler üzerine çalışmaları olmak. Urdu Dili ve Edebiyatı AD Profesör 1 Dünya Dilleri ve Edebiyatları alanı",
+     "Sosyoloji": "i üzerine çalışmaları olmak. Uygulamalı Sosyoloji AD Dr.Öğr.Üyesi 1 Sosyoloji alanında doktora yapm",
+     "İktisat": "ünvanı almış olmak, kent sosyolojisi ve iktisat sosyolojisi alanlarında çalışmaları olmak. DİŞ HE",
+     "Diş Hekimliği": "enmesi üzerine çalışmaları olmak. Çocuk Diş Hekimliği AD Profesörti) 1 Çocuk Diş Hekimliği alanında doç",
+     "Eczacılık": "alışmaları olmak. ECZACILIK FAKÜLTESİ İ Eczacılık İşletmeciliği AD Dr.Öğr.Üyesi 1 Eczacılık İşletme",
+     "Kimya": "tim üzerine çalışmaları olmak. Analitik Kimya AD Profesör 1 Eczacılıkta Analitik Kimya alanında",
+     "Bilgisayar ve Öğretim Teknolojileri Eğitimi": "imi AD Profesör 1 Eğitim Bilimleri veya Bilgisayar ve Öğretim Teknolojileri Eğitimi alanında doçent ünvanı almış olmak. Yetişkinlerin",
+     "Rehberlik ve Psikolojik Danışmanlık": "ayıcı eğitim üzerine çalışmaları olmak. Rehberlik ve Psikolojik Danışmanlık AD Profesör 1 Rehberlik ve Psikolojik Danışmanlık",
+     "Bilgisayar Bilimleri": "iz süreçleri üzerine çalışmaları olmak. Bilgisayar Bilimleri AD Dr.Öğr.Üyesi 1 Kuantum bilgisayarlara yönelik",
+     "Resim": "arı olmak. GÜZEL SANATLAR FAKÜLTESİ a a Resim AD Profesör 1 Plastik Sanatlar alanında doçent ün",
+     "Plastik Sanatlar": "ATLAR FAKÜLTESİ a a Resim AD Profesör 1 Plastik Sanatlar alanında doçent ünvanı almış olmak. Baskıresim ve",
+     "Sahne Sanatları": "Eğitimi alanında doktora yapmış olmak. Sahne Sanatları alanında doçent ünvanı almış olmak. Eğitimde yara",
+     "Drama": "t ünvanı almış olmak. Eğitimde yaratıcı drama üzerine uygulamalı ve bilimsel çalışmaları olmak.",
+     "Türk Din Musikisi": "ve Yahudilik üzerine çalışmaları olmak. Türk Din Musikisi AD Dr.Öğr.Üyesi 1 İlahiyat Fakültesi mezunu olmak",
+     "Musiki": "doktora yapmış olmak. Cami musikisi ve musikiye ilişkin arşiv kaynakları üzerine çalışmaları ol",
+     "Sanat Tarihi": "nlı dönemine ilişkin süreli yayınlar ve sanat tarihi terminolojisi üzerine çalışmaları olmak. İLETİŞİM",
+     "Basın-Yayın": "ları olmak. İLETİŞİM FAKÜLTESİ a, 22... Basın Yayın Tekniği AD Dr.Öğr.Üyesi 1 Gazetecilik alanında yü",
+     "Gazetecilik": ". Basın Yayın Tekniği AD Dr.Öğr.Üyesi 1 Gazetecilik alanında yüksek lisans ve doktora yapmış olmak. S",
+     "Yeni Medya": "a doçent ünvanı almış olmak. Uygulamalı yeni medya dersleri vermiş olmak. Halkla ilişkiler ve yeni m",
+     "Yeni Medya ve İletişim": "e yeni medya üzerine çalışmaları olmak. Yeni Medya ve İletişim AD Dr.Öğr.Üyesi 1 Radyo, Televizyon ve Sinema ala",
+     "Sinema": "AD Dr.Öğr.Üyesi 1 Radyo, Televizyon ve Sinema alanında yüksek lisans ve doktora yapmış olmak. D",
+     "Elektrik-Elektronik": "şmaları olmak. Elektronik AD Doçent!) 1 Elektrik-Elektronik ve Haberleşme Mühendisliği alanında doçent ünvanı",
+     "Haberleşme Mühendisliği": "ik AD Doçent!) 1 Elektrik-Elektronik ve Haberleşme Mühendisliği alanında doçent ünvanı almış olmak. Mikrodalga an",
+     "Fizik Mühendisliği": "veri füzyonu üzerine çalışmaları olmak. Fizik Mühendisliği AD Doçent) 1 Yoğun Madde Fiziği alanında doçent ü",
+     "Gıda Mühendisliği": "incelenmesi üzerine çalışmaları olmak. Gıda Mühendisliği AD Dr.Öğr.Üyesi 1 Gıda Mühendisliği lisans mezunu",
+     "Biyoteknoloji": "Gıda Mühendisliği lisans mezunu olmak. Biyoteknoloji alanında doktora yapmış olmak. Gıda kaynaklı pato",
+     "Jeoloji Mühendisliği": "n yöntemleri üzerine çalışmaları olmak. Jeoloji Mühendisliği AD Profesör' 1 Yerbilimleri ve Mühendisliği alanı",
+     "Yapay Zeka ve Veri Mühendisliği": "modellemesi üzerine çalışmaları olmak. Yapay Zeka ve Veri Mühendisliği AD Doçent 1 Bilgisayar Bilimleri ve Mühendisliği",
+     "Biyomedikal Mühendisliği": "uygulamaları üzerine çalışmaları olmak. Biyomedikal Mühendisliği AD Doçent 1 Makine Mühendisliği alanında doçent ü",
+     "Makine Mühendisliği": "k. Biyomedikal Mühendisliği AD Doçent 1 Makine Mühendisliği alanında doçent ünvanı almış olmak. Duyu-motor ko",
+     "Sosyal Hizmet": "lmak. SAĞLIK BİLİMLERİ FAKÜLTESİ m 222) Sosyal Hizmet AD Profesör 1 Sosyal Hizmet alanında doçent ünvan",
+     "Yönetim ve Organizasyon": "yal politika üzerine çalışmaları olmak. Yönetim ve Organizasyon AD Doçent 1 İşletme alanında doktora yapmış olmak",
+     "İşletme": "ak. Yönetim ve Organizasyon AD Doçent 1 İşletme alanında doktora yapmış olmak. Yönetim ve Organiz",
+     "Yerel Yönetimler": "el Yönetim Politikaları AD Profesör') 1 Yerel Yönetimler, Kent ve Çevre Politikaları alanında doçent ünvan",
+     "Kamu Yönetimi": "Yönetim Bilimleri AD Dr.Öğr.Üyesiti) 1 Kamu Yönetimi alanında doktora yapmış olmak. Araştırma projeler",
+     "Cerrahi": "cerrahisi uzmanı olmak. Minimal invaziv cerrahi üzerine çalışmaları olmak. Genel Cerrahi AD Profe"
+    },
+    "k": {
+     "P9": [
+      0,
+      0
+     ]
+    },
+    "bk": [
+     "Fotoğraf",
+     "Sanat",
+     "Eğitim",
+     "Elektronik",
+     "Personel",
+     "Dokuma",
+     "İletişim",
+     "Enerji",
+     "İngilizce",
+     "Yabancı Dil",
+     "Yönetim",
+     "Malzeme",
+     "Bilgisayar",
+     "Motor",
+     "Sosyal Politika",
+     "Sosyal",
+     "Çevre",
+     "Yönetim Bilimleri"
+    ],
+    "f": "ette ruh sağlığı ve kadın refahı üzerine çalışmaları olmak. SİYASAL BİLGİLER FAKÜLTESİ a, 2... Yönetim ve Çalışma Sosyolojisi AD Profesör') 1 Sosyoloji alanında dok",
+    "l": "k. HEMŞİRELİK FAKÜLTESİ Ebelik AD Dr.Öğr.Üyesi 1 Hemşirelik lisans mezunu olmak. Sağlık yönetimi alanında doktora yapmış olmak. Kadın",
+    "y": [
+     35,
+     "doldurmamis",
+     0
+    ],
+    "o": [
+     "deneyim",
+     "dil"
+    ],
+    "kv": 1
+   }
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Anadolu Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Anadolu Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen boş kadrolarına; 657 sayılı Kanunun 48. maddesi, 2547 sayılı Kanun ile Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ve Üniversitemiz Öğretim Üyeliği Kadrolarına Yükseltme ve Atama Ölçütlerinin ilg",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-7.pdf",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Amasya Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Amasya Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 657 Sayılı Kanun'un 48. maddesi, 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliğine ve “Amasya Üniversitesi Öğretim Üyeliğine Yüksel",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-8.pdf",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Afyon Kocatepe Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Afyon Kocatepe Üniversitesi Rektörlüğünden: ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimine Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik ve Vakıf Üniversitel",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-10.pdf",
+   "kontrol_edildi": false
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Adıyaman Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Adıyaman Üniversitesi Rektörlüğünden: Üniversitemize, 2547 Sayılı Kanun, “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği” ve “Üniversitemiz Senatosu'nun 19.02.2025 tarih ve 2025/03-01 sayılı kararı ile kabul edilen ve Yükseköğretim Kurulu Başkanlığı Genel Kurulu'nun 30.04.2025 tarihli toplantıs",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-11.pdf",
+   "kontrol_edildi": false
+  },
   {
    "tarih": "2026-12-30",
    "kaynak": "kamuilan (SBB)",
