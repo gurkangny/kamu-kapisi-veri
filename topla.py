@@ -1,6 +1,6 @@
 """Kamu Kapısı: resmî sitelerden yeni personel ilanlarını toplar ve duyurular.json dosyasını yazar.
 Şartları yorumlamaz; her kayıt 'kontrol_edildi: false' olarak eklenir."""
-import concurrent.futures, datetime, hashlib, html, json, os, re, subprocess, sys, tempfile, time, urllib.request, urllib.error
+import concurrent.futures, datetime, hashlib, html, json, os, re, subprocess, sys, tempfile, threading, time, urllib.request, urllib.error
 import sart
 import resim
 import osym as _osym
@@ -14,11 +14,14 @@ BASLA = time.time()
 hatalar = []
 ONBELLEK = os.path.join(tempfile.gettempdir(), 'rgonbellek')
 
+KAPI = threading.Semaphore(2)   # siteyi yormamak icin ayni anda en cok iki indirme
 def al(u):
-    for d in (1, 2):
+    with KAPI: return _al(u)
+def _al(u):
+    for d in (1, 2, 3):
         try:
             t = time.time()
-            veri = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=20).read()
+            veri = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60).read()
             print('ok %.1fs %s' % (time.time() - t, u), flush=True)
             return veri
         except urllib.error.HTTPError as e:
@@ -28,7 +31,7 @@ def al(u):
         except Exception as e:
             son = e
         print('hata %.1fs %s %s' % (time.time() - t, u, str(son)[:80]), flush=True)
-        time.sleep(2)
+        time.sleep(4 * d)
     hatalar.append('%s: %s' % (u, str(son)[:120]))
     return None
 
@@ -41,8 +44,9 @@ AKADEMIK = re.compile(r'öğretim (üyesi|elemanı|görevlisi)|araştırma göre
 def tur_bul(metin):
     m = kucuk(metin)
     if 'başvur' not in m: return None
-    if AKADEMIK.search(m[:3000]): return 'akademik'
+    if AKADEMIK.search(m[:3000]) and not re.search(r'sözleşmeli personel al[ıi]m', m[:600]): return 'akademik'
     if ALIM.search(m): return 'personel'
+    if AKADEMIK.search(m) and 'üniversite' in m[:400]: return 'akademik'
     return None
 
 _metin = {}
@@ -123,10 +127,11 @@ def resmi_gazete(islenen):
             metin = ' '.join(ham.split()); islenen[u] = g
             tur = tur_bul(metin)
             print('rg', g, len(metin), tur, kurum, flush=True)
-            if not tur: continue
+            if not tur and 'niversite' not in kurum: continue
             k = hashlib.sha1(u.encode()).hexdigest()[:12]
             open('rgmetin/%s.txt' % k, 'w', encoding='utf8').write(ham)
-            dizin = [x for x in dizin if x['u'] != u] + [{'t': g, 'k': kurum, 'u': u, 'm': k, 'r': tur}]
+            dizin = [x for x in dizin if x['u'] != u] + [{'t': g, 'k': kurum, 'u': u, 'm': k, 'r': tur or ''}]
+            if not tur: continue
             yeni.append({'tarih': g, 'kaynak': 'Resmî Gazete', 'tur': tur, 'kurum': kurum,
                          'baslik': 'Akademik personel ilanı' if tur == 'akademik' else 'Personel alımı ilanı',
                          'ozet': metin[:300], 'url': u, 'metin': metin_yaz(u, ham), 'kontrol_edildi': False})
@@ -167,6 +172,8 @@ def main():
     eksik_metinler(tum)
     gizli = eski.get('gizli', [])
     sart.esle(tum, gizli)
+    sart.cift_sil(tum, gizli)
+    sart.rg_bagla(tum)
     sart.isle(tum)
     sart.rg_tekrar(tum)
     metin_temizle(tum)
@@ -182,6 +189,8 @@ if __name__ == '__main__':
     if '--sart' in sys.argv:   # yalnızca yüklenen metinlerden şart çıkar
         d = oku('duyurular.json', {'duyurular': []})
         sart.esle(d['duyurular'], d.setdefault('gizli', []))
+        sart.cift_sil(d['duyurular'], d['gizli'])
+        sart.rg_bagla(d['duyurular'])
         sart.isle(d['duyurular'])
         sart.rg_tekrar(d['duyurular'])
         d['osym'] = _osym.ozet()

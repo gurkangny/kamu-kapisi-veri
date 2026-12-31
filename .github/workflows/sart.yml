@@ -18,7 +18,7 @@ jobs:
           for i in 1 2 3; do
             git fetch -q origin main && git reset -q --hard origin/main
             python3 topla.py --sart
-            git add duyurular.json
+            git add -A duyurular.json metinler
             git diff --cached --quiet && exit 0
             git commit -qm "sartlar cikarildi"
             git push -q origin HEAD:main && exit 0
