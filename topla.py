@@ -38,7 +38,7 @@ def _al(u):
 def duz(x): return ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', x)).split())
 def kucuk(x): return x.replace('İ', 'i').replace('I', 'ı').lower()
 
-ALIM = re.compile(r'sözleşmeli (\w+ ){0,3}(personel|bilişim|uzman)|personel al[ıi]|personel[^.]{0,40}al[ıi]nacakt[ıi]r|memur al[ıi]|memur[^.]{0,40}al[ıi]nacakt[ıi]r|sürekli işçi|uzman yardımcı|müfettiş yardımcı|denetçi yardımcı|kontrolör yardımcı|aday memur')
+ALIM = re.compile(r'sözleşmeli (\w+ ){0,3}(personel|bilişim|uzman)|personel al[ıi]|personel[^.]{0,40}al[ıi]nacakt[ıi]r|memur al[ıi]|memur[^.]{0,40}al[ıi]nacakt[ıi]r|sürekli işçi|uzman yardımcı|müfettiş yardımcı|denetçi yardımcı|kontrolör yardımcı|stajyer kontrolör|personel istihdam edilmek üzere|aday memur')
 AKADEMIK = re.compile(r'öğretim (üyesi|elemanı|görevlisi)|araştırma görevlisi')
 
 def tur_bul(metin):

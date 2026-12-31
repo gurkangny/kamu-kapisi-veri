@@ -520,9 +520,13 @@ def rg_bagla(duyurular):
         if x['m'] not in ham:
             y = 'rgmetin/%s.txt' % x['m']; ham[x['m']] = open(y, encoding='utf8').read() if os.path.exists(y) else ''
         return ham[x['m']]
+    dz = {}
+    def duz(x):
+        if x['m'] not in dz: dz[x['m']] = re.sub(r'\W', '', nor(rg(x)))
+        return dz[x['m']]
     al, kalan = [], []
     for d in duyurular:
-        if d['kaynak'] == 'ÖSYM' or d.get('rgk') or not d.get('bit') or d['kaynak'] == 'Resmî Gazete' and not (d.get('sart') or {}).get('bos'): continue
+        if d['kaynak'] == 'ÖSYM' or not d.get('bit'): continue
         t = _oku(d); bos = not t or resim.az_yazi(t)
         if not bos and d['tur'] == 'personel' and not baslik_uyuyor(d, t):
             U = [x for x in D if _ayni_kurum(x['k'], d['kurum']) and abs((gun(x['t']) - gun(d['tarih'])).days) <= 10 and len(rg(x)) > 1500 and baslik_uyuyor(d, rg(x))]
@@ -536,9 +540,9 @@ def rg_bagla(duyurular):
         if not bos:
             k = lambda m: {m[i:i + 40] for i in range(0, max(1, len(m) - 40), 40)}
             z = re.sub(r'\W', '', nor(t)); p = k(z[300:4000])
-            for x in A:
-                r = re.sub(r'\W', '', nor(rg(x)))
-                if p and sum(q in r for q in p) > len(p) * .4 and 'ilan.gov.tr' not in d['url']: d['url'] = x['u']; d['rgk'] = 1; break
+            O = sorted(((sum(q in duz(x) for q in p) / max(1, len(p)), x['u']) for x in A), reverse=True)
+            su = next((o for o, u in O if u == d['url']), 0)   # eldeki baglanti da ayni derecede uyuyorsa degistirme
+            if O[0][0] > max(.4, su + .1) and 'ilan.gov.tr/ilan/' not in d['url']: d['url'] = O[0][1]; d['rgk'] = 1
             continue
         i = _isaret(t)
         B = [x for x in A if i & _isaret(rg(x))] or ([x for x in A if x['t'] == d['tarih']] if not i else []) or A
