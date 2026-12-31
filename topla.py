@@ -127,7 +127,6 @@ def resmi_gazete(islenen):
             metin = ' '.join(ham.split()); islenen[u] = g
             tur = tur_bul(metin)
             print('rg', g, len(metin), tur, kurum, flush=True)
-            if not tur and 'niversite' not in kurum: continue
             k = hashlib.sha1(u.encode()).hexdigest()[:12]
             open('rgmetin/%s.txt' % k, 'w', encoding='utf8').write(ham)
             dizin = [x for x in dizin if x['u'] != u] + [{'t': g, 'k': kurum, 'u': u, 'm': k, 'r': tur or ''}]
