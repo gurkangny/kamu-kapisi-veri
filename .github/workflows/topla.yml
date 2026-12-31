@@ -2,6 +2,7 @@ name: ilan-topla
 on:
   schedule:
     - cron: "17 5 * * *"
+    - cron: "47 9 * * *"
     - cron: "17 14 * * *"
   workflow_dispatch:
   push:
@@ -13,7 +14,7 @@ concurrency: topla
 jobs:
   topla:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-tur && pip install -q --break-system-packages opencv-python-headless numpy pdfplumber
@@ -25,7 +26,7 @@ jobs:
             git fetch -q origin main && git reset -q --hard origin/main
             python3 -u topla.py
             python3 -u osym.py || echo "::warning::osym kilavuzu okunamadi"
-            git add -A duyurular.json islenen.json metinler osym.json
+            git add -A duyurular.json islenen.json metinler osym.json resmigazete.json rgmetin
             git diff --cached --quiet && exit 0
             git commit -qm "ilanlar guncellendi"
             git push -q origin HEAD:main && exit 0

@@ -5,7 +5,7 @@ def _yazi(img, psm):
     import cv2
     img = cv2.copyMakeBorder(img, 12, 12, 12, 12, cv2.BORDER_CONSTANT, value=255)
     ok, b = cv2.imencode('.png', img)
-    r = subprocess.run(['tesseract', '-', '-', '-l', 'tur', '--psm', str(psm), '--dpi', '300'], input=b.tobytes(), capture_output=True, timeout=120)
+    r = subprocess.run(['tesseract', '-', '-', '-l', 'tur', '--psm', str(psm), '--dpi', '300'], input=b.tobytes(), capture_output=True, timeout=120, env=dict(os.environ, OMP_THREAD_LIMIT='1'))
     return r.stdout.decode('utf8', 'replace').replace('\x0c', '').strip()
 
 def _tablolar(g):
@@ -54,4 +54,9 @@ def oku(veri, en_cok=12):
                 once = y
     return re.sub(r'\n{3,}', '\n\n', '\n'.join(cik))
 
-def az_yazi(metin): return len(re.sub(r'\s', '', metin)) < 700
+def bozuk(metin):
+    """Harfleri yanlış kodlanmış belge: uzun görünür ama içinde Türkçe sözcük yoktur."""
+    n = len(re.sub(r'\s', '', metin))
+    return n >= 700 and len(re.findall(r'(?i)\b(?:ve|ile|olarak|olmak|için|başvuru|ilan|üniversite\w*|en az)\b', metin)) < n / 1500 + 3
+
+def az_yazi(metin): return len(re.sub(r'\s', '', metin)) < 700 or bozuk(metin)
