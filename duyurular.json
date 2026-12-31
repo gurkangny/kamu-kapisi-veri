@@ -1,27 +1,6 @@
 {
- "guncelleme": "2026-12-31T10:59Z",
- "hatalar": [
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-5.pdf: <urlopen error timed out>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-11.pdf: <urlopen error timed out>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-15.pdf: <urlopen error timed out>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-16.pdf: <urlopen error timed out>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-23.pdf: <urlopen error timed out>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-28.pdf: <urlopen error timed out>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-30.pdf: <urlopen error timed out>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-33.pdf: <urlopen error timed out>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-36.pdf: <urlopen error timed out>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-37.pdf: <urlopen error timed out>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-38.pdf: <urlopen error timed out>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-41.pdf: <urlopen error timed out>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-43.pdf: <urlopen error timed out>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-45.pdf: <urlopen error timed out>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-48.pdf: <urlopen error timed out>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-50.pdf: <urlopen error timed out>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-55.pdf: <urlopen error timed out>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-56.pdf: <urlopen error timed out>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-57.pdf: <urlopen error timed out>",
-  "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-58.pdf: <urlopen error timed out>"
- ],
+ "guncelleme": "2026-12-31T11:20Z",
+ "hatalar": [],
  "gizli": [
   "2307838",
   "2307880",
@@ -82,7 +61,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-53.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ijlaZPcwUN%2bY8jcHcUY2ybICTMhPaRa8xjSH37%2flB8%2fEF6kzMpnKahchmv5MmkJr0TZ9uK8JHtOsh27oB2gNsrJQYtfj3OGBTrqCuzvgz5XZ1979NhgjHLqtScSya13%2f",
    "kontrol_edildi": false,
    "metin": "81c6c197f266",
@@ -109,7 +88,8 @@
      "deneyim",
      "dil"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -331,7 +311,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-50.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Wi5klkGfn9LxyTIVtBMXh5Br1Y0OFlZADoutdnBaIoHF3RmlOHGYzW6jJsgZ8rIYCQ3WOuiGJif538InaVqE%2fvge2fC4%2fWqZ4VHT%2fN44nPqvu00YvTM2e6kyLWJ9lOmZ",
    "kontrol_edildi": false,
    "metin": "2ab07c7a9821",
@@ -345,7 +325,8 @@
      "Fotoğraf",
      "Personel"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -426,7 +407,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-50.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=rRtlAAehfgDNeUkdK0%2bLHim2aprejHEIf6bY4n1dfcdKqHFfwbBEuzBlR4Ak%2fV5I1uga2%2b871pBx4NUEZktDq7H12FqeirT9dJlXrxw3RsRp3xcvdjGomUN1OGf7NcHp",
    "kontrol_edildi": false,
    "metin": "e4eab7b4b0c3",
@@ -450,7 +431,8 @@
      "doldurmamis",
      0
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -657,7 +639,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-57.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=7xhj%2f9CFXSIQtZifUbw4%2fzpIc7bdyjWJbkqkVgr7h%2bo2z2FAzUGY0q12bFBikHS6%2beFYQEfH0N%2fOczxKgU33FWZ5%2bbOuWrVJyB4DqiNYz0FLaGMq712yrgj8IrPD7X6X",
    "kontrol_edildi": false,
    "metin": "349b754ea2ba",
@@ -690,7 +672,8 @@
      "deneyim",
      "dil"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -702,7 +685,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-57.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=JjaVa%2bVmAk%2bkbss5LOEBuJGrEr1hhjhnHhYFLDmMXJQqA1a1AD9U9IWV08W33q7rFcavYfBJqShzIVCtuLpzywoGKg7Dmus%2bw2gKd%2b%2bO0ZTb1%2fzonK%2bg8mEvFrsJWMl%2f",
    "kontrol_edildi": false,
    "metin": "ad5294742d27",
@@ -729,7 +712,8 @@
     "o": [
      "dil"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -896,7 +880,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-15",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-56.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=6hSVyOB9G4vmrwP9422%2bk7%2f%2bg70jq3%2fiJeOIpOmHlHv5Rz5cWPU5zvxhaFsSOuo3lIQdCUUnZvbAVtz%2bEtSjszMk2w7VuB0Bclqe4APknDWKxdeoyOKOvhuUh%2fp1J1bd",
    "kontrol_edildi": false,
    "metin": "8dfcac40ea0b",
@@ -931,7 +915,8 @@
      "doldurmamis",
      1
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -943,7 +928,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-15",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-56.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=0t31O%2bH%2f2M4vVrZJ4Zu0MXz0ccn5ZZqAvcpjoK1%2bNgK0St3h00iA9PgCAUEH3bQ206cWzYagIanUPg2TwtPv%2bHf1ihYI46KkQDASPqemvGxZEpPl2CT09I%2bc6SlJKVm0",
    "kontrol_edildi": false,
    "metin": "b5a9ababb3c2",
@@ -1026,6 +1011,66 @@
      "Malzeme",
      "Maden",
      "Sanat"
+    ]
+   },
+   "rgk": 1
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "İstanbul Medeniyet Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "İstanbul Medeniyet Üniversitesi Rektörlüğünden: Üniversitemiz akademik birimlerine 2547 Sayılı Yükseköğretim Kanunu ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliğinin ilgili hükümleri ile İstanbul Medeniyet Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesi ve Öğretim Üyesi Dışınd",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-55.pdf",
+   "metin": "26d8d7945d59",
+   "kontrol_edildi": false,
+   "sart": {
+    "v": 37,
+    "b": {
+     "Psikoloji": "übe sahibi olmak. 2. Edebiyat Fakültesi Psikoloji Gelişim Psikolojisi Doçent 3 1 Doçentlik unvanını",
+     "Hukuk": "r yapmış olmak. 3. Hukuk Fakültesi Özel Hukuk Medeni Hukuk Doçent 3 1 Hukuk Fakültesi Mezunu Ol",
+     "Radyoloji": ". 4. Tıp Fakültesi Dahili Tıp Bilimleri Radyoloji Doçent 1 1 Radyoloji uzmanı ve doçent unvanına sa",
+     "Makine Mühendisliği": "Mühendislik ve Doğa Bilimleri Fakültesi Makine Mühendisliği Makine Mühendisliği Doktor Öğretim Üyesi 1 1 Maki",
+     "İngilizce Öğretmenliği": "er Yabancı Diller Öğretim Görevlisi 6 1 İngilizce Öğretmenliği, İngiliz Dili Eğitimi, İngiliz Dili ve Edebiyatı,",
+     "İngiliz Dili ve Edebiyatı": "zce Öğretmenliği, İngiliz Dili Eğitimi, İngiliz Dili ve Edebiyatı, İngilizce Mütercim ve Tercümanlık, Amerikan Kült",
+     "İngilizce Mütercim ve Tercümanlık": "ili Eğitimi, İngiliz Dili ve Edebiyatı, İngilizce Mütercim ve Tercümanlık, Amerikan Kültürü ve Edebiyatı, İngiliz Dil Bilim",
+     "Amerikan Kültürü ve Edebiyatı": "atı, İngilizce Mütercim ve Tercümanlık, Amerikan Kültürü ve Edebiyatı, İngiliz Dil Bilimi veya İngilizce Dilbilim bölüm",
+     "İngiliz Dil Bilimi": "ümanlık, Amerikan Kültürü ve Edebiyatı, İngiliz Dil Bilimi veya İngilizce Dilbilim bölümlerinin birinden lis",
+     "İngilizce": "ü ve Edebiyatı, İngiliz Dil Bilimi veya İngilizce Dilbilim bölümlerinin birinden lisans ve tezli yü",
+     "Dilbilim": "yatı, İngiliz Dil Bilimi veya İngilizce Dilbilim bölümlerinin birinden lisans ve tezli yüksek lisa",
+     "Resim": "lir. 31.12.2026 “PERŞEMBE” NAMIK 13548 “RESIM” “ÇEŞİTLİ ILANLAR” 2 SIRA FAKÜLTE ENSTİTÜ BÖLÜM A",
+     "Türk Dili ve Edebiyatı": "DA ARANAN NİTELİKLER Edebiyat Fakültesi Türk Dili ve Edebiyatı Eski Türk Dili Profesör I li Doçentlik unvanını T",
+     "Türk Dili": "t Fakültesi Türk Dili ve Edebiyatı Eski Türk Dili Profesör I li Doçentlik unvanını Türk Dili alanın",
+     "Eğitim Bilimleri": "ış olmak. 2. Eğitim Bilimleri Fakültesi Eğitim Bilimleri Rehberlik ve Psikolojik Danışmanlık Profesör ! Do",
+     "Rehberlik ve Psikolojik Danışmanlık": "im Bilimleri Fakültesi Eğitim Bilimleri Rehberlik ve Psikolojik Danışmanlık Profesör ! Doçentlik unvanını Rehberlik ve Psikol",
+     "Maliye": "ış olmak. 8. Siyasal Bilgiler Fakültesi Maliye Mali İktisat Doçent 1 Doçentlik unvanını Maliye b",
+     "Mali İktisat": "k. 8. Siyasal Bilgiler Fakültesi Maliye Mali İktisat Doçent 1 Doçentlik unvanını Maliye bilim alanında",
+     "Biyokimya": "k, 6. Tıp Fakültesi Temel Tıp Bilimleri Biyokimya Doçent 1 I Tıp Fakültesi mezunu olmak. Tıbbi Biyo",
+     "Genel Türk Tarihi": "ları olmak. 7. Edebiyat Fakültesi Tarih Genel Türk Tarihi Doktor Öğretim Üyesi 5 I İnterdisipliner esasta T",
+     "Uluslararası Çalışmalar": "üncesi ve entelektüel tarih alanlarında uluslararası çalışmalar yapmış olmak. Uluslararası araştırma ve ders verm",
+     "Tarih": "el Türk Tarihi Doktor Öğretim Üyesi 5 1 Tarih Bölümü lisans, yükseklisans ve doktora mezunu olm",
+     "Özel Eğitim": "ip olmak, 9. Eğitim Bilimleri Fakültesi Özel Eğitim Zihin Engelliler Eğitimi Doktor Öğretim Üyesi 3 1",
+     "Felsefe": "si alanlarında çalışmalar yapmış olmak. Felsefe ve Din Bilimleri Din Sosyolojisi Doktor Öğretim Ü",
+     "Din Bilimleri": "nda çalışmalar yapmış olmak. Felsefe ve Din Bilimleri Din Sosyolojisi Doktor Öğretim Üyesi Sosyoloji li",
+     "Sosyoloji": "ri Din Sosyolojisi Doktor Öğretim Üyesi Sosyoloji lisans mezunu olmak. Zaman sosyolojisi, din/kimli",
+     "Siyaset Bilimi ve Kamu Yönetimi": "ş olmak. ız. Siyasal Bilgiler Fakültesi Siyaset Bilimi ve Kamu Yönetimi Siyaset ve Sosyal Bilimler Doktor Öğretim Üyesi 5",
+     "Sosyal Bilimler": "aset Bilimi ve Kamu Yönetimi Siyaset ve Sosyal Bilimler Doktor Öğretim Üyesi 5 Siyaset Bilimi ve Kamu Yön"
+    },
+    "bk": [
+     "Fotoğraf",
+     "Sosyal",
+     "Enerji",
+     "İngilizce",
+     "Makine",
+     "Tarih",
+     "Matematik"
+    ],
+    "f": "ve solunum acilleri konularında çalışmalar yapmış olmak. 8. Siyasal Bilgiler Fakültesi Maliye Mali İktisat Doçent 1 Doçentlik unvanını Maliye bilim alanında almış o",
+    "l": "lizce Dilbilim bölümlerinin birinden lisans ve tezli yüksek lisans mezunu olup lisans eğitimini tamamladıktan sonra belgelendirmek ka",
+    "o": [
+     "deneyim",
+     "dil"
     ]
    }
   },
@@ -1185,6 +1230,31 @@
     "l": "ent 1 1 Fakültesi Tedavisi almış olmak. Eczacılık fakültesi lisans mezunu olup Eczacılık Meslek Farmasötik 7 Eczacılık Fakültesi Prof",
     "o": [
      "deneyim"
+    ]
+   }
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "İhsan Doğramacı Bilkent Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "İhsan Doğramacı Bilkent Üniversitesi Rektörlüğünden: ÖĞRETİM GÖREVLİSİ ALIM İLANI 2547 sayılı YüksekÖğretim Kanununun 31. maddesine, 09 Kasım 2018 tarih ve 30590 sayılı Resmi Gazete’de yayınlanmış olan “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sına",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-48.pdf",
+   "metin": "f4be71003fbc",
+   "kontrol_edildi": false,
+   "sart": {
+    "v": 37,
+    "b": {
+     "Tasarım": "cı Bilkent Üniversitesi Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi Güzel Sanatlar Bölümü'ne ta",
+     "Sanat ve Tasarım": "L KOŞULLAR : Güzel Sanatlar veya ilgili sanat ve tasarım alanlarında doktora ya da sanatta yeterlik derece",
+     "Üretim": "umsal koleksiyonlar kapsamında sanatsal üretim ve araştırma deneyimine sahip olmak. BAŞVURU ADRE"
+    },
+    "bk": [
+     "Sanat"
+    ],
+    "o": [
+     "dil"
     ]
    }
   },
@@ -1417,7 +1487,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-30.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=zr7X0GmtbyCQxl4jjvTtkrGVKZrY2KPqXickE6xQu0yt4D9IC821gdueclMwarBkuypDwkjZQJnqg9fDTkhEpCF6X7MgsecQuJBAhAkWgCJBAehyeV%2buoU9pBhzy2%2brP",
    "kontrol_edildi": false,
    "metin": "d928f368c511",
@@ -1527,7 +1597,8 @@
     "o": [
      "sertifika"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -1539,7 +1610,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-30.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=oVsZIgHVxT3drDZD4Sw2MUCoSNIgRoVq%2fkbuuMf5aWo0aFbO2QkMjSMKqkc44F7BHg1BRv1Ng9OSoZ%2fFG0jknYJH2tCTNlnuxbfF3oSkOt6kdZYRPYwr1hwk0ZYqeTUK",
    "kontrol_edildi": false,
    "metin": "52a65f31c916",
@@ -1643,7 +1714,8 @@
      "sertifika",
      "deneyim"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -1655,7 +1727,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-30.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=pTAozD2lPbqB4yosScIcmpF07MrA4B9gkBpFp%2bXUIjfM3OHR1U%2fwIjiPl%2b0AUBs99oh8ypgEPGJm5l7cVbNyhPEzIufV0sbMJ6dhYU7Cl8JWlh0bHg3gshnlcOlTPvbs",
    "kontrol_edildi": false,
    "metin": "3ddbfef0663c",
@@ -1683,7 +1755,8 @@
      "doldurmamis",
      1
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -2529,7 +2602,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-95.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=mplQiy4gKZuBfGhlFbWSDaOAR82hRwPOWP7Mr3lCt4O9qO0eoguH6BRpV41rp79li%2bR3h1ltRZ7y8QNzpj1m77bDxROY%2fQNfx0Xd7epKG35%2ffeTUXl5LdNGVJRFNKann",
    "kontrol_edildi": false,
    "metin": "10e8e1eb2da1",
@@ -2570,7 +2643,8 @@
     "o": [
      "dil"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -3363,6 +3437,27 @@
   },
   {
    "tarih": "2026-12-31",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Süleyman Demirel Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Süleyman Demirel Üniversitesi Rektörlüğünden: ÖĞRETİM ÜYESİ ALIM İLANI 2 Kasım 2018 tarihli ve 30583 sayılı Resmî Gazete’de yayımlanan “Devlet Yükseköğretim Kurumlarında Öğretim Elemanı Norm Kadrolarının Belirlenmesine ve Kullanılmasına İlişkin Yönetmelik” kapsamında Üniversitemizin çeşitli birimler",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-85.pdf",
+   "metin": "0d1d6e6a851b",
+   "kontrol_edildi": false,
+   "sart": {
+    "v": 37,
+    "bk": [
+     "Eğitim",
+     "Yabancı Dil"
+    ],
+    "o": [
+     "deneyim"
+    ]
+   }
+  },
+  {
+   "tarih": "2026-12-31",
    "kaynak": "kamuilan (SBB)",
    "tur": "akademik",
    "kurum": "Süleyman Demirel Üniversitesi",
@@ -4046,7 +4141,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-89.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2fKy0tm9aWV0yUNKiGLqIPlDBVYezx1kOYDtU02SmhbWF9dQUGR0acl%2bmxZ1RHs%2bnvalhOVHH9U8vvjkF4vevfcDST98r7MOEPzfQ5Ds1z7J8mrKbNGxea0274t4cG4sz",
    "kontrol_edildi": false,
    "metin": "4be07a7a0e17",
@@ -4114,7 +4209,8 @@
     "o": [
      "deneyim"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -4126,7 +4222,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-89.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Bp8WnZzn%2b8%2fMGFAIvg1yleErT6eeYeJgqZN8nHKtAQTmlXgGo68tGjCIWjE3%2fpGOyKgCN3aKQAXr4H4%2bzFaPe72MvjRfJjCz5VlEfpTkmp%2fgGRSHvTEeCxiET25QAPS5",
    "kontrol_edildi": false,
    "metin": "4fccdabf5e5c",
@@ -4170,7 +4266,8 @@
     "o": [
      "deneyim"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -4296,7 +4393,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-15",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-82.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ln8jEu0%2f2oW2bcHUj3VHI%2f3Curd6bCXYpgJUipt%2bCaJxcCHO%2bVWK%2bzYYyKlefLY9JCqAFYnov65X%2bpQdqNRuxuhut00qFtGbk%2fU0a90B3dmwgadlJSvAFK%2f7aCSlw2LY",
    "kontrol_edildi": false,
    "metin": "598c43916bc8",
@@ -4315,7 +4412,8 @@
     "o": [
      "deneyim"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -4571,6 +4669,116 @@
      "İletişim"
     ],
     "f": "lmak. Doçentliğini Makro İktisat alanında almış olmak. Ünye İktisadi ve İdari Bilimler 2026094 İktisat / İktisat Politikası Profesör 1 1 Makroekonomik İstikrar Politikaları ile ilgili çalışma Fakültesi yapmış olmak. Gastronomi ve Mutfak Gastronomi ve Mutfak Sanatları alanında yü"
+   }
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "OSTİM Teknik Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "OSTİM Teknik Üniversitesi Rektörlüğünden: Başvuru Tarihi :31.12.2026 Son Başvuru Tarihi :15.01.2027 Öğretim Görevlisi ve Araştırma Görevlisi alım ilanımız için; Ön Değerlendirme Tarihi : 19.01.2027 Sınav Tarihi 122.01.2027 Sonuç Açıklama Tarihi (o: 26.01.2027 Üniversitemize 2547 sayılı Yükseköğretim",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-81.pdf",
+   "metin": "7d0f336d6566",
+   "kontrol_edildi": false,
+   "sart": {
+    "v": 37,
+    "b": {
+     "İşletme": "01 İktisadi ve İdari Bilimler Fakültesi İşletme (Türkçe) 1 Lisans ve lisansüstü derecelerini İşle",
+     "İktisat": "ans ve lisansüstü derecelerini İşletme, İktisat veya ilgili alanlarda almış olmak. Muhasebe veya",
+     "Performans": "etim muhasebesi alanlarında ve finansal performans analizi konularında akademik çalışmalar yapmış ol",
+     "Pazarlama": "sansüstü derecelerini İşletme, İktisat, Pazarlama veya ilgili alanlarda almış olmak. Akademik yayın",
+     "İşletme Yönetimi": "belgeler (SMM, CPA belgesi, CFA gibi), işletme yönetimi alanında, müşteri ilişkileri yönetimi müşteri den",
+     "İstatistik": "sansüstü derecelerini İşletme, İktisat, İstatistik, Sayısal Yöntemler, Endüstri Mühendisliği veya il",
+     "Endüstri Mühendisliği": "İktisat, İstatistik, Sayısal Yöntemler, Endüstri Mühendisliği veya ilgili alanlardan birinden almış olmak. Nice",
+     "Matematik Mühendisliği": "Yöntemleri/Sayısal Yöntemler/Teknikler, Matematik Mühendisliği, Mühendislik Yönetimi, Harekât/Yöneylem Araştırma",
+     "Yönetim Bilişim Sistemleri": "05 İktisadi ve İdari Bilimler Fakültesi Yönetim Bilişim Sistemleri (İngilizce) 1 Yönetim Bilişim Sistemleri, Bilgisa",
+     "Bilgisayar Mühendisliği": "ngilizce) 1 Yönetim Bilişim Sistemleri, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendi",
+     "Yazılım Mühendisliği": "im Sistemleri, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Işletme Mühendi",
+     "Bilişim Sistemleri Mühendisliği": "yar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Işletme Mühendisliği, Mühendislik Yönetimi, Endü",
+     "İşletme Mühendisliği": "sliği, Bilişim Sistemleri Mühendisliği, Işletme Mühendisliği, Mühendislik Yönetimi, Endüstri veya Sistem Mühen",
+     "Sistem Mühendisliği": "ği, Mühendislik Yönetimi, Endüstri veya Sistem Mühendisliği, İstatistik, Enformatik ve Bilgisayar Bilimleri v",
+     "Enformatik": "i veya Sistem Mühendisliği, İstatistik, Enformatik ve Bilgisayar Bilimleri veya ilgili alanlarda lis",
+     "Bilgisayar Bilimleri": "Mühendisliği, İstatistik, Enformatik ve Bilgisayar Bilimleri veya ilgili alanlarda lisans, yüksek lisans ve/ve",
+     "Mimarlık": "bi olarak değerlendirilecektir. 2026/08 Mimarlık ve Tasarım Fakültesi Endüstriyel Tasarım (Türkçe)",
+     "Endüstriyel Tasarım": ". 2026/08 Mimarlık ve Tasarım Fakültesi Endüstriyel Tasarım (Türkçe) 2 Makine Mühendisliği, Endüstriyel Tasar",
+     "Makine Mühendisliği": "akültesi Endüstriyel Tasarım (Türkçe) 2 Makine Mühendisliği, Endüstriyel Tasarım veya ilgili alanlarda lisans",
+     "Tasarım": "uslararası düzeyde tescilli patentleri, tasarım tescilleri ve/veya yayınları olmak ve bunları bel",
+     "Üretim": "Tercihen, ürün tasarımı, geliştirme ve üretim süreçlerine yönelik deneyim sahibi olmak, idari v",
+     "Bilişim Teknolojileri": "sektör tecrübesine sahip olmak. 2026/09 Bilişim Teknolojileri Meslek Yüksekokulu Bilgisayar Programcılığı 1 Üni",
+     "Bilgisayar Programcılığı": "ilişim Teknolojileri Meslek Yüksekokulu Bilgisayar Programcılığı 1 Üniversitelerin Bilgisayar Mühendisliği, Matema",
+     "Yapay Zeka Mühendisliği": "leri Mühendisliği, Sistem Mühendisliği, Yapay Zekâ Mühendisliği, İstatistik, Bilgisayar ve Öğretim Teknolojileri",
+     "Bilgisayar ve Öğretim Teknolojileri Eğitimi": "i, Yapay Zekâ Mühendisliği, İstatistik, Bilgisayar ve Öğretim Teknolojileri Eğitimi/Öğretmenliği, Yönetim Bilisim Sistemleri. Bilisim",
+     "Bilişim Güvenliği Teknolojisi": "ilişim Teknolojileri Meslek Yüksekokulu Bilişim Güvenliği Teknolojisi 1 Üniversitelerin Bilgisayar Mühendisliği, Matema",
+     "Adli Bilişim Mühendisliği": "Mühendisliği, Yapay Zekâ Mühendisliği, Adli Bilişim Mühendisliği, Siber Güvenlik Mühendisliği, İstatistik, Bilgisa",
+     "Siber Güvenlik Mühendisliği": "ühendisliği, Adli Bilişim Mühendisliği, Siber Güvenlik Mühendisliği, İstatistik, Bilgisayar ve Öğretim Teknolojileri",
+     "Bilişim Sistemleri ve Teknolojileri": "retmenliği, Yönetim Bilişim Sistemleri, Bilişim Sistemleri ve Teknolojileri bölümlerinin birinden doktora derecesine sahip ol",
+     "Elektrik-Elektronik Mühendisliği": "Mühendisliği, Yapay Zekâ Mühendisliği, Elektrik-Elektronik Mühendisliği, İstatistik, Bilgisayar ve Öğretim Teknolojileri",
+     "Dijital Oyun Tasarımı": "i, Bilişim Sistemleri ve Teknolojileri, Dijital Oyun Tasarımı, Dijital Oyun Teknolojileri, Bilgisayar Bilimleri",
+     "Görsel İletişim Tasarımı": "un Teknolojileri, Bilgisayar Bilimleri, Görsel İletişim Tasarımı, Animasyon, Grafik Tasarımı, Çizgi Film ve Animas",
+     "Animasyon": "ar Bilimleri, Görsel İletişim Tasarımı, Animasyon, Grafik Tasarımı, Çizgi Film ve Animasyon, Animas",
+     "Grafik Tasarımı": "i, Görsel İletişim Tasarımı, Animasyon, Grafik Tasarımı, Çizgi Film ve Animasyon, Animasyon ve Oyun Tasar",
+     "Animasyon ve Oyun Tasarımı": "afik Tasarımı, Çizgi Film ve Animasyon, Animasyon ve Oyun Tasarımı bölümlerinin birinden doktora derecesine sahip ol",
+     "Elektrik Mühendisliği": "rini, Elektrik-Elektronik Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektronik ve Haberleşm",
+     "Elektronik Mühendisliği": "ik Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği Bölümlerin",
+     "Elektronik ve Haberleşme Mühendisliği": "Mühendisliği, Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği Bölümlerinden Birinden almış olmak. Devreler ve S",
+     "Elektrik": "eler ve Sistemler, Endüstriyel Kontrol, Elektrik Makineleri, Mikrodalga Elektroniği veya Antenler",
+     "Haberleşme Mühendisliği": "liği, Elektrik-Elektronik Mühendisliği, Haberleşme Mühendisliği bölümlerinden birinden almış olmak. Gömülü sistem",
+     "Uçak Mühendisliği": "ergilerde yayınlanmış makaleleri olmak. Uçak Mühendisliği, Uzay Mühendisliği, Havacılık ve Uzay Mühendisliğ",
+     "Uzay Mühendisliği": "ış makaleleri olmak. Uçak Mühendisliği, Uzay Mühendisliği, Havacılık ve Uzay Mühendisliği veya Makine Mühen",
+     "Havacılık ve Uzay Mühendisliği": ". Uçak Mühendisliği, Uzay Mühendisliği, Havacılık ve Uzay Mühendisliği veya Makine Mühendisliği alanlarında lisans, yüks",
+     "Yazılım Geliştirme": "ekâ, veri bilimi, yazılım mühendisliği, yazılım geliştirme teknolojileri veya siber güvenlik alanlarından en",
+     "Siber Güvenlik": ", yazılım geliştirme teknolojileri veya siber güvenlik alanlarından en az birinde akademik çalışmalar ya",
+     "Nanoteknoloji Mühendisliği": "ış olmak. 2026/22 Mühendislik Fakültesi Nanoteknoloji Mühendisliği (İngilizce) 2 Nanoteknoloji Mühendisliği, Malzeme",
+     "Malzeme Bilimi ve Nanoteknoloji Mühendisliği": "ngilizce) 2 Nanoteknoloji Mühendisliği, Malzeme Bilimi ve Nanoteknoloji Mühendisliği, Metalurji ve Malzeme Mühendisliği, Malzeme Bilim",
+     "Metalurji ve Malzeme Mühendisliği": "e Bilimi ve Nanoteknoloji Mühendisliği, Metalurji ve Malzeme Mühendisliği, Malzeme Bilimi ve Mühendisliği, Kimya Mühendisli",
+     "Malzeme Bilimi ve Mühendisliği": "iği, Metalurji ve Malzeme Mühendisliği, Malzeme Bilimi ve Mühendisliği, Kimya Mühendisliği, İmalat Mühendisliği, Tekstil",
+     "Kimya Mühendisliği": "isliği, Malzeme Bilimi ve Mühendisliği, Kimya Mühendisliği, İmalat Mühendisliği, Tekstil Mühendisliği, Polim",
+     "İmalat Mühendisliği": "mi ve Mühendisliği, Kimya Mühendisliği, İmalat Mühendisliği, Tekstil Mühendisliği, Polimer Malzeme Mühendisli",
+     "Tekstil Mühendisliği": "imya Mühendisliği, İmalat Mühendisliği, Tekstil Mühendisliği, Polimer Malzeme Mühendisliği, Fizik Mühendisliği",
+     "Polimer Malzeme Mühendisliği": "lat Mühendisliği, Tekstil Mühendisliği, Polimer Malzeme Mühendisliği, Fizik Mühendisliği, Gıda Mühendisliği, Maden Müh",
+     "Fizik Mühendisliği": "ndisliği, Polimer Malzeme Mühendisliği, Fizik Mühendisliği, Gıda Mühendisliği, Maden Mühendisliği ve Enerji",
+     "Gıda Mühendisliği": "lzeme Mühendisliği, Fizik Mühendisliği, Gıda Mühendisliği, Maden Mühendisliği ve Enerji Sistemleri Mühendis",
+     "Maden Mühendisliği": "Fizik Mühendisliği, Gıda Mühendisliği, Maden Mühendisliği ve Enerji Sistemleri Mühendisliği ya da Fizik vey",
+     "Enerji Sistemleri Mühendisliği": "ıda Mühendisliği, Maden Mühendisliği ve Enerji Sistemleri Mühendisliği ya da Fizik veya Kimya lisans programlarından bir",
+     "Fizik": "ve Enerji Sistemleri Mühendisliği ya da Fizik veya Kimya lisans programlarından birinden lisans",
+     "Kimya": "istemleri Mühendisliği ya da Fizik veya Kimya lisans programlarından birinden lisans ve yüksek",
+     "Uluslararası Ticaret ve Finansman": "24 İktisadi ve İdari Bilimler Fakültesi Uluslararası Ticaret ve Finansman (İngilizce) 1 Lisans veya yüksek lisans dereceler",
+     "Uluslararası Ticaret ve Finans": "ini; Uluslararası Ticaret ve Finansman, Uluslararası Ticaret ve Finans, Uluslararası Ticaret, Uluslararası Ticaret ve Lo",
+     "Uluslararası Ticaret": "ansman, Uluslararası Ticaret ve Finans, Uluslararası Ticaret, Uluslararası Ticaret ve Lojistik, Uluslararası T",
+     "Uluslararası Ticaret ve Lojistik": "icaret ve Finans, Uluslararası Ticaret, Uluslararası Ticaret ve Lojistik, Uluslararası Ticaret ve İşletmecilik, Uluslarara",
+     "Uluslararası Ticaret ve İşletmecilik": "aret, Uluslararası Ticaret ve Lojistik, Uluslararası Ticaret ve İşletmecilik, Uluslararası Ticaret Yönetimi, İşletme, Ekonomet",
+     "Uluslararası Ticaret Yönetimi": ", Uluslararası Ticaret ve İşletmecilik, Uluslararası Ticaret Yönetimi, İşletme, Ekonometri, Ekonomi, İktisat, Maliye ve",
+     "Ekonometri": "Uluslararası Ticaret Yönetimi, İşletme, Ekonometri, Ekonomi, İktisat, Maliye veya Finans ve Bankacıl",
+     "Ekonomi": "Ticaret Yönetimi, İşletme, Ekonometri, Ekonomi, İktisat, Maliye veya Finans ve Bankacılık veya i",
+     "Maliye": "İşletme, Ekonometri, Ekonomi, İktisat, Maliye veya Finans ve Bankacılık veya ilgili alanlardan",
+     "Finans ve Bankacılık": "onometri, Ekonomi, İktisat, Maliye veya Finans ve Bankacılık veya ilgili alanlardan almış olmak. ALES eşit ağı",
+     "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği": "i, Bilişim Sistemleri ve Teknolojileri, Bilgisayar ve Öğretim Teknolojileri Öğretmenliği bölümlerinin birinden lisans mezunu olmak. Belirt",
+     "Üretimde Kalite Kontrol": "sahip olmak. 2026/27 Meslek Yüksekokulu Üretimde Kalite Kontrol 1 (Ders Verecek) Makine veya Endüstri Mühendisliğ",
+     "Makine": "retimde Kalite Kontrol 1 (Ders Verecek) Makine veya Endüstri Mühendisliği alanında yüksek lisans",
+     "İş Makineleri": "ında ders verme deneyimine sahip olmak. İş Makineleri dez Makine veya Otomotiv Mühendisliği alanlarında",
+     "Otomotiv Mühendisliği": "ip olmak. İş Makineleri dez Makine veya Otomotiv Mühendisliği alanlarında yüksek lisans mezunu olmak. Tercihen",
+     "İş Makineleri Operatörlüğü": "sahip olmak. 2026/29 Meslek Yüksekokulu İş Makineleri Operatörlüğü 3 (Ders Verecek) Makine veya Otomotiv Mühendisliğ"
+    },
+    "bk": [
+     "Fotoğraf",
+     "Eğitim",
+     "Yabancı Dil",
+     "İngilizce",
+     "Türkçe",
+     "Muhasebe",
+     "Yönetim",
+     "Finans",
+     "Endüstri",
+     "Elektronik",
+     "Makine"
+    ],
+    "f": "rim Bölüm/Program Prof. Doç. Dr. Oğr. Üvesi Şartlar 2026/01 İktisadi ve İdari Bilimler Fakültesi İşletme (Türkçe) 1 Lisans ve lisansüstü derecelerini İşletme, İktisat veya il",
+    "l": "veya Kimya lisans programlarından birinden lisans ve yüksek lisans mezunu olmak ve ilgili alanda doktora veya bütünleşik doktora eğit",
+    "o": [
+     "deneyim",
+     "dil"
+    ]
    }
   },
   {
@@ -4923,6 +5131,39 @@
   },
   {
    "tarih": "2026-12-31",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Muğla Sıtkı Koçman Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Muğla Sıtkı Koçman Üniversitesi Rektörlüğünden: Üniversitemizin aşağıda belirtilen boş kadrolarına 2547 sayılı Yükseköğretim Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ile Muğla Sıtkı Koçman Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Koşulları Yönergesi (bakınız: (https://",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-76.pdf",
+   "metin": "d6290a420f03",
+   "kontrol_edildi": false,
+   "sart": {
+    "v": 37,
+    "b": {
+     "Elektrik-Elektronik Mühendisliği": "AMA ÖÜ2026140 Mühendislik Fakültesi (*) Elektrik-Elektronik Mühendisliği Elektrik Tesisleri Dr.Öğr.Üvesi 3 Elektrik-Elektr",
+     "Elektrik": "si (*) Elektrik-Elektronik Mühendisliği Elektrik Tesisleri Dr.Öğr.Üvesi 3 Elektrik-Elektronik Mühe",
+     "Elektrik Mühendisliği": "3 Elektrik-Elektronik Mühendisliği veya Elektrik Mühendisliği alanında doktora yapmış olmak. Elektrik Tesisleri",
+     "İnşaat Mühendisliği": "hendisliği Su Kavnakları Dr.Öğr.Üvesi 5 Inşaat Mühendisliği alanında doktora yapmış olmak. Hidrolik, taşkın m",
+     "Cerrahi": "r 7. madde) ÖÜ2026142 Tıp Fakültesi (*) Cerrahi Tıp Bilimleri Anestezi ve Reanimasyon Dr.Öğr.Üyes",
+     "Yabancı Dil": "ABD ÜNVAN DER. AD. ALES ALES PUAN TÜRÜ YABANCI DİL PUANI MÜRACAAT YERİ ACIKLAMA ÖE202610 İlahiyat Fa"
+    },
+    "bk": [
+     "Elektronik",
+     "Yabancı Dil",
+     "Tarih"
+    ],
+    "l": "revlisi 7 1 75 SÖZ 60 İlahivat Fakültesi İlahiyat Fakültesi lisans mezunu olmak. Türk İslam Sanatları Anabilim Dalında tezli yüksek l",
+    "y": [
+     35,
+     "doldurmamis",
+     0
+    ]
+   }
+  },
+  {
+   "tarih": "2026-12-31",
    "kaynak": "kamuilan (SBB)",
    "tur": "akademik",
    "kurum": "Muğla Sıtkı Koçman Üniversitesi",
@@ -5082,34 +5323,128 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-73.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=I1tYkmwPMT6uNh7OjOqkNeAXkbKxyn1EIgBemQo4XcH0KltjF1wXMd6TkaPxKEi%2bN%2fO7gWc9jS8NuTx2doEW4lLsps3X8yS2yPZQ8idBs61Kb%2frJ0MxJzYtMy82W1xDO",
    "kontrol_edildi": false,
    "metin": "8792e89a0578",
-   "mk": "pdf",
+   "mk": "rg",
+   "rgk": 1,
    "sart": {
     "v": 37,
-    "bos": 1
+    "b": {
+     "Psikoloji": "almaktadır. Öğrenim Dili İngilizce olan Psikoloji bölümüne başvuracak adayların ders verebilecek dü",
+     "Tasarım": "NVANI ADET ARANAN ŞARTLAR 1 Endüsiriyel Tasarım Endüstriyel Tasarım Profesör Doktorasını Endüstri",
+     "Endüstriyel Tasarım": "ET ARANAN ŞARTLAR 1 Endüsiriyel Tasarım Endüstriyel Tasarım Profesör Doktorasını Endüstri Ürünleri alanında y",
+     "Endüstri Ürünleri Tasarımı": "ri alanında yapmış olmak. Doçentliğini \"Endüstri Ürünleri Tasarımı\" Bilim alanından almış olmak. Endüsir Ürünleri Ta",
+     "İç Mimarlık": "ik yayınları ve çalışmaları bulunmak, 9 İç Mimarlık İç Mimarlık Profesör I Doktorasını \"İç Mimarlık”",
+     "İç Mekan Tasarımı": "lık\" bilim/sanat alanından almış olmak. İç mekan tasarımı, mekansal algı ve deneyim, alışveriş merkezleri ü",
+     "Mimarlık": "ik yayınları ve çalışmaları bulunmak. 4 Mimarlık Bina Bilgisi Prolesör ! Doktorasını Bina Bilgisi",
+     "Geleneksel Türk Sanatları": "NASANAT DALI UNVANI ADET ARANAN ŞARTLAR Geleneksel Türk Sanatları Çini Tasarımı ve Onarımı Profesör 1 Sanatta Yeter",
+     "Çini Tasarımı ve Onarımı": "RANAN ŞARTLAR Geleneksel Türk Sanatları Çini Tasarımı ve Onarımı Profesör 1 Sanatta Yeterliğini \"Geleneksel Türk S",
+     "Eski Çini Onarımları": "Geleneksel Türk Sanatları Anasanat Dalı Eski Çini Onarımları” alanında yapmış olmak. Doçentliğini \"Geleneksel",
+     "Üretim": "sanatı uygulama teknikleri, geleneksel üretim yöntemleri ve çini :asarımı konularında akademik",
+     "Tezhip Sanatı": "ı bulunmak. 2 Geleneksel Türk Sanatları Tezhip Sanatı Doktor Öğretim Üyesi 1 Geleneksel 'Türk Sanatları",
+     "Tezhip": "leneksel Türk Sanatları\" anasanat dalı “Tezhip orogramında yapmış olmak. Tezhip ve minyatür üzer",
+     "Tekstil ve Moda Tasarımı": "nda proje ve calısmalar vapmıs olmak. 4 Tekstil ve Moda Tasarımı Tekstil ve Moda Tasarımı Doktor Öğretim Üyesi 1 T",
+     "Sinema ve Televizyon": "ik yayınları ve çalışmaları yulunmak. 5 Sinema ve Televizyon Sinema ve Televizyon Doçent 1 Sinema alanında Doç",
+     "Sinema": "elevizyon Sinema ve Televizyon Doçent 1 Sinema alanında Doçentlik unvanma sahip olmak. Sinema al",
+     "Havacılık": "ılık, iravma psikolojisi ve terapileri, havacılık psikolojisi, spor asikolojisi, müzik terapisi üze",
+     "Müzik": "avacılık psikolojisi, spor asikolojisi, müzik terapisi üzerine akademik yayınları ve çalışmalar",
+     "İngilizce": "sikoloji Psikoloji Doktor Öğretim Üyesi Ingilizce Psikoloji Bölümü Lisans mezunu olmak. Doktorasını",
+     "Eğitim Programları ve Öğretim": "e ders vermiş olmak. 4 Eğitim Bilimleri Eğitim Programları ve Öğretim Profesör Doktorasını ve Doçentliğini Eğitim Progr",
+     "Fizik": "nme/ öğretim alanında çalışmış olmak. 5 Fizik Atom ve Molekül Fiziği Doktor Öğretim Üyesi Dokto",
+     "Fizik Mühendisliği": "or Öğretim Üyesi Doktorasını Fizik veya Fizik Mühendisliği programında yapmış olmak. Kuantum Enformasyon, Ku",
+     "İstatistik": "demik yayınları ve çalışmaları olmak, 6 İstatistik Uygulamalı İstatistik Doktor Öğretim Üyesi İstati",
+     "Sosyoloji": "alanlarında çalışmalar yapmış olmak. 8 Sosyoloji Uygulamalı Sosyoloji Doktor Öğretim Üyesi Sosyolo",
+     "Teori": "esi, Bilgi ve Bilim Sosyolojisi, Sosyal Teori «onularında çalışmaları ve araştırmaları bulunmak",
+     "Sanat Tarihi": "alışmaları ve araştırmaları bulunmak. 9 Sanat Tarihi Batı Sanalı ve Çağdaş Sanat Doktor Öğretim Üyesi",
+     "Sanat": "k. 9 Sanat Tarihi Batı Sanalı ve Çağdaş Sanat Doktor Öğretim Üyesi Sanat Tarihi Lisans mezunu o",
+     "Performans": "anatı, Çağdaş Sanat, Çağdaş Türk Resmi, Performans ve Video Sanau ile Görsel Kültür konularındı zalı",
+     "Tarih": "ronikleri üzerine yayınları bulunmak. \" Tarih Yeniçağ Tarihi Doktor Öğretim Üyesi Tarih Bölümü",
+     "Türk Dili ve Edebiyatı": "mlarında en az 5 yıl calısmıs olmak. 12 Türk Dili ve Edebiyatı Türk Ialk Edebiyatı Prolesör Doçentliğini Türk Ha",
+     "Halkbilimi": "tırmalı Türk dünyası halk edebiyatları, halkbilimi üzerine bilimsel zalışmalar ve akademik yayınlar",
+     "Animasyon": "ANI ADET ARANAN ŞARTLAR 1 Çizgi Film ve Animasyon Çizgi Film ve Animasyon Doçent 1 Görsel İletişim",
+     "Görsel İletişim Tasarımı": "masyon Çizgi Film ve Animasyon Doçent 1 Görsel İletişim Tasarımı alanında doçent unvanını almış olmak Animasyon, d",
+     "Grafik Tasarımı": "da ders verme deneyimine sahiç olmak. 2 Grafik Tasarımı Grafik Tasarımı Doklor Öğretim Üyesi 1 Grafik Tas",
+     "Grafik": "or Öğretim Üyesi 1 Grafik Tasarımı veya Grafik alanında Lisans ve Doklora/Sanatla Yeterlik yapmı",
+     "Dijital Oyun Tasarımı": "nde ders verme deneyimine sahi olmak, 3 Dijital Oyun Tasarımı Dijital Oyun Tasarımı Doktor Öğretim Üyesi 1 Diji",
+     "Sanat ve Tasarım": "yesi 1 Dijital Oyun Tasarımı veya Temel Sanat ve Tasarım alanınde Doktora/Sanatta Yeterlik yapmış olmak. T",
+     "Devlet Konservatuvarı": "tasarım çalışmaları bulunmak. İSTANBUL DEVLET KONSERVATUVARI SIRA NO BÖLÜM ANABİLİM/ ANASANAT DALI UNVANI ADET",
+     "Üflemeli ve Vurmalı Çalgılar": "dengi dersleri yürütmüş olmak. 2 Müzik Üflemeli ve Vurmalı Çalgılar Profesör 1 Doçentliğini Müzik alanından almış olm",
+     "Sahne Sanatları": "Obua Sanat Dalında ders vermiş olmak. 4 Sahne Sanatları Bale Profesör 1 Doçentliğini Sahne Sanatları alan",
+     "Mimari Restorasyon": "ANAN ŞARTLAR Mimarlık ve Şehir Planlama Mimari Restorasyon Programı Profesör Doktorasını \"Rölöve-Restosaryon",
+     "Kültür Varlıklarını Koruma ve Onarım": "emik yayınları ve çalışmaları >ulunmak. KÜLTÜR VARLIKLARINI KORUMA VE ONARIM YÜKSEKOKULU SIRA NO BÖLÜM ANABILIM/ ANASANAT DALI",
+     "Kimya Mühendisliği": "oçent 1 Yüksek Lisansını ve Doktorasını Kimya Mühendisliği alanında - yapmış olmak. Doçentliğini kimya bilim",
+     "Metalurji ve Malzeme Mühendisliği": "larını Koruma ve Onarım Koruma Doçent 1 Metalurji ve Malzeme Mühendisliği alanında Doktora yapmış olmak. Doçentliğini metal",
+     "Sanat Eserleri Konservasyonu ve Restorasyonu": "nularında akademik çalışmaları olmak. 4 Sanat Eserleri Konservasyonu ve Restorasyonu Sanat Eserleri Konservasyonu ve Restorasyonu Doçe"
+    },
+    "bk": [
+     "Personel",
+     "İngilizce",
+     "Yabancı Dil",
+     "Endüstri",
+     "Elektronik",
+     "Sanat",
+     "Çevre",
+     "Dokuma",
+     "Sosyal",
+     "Tarih",
+     "Malzeme"
+    ],
+    "l": "tı Doktor Öğretim Üyesi 1 Geleneksel 'Türk Sanatları Bölümü Lisans mezunu olmak. Geleneksel Türk Sanatları alanından Yüksek Lisans me",
+    "o": [
+     "deneyim"
+    ]
    }
   },
   {
    "tarih": "2026-12-31",
    "kaynak": "kamuilan (SBB)",
-   "tur": "personel",
+   "tur": "akademik",
    "kurum": "Mimar Sinan Güzel Sanatlar Üniversitesi",
    "baslik": "2 Alacak",
    "ozel_baslik": true,
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-73.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=tRaGUidA7NThAqwpVF8gWoooLItrRjI2qeG0GJ1uoidAcsoxr3YeCmqia%2fzwEzvAP6SD7hLAni5hNx1%2fuomDq4zx4yYILVuJRLwgA%2fuCRoGZMInfC4dZRkiQMGJN6vif",
    "kontrol_edildi": false,
    "metin": "ad36a6b94ee6",
-   "mk": "pdf",
+   "mk": "rg",
+   "rgk": 1,
    "sart": {
     "v": 37,
-    "bos": 1
+    "b": {
+     "Geleneksel Türk Sanatları": "ANAN ŞARTLAR 1 GÜZEL SANATLAR FAKÜLTESİ GELENEKSEL TÜRK SANATLARI MINYATÜR 1 ÖĞRETİM GÖREVLİSİ (DERS VERECEK) 70 (S",
+     "Türk Dili ve Edebiyatı": "liği bulunmak. 3 FEN EDEBİYAT FAKÜLTESİ TÜRK DİLİ VE EDEBİYATI TÜRK HALK EDEBİYATI ARAŞTIRMA GÖREVLİSİ 70 (SÖZ)",
+     "Dijital Oyun Tasarımı": "ora yapıyor olmak. 4 İLETİŞİM FAKÜLTESİ DİJİTAL OYUN TASARIMI DİJİTAL OYUN TASARIMI 1 ARAŞTIRMA GÖREVLİSİ 70 (S",
+     "Görsel İletişim Tasarımı": "VLİSİ 70 (SAY) 6 Dijital Oyun Tasarımı, Görsel İletişim Tasarımı, Bilgisayar Mühendisliği, Yazılım Mühendisliği, E",
+     "Bilgisayar Mühendisliği": "yun Tasarımı, Görsel İletişim Tasarımı, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik-Elektronik Mühend",
+     "Yazılım Mühendisliği": "işim Tasarımı, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik-Elektronik Mühendisliği veya Bilgisayar",
+     "Elektrik-Elektronik Mühendisliği": "yar Mühendisliği, Yazılım Mühendisliği, Elektrik-Elektronik Mühendisliği veya Bilgisayar ve Öğretim Teknolojileri Öğretmen",
+     "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği": ", Elektrik-Elektronik Mühendisliği veya Bilgisayar ve Öğretim Teknolojileri Öğretmenliği bölümlerinin birinden Lisans mezunu olmak ve bu a",
+     "Devlet Konservatuvarı": "Yüksek Lisans yapıyor olmak. 5 İSTANBUL DEVLET KONSERVATUVARI SALINE SANATLARI OPERA 1 ÖĞRETİM GÖREVLİSİ (DERS",
+     "Opera": "DEVLET KONSERVATUVARI SALINE SANATLARI OPERA 1 ÖĞRETİM GÖREVLİSİ (DERS VERTCTK) 70 (EA- SÖZ) 6",
+     "Müzik": "GÖREVLİSİ (DERS VERTCTK) 70 (EA- SÖZ) 6 Müzik ya da Piyano Yüksek Lisans programından mezun olm",
+     "Piyano": "ERS VERTCTK) 70 (EA- SÖZ) 6 Müzik ya da Piyano Yüksek Lisans programından mezun olmak. En az | o",
+     "Performans": "pera/şan konserinde korrepetitör olarak performans sergilemiş olmak. Opera korrepetisyonu üzerine ak",
+     "Mimarlık": "ersi vermiş olmak, 6 MESLEK YÜKSEKOKULU MİMARLIK VE ŞEHİR PLANLAMA MİMARİ RESTORASYON PROGRAMI ÖĞR",
+     "Mimari Restorasyon": "YÜKSEKOKULU MİMARLIK VE ŞEHİR PLANLAMA MİMARİ RESTORASYON PROGRAMI ÖĞRETİM GÖRRVLİSİ (DERS VERECEK) 70 (SÖZ",
+     "Eski Çini Onarımları": "mezunu olmak. Geleneksel Türk Sanatları Eski Çini Onarımları alanındar tezli Yüksek Lisans mezunu olmak. Ulusa"
+    },
+    "bk": [
+     "Yabancı Dil",
+     "Eğitim",
+     "Fotoğraf",
+     "Sosyal Güvenlik"
+    ],
+    "l": "70 (SÖZ) 6 Geleneksel Türk Sanatları alanında tezli Yüksek Lisans mezunu olmak. Uluslararası şahsi sergileri ve jüri üyelikleri bulu",
+    "y": [
+     35,
+     "doldurmamis",
+     0
+    ]
    }
   },
   {
@@ -5122,14 +5457,44 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-73.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=tKqvynA8Azl1vl9WN3HGjvA1PCALpI5Aig%2bTT8uGJmA%2fr1ZCuvIhUDpwfL2Yu4B2%2f0t4x%2bdRbG9ICJkHus23p0aaNnp6FhTalZ5bkcBVctu2PwHXn07Q4pxPImltcre%2f",
    "kontrol_edildi": false,
    "metin": "ad1722c059f6",
-   "mk": "pdf",
+   "mk": "rg",
+   "rgk": 1,
    "sart": {
     "v": 37,
-    "bos": 1
+    "b": {
+     "Geleneksel Türk Sanatları": "ANAN ŞARTLAR 1 GÜZEL SANATLAR FAKÜLTESİ GELENEKSEL TÜRK SANATLARI MINYATÜR 1 ÖĞRETİM GÖREVLİSİ (DERS VERECEK) 70 (S",
+     "Türk Dili ve Edebiyatı": "liği bulunmak. 3 FEN EDEBİYAT FAKÜLTESİ TÜRK DİLİ VE EDEBİYATI TÜRK HALK EDEBİYATI ARAŞTIRMA GÖREVLİSİ 70 (SÖZ)",
+     "Dijital Oyun Tasarımı": "ora yapıyor olmak. 4 İLETİŞİM FAKÜLTESİ DİJİTAL OYUN TASARIMI DİJİTAL OYUN TASARIMI 1 ARAŞTIRMA GÖREVLİSİ 70 (S",
+     "Görsel İletişim Tasarımı": "VLİSİ 70 (SAY) 6 Dijital Oyun Tasarımı, Görsel İletişim Tasarımı, Bilgisayar Mühendisliği, Yazılım Mühendisliği, E",
+     "Bilgisayar Mühendisliği": "yun Tasarımı, Görsel İletişim Tasarımı, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik-Elektronik Mühend",
+     "Yazılım Mühendisliği": "işim Tasarımı, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik-Elektronik Mühendisliği veya Bilgisayar",
+     "Elektrik-Elektronik Mühendisliği": "yar Mühendisliği, Yazılım Mühendisliği, Elektrik-Elektronik Mühendisliği veya Bilgisayar ve Öğretim Teknolojileri Öğretmen",
+     "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği": ", Elektrik-Elektronik Mühendisliği veya Bilgisayar ve Öğretim Teknolojileri Öğretmenliği bölümlerinin birinden Lisans mezunu olmak ve bu a",
+     "Devlet Konservatuvarı": "Yüksek Lisans yapıyor olmak. 5 İSTANBUL DEVLET KONSERVATUVARI SALINE SANATLARI OPERA 1 ÖĞRETİM GÖREVLİSİ (DERS",
+     "Opera": "DEVLET KONSERVATUVARI SALINE SANATLARI OPERA 1 ÖĞRETİM GÖREVLİSİ (DERS VERTCTK) 70 (EA- SÖZ) 6",
+     "Müzik": "GÖREVLİSİ (DERS VERTCTK) 70 (EA- SÖZ) 6 Müzik ya da Piyano Yüksek Lisans programından mezun olm",
+     "Piyano": "ERS VERTCTK) 70 (EA- SÖZ) 6 Müzik ya da Piyano Yüksek Lisans programından mezun olmak. En az | o",
+     "Performans": "pera/şan konserinde korrepetitör olarak performans sergilemiş olmak. Opera korrepetisyonu üzerine ak",
+     "Mimarlık": "ersi vermiş olmak, 6 MESLEK YÜKSEKOKULU MİMARLIK VE ŞEHİR PLANLAMA MİMARİ RESTORASYON PROGRAMI ÖĞR",
+     "Mimari Restorasyon": "YÜKSEKOKULU MİMARLIK VE ŞEHİR PLANLAMA MİMARİ RESTORASYON PROGRAMI ÖĞRETİM GÖRRVLİSİ (DERS VERECEK) 70 (SÖZ",
+     "Eski Çini Onarımları": "mezunu olmak. Geleneksel Türk Sanatları Eski Çini Onarımları alanındar tezli Yüksek Lisans mezunu olmak. Ulusa"
+    },
+    "bk": [
+     "Yabancı Dil",
+     "Eğitim",
+     "Fotoğraf",
+     "Sosyal Güvenlik"
+    ],
+    "l": "70 (SÖZ) 6 Geleneksel Türk Sanatları alanında tezli Yüksek Lisans mezunu olmak. Uluslararası şahsi sergileri ve jüri üyelikleri bulu",
+    "y": [
+     35,
+     "doldurmamis",
+     0
+    ]
    }
   },
   {
@@ -5545,7 +5910,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-61.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=AlcTAoFJw360i8rkEhFAd7Hp3GFJxAAT7T4D5DuKtQfA5Rve0eFylmMfb8OjqJ25NvUT%2fWF%2bv5vbGANYNjjXCsQN1c0pmGjif5QnGqk3MkTuh1nX17WuMahscbV5HHkP",
    "kontrol_edildi": false,
    "metin": "e28f30dcbc53",
@@ -5606,7 +5971,8 @@
     "o": [
      "deneyim"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -5618,7 +5984,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-61.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=pe88Dg0eJNCTLcSExpNpr1r3n%2bcfv6Apail2x7AZn7rUkjxwU3%2feCChfL%2fe%2fwYxA1CjNVFTTQsjOuJIJNOGN5hsiQZRVHSn4MnnGWzt7eFo1diNRexwyJjVaRvcbIhUY",
    "kontrol_edildi": false,
    "metin": "71d282b3092c",
@@ -5651,7 +6017,8 @@
      "İngilizce"
     ],
     "l": "ünvanını Aile Hekimliği Doktor alanında almış olmak. Sağlık okuryazarlığı ve 10 Tıp Fakültesi Dahili Tıp Bilimleri Aile Hekimliği"
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -5663,7 +6030,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-68.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=jGUHVUJ5a5juXQd4tyRGqlGHfIzZO%2bEmYbNWc8vvj7HbmO4CS4oX%2fc80tnd0oCr9n3c3qZ0126s5yJBnhNo%2fz7mSDpGdIHGClyPRIKLW0srGEKpcGBGS4%2bpZyonjKJgk",
    "kontrol_edildi": false,
    "metin": "1a282a317ad2",
@@ -5756,7 +6123,8 @@
      "deneyim",
      "dil"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -5768,7 +6136,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-68.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=qtwgNRR5HT0BmCsOSsakuOpXyFb5e2WP2MIQxeHAa5zTepOT2JCbVOviShZ%2f%2fxykHDzcyR9mLk%2foU8ZA5yFhMW2fAVg2LDc22sRWup8OcEcyoyNAOKFyc%2f9EP3jDL9Wt",
    "kontrol_edildi": false,
    "metin": "b5fb414c74df",
@@ -5804,7 +6172,8 @@
     "o": [
      "dil"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -5816,14 +6185,43 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-69.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=1WK4psXv6YSrcw0ed8dHyG9Hi0O06a%2bLf3UX6iKZ0uU4S7BebUfjRBgQTnZV4GYw%2figENdiWAeH1GsLITSeI4xk0TFB7iUoa0AFBuFzkcTSm5J4LXFGKLYQPn%2b44R%2fGx",
    "kontrol_edildi": false,
    "metin": "303604326e46",
-   "mk": "pdf",
+   "mk": "rg",
+   "rgk": 1,
    "sart": {
     "v": 37,
-    "bos": 1
+    "b": {
+     "Resim": "AELİ 31.12.2026 “PERŞEMBE” MAMIK 13562 “RESIM” “ÇEŞİTLİ ILANLAR” 2 SIRA NO l İLANA ÇIKILAN KADR",
+     "Fizik": "o ADET | DERECE Fen Edebiyat Fakültesi Fizik Atom ve Molekül Fiziği 1 1 ÜNVAN LİLAN ŞARTI | i",
+     "Mimarlık": "izik Yüksek Enerji ve Plazma Fiziği 1 5 Mimarlık ve Tasarım Fakültesi Mimarlık Restorasyon l 4 ! i",
+     "Restorasyon": "Mimarlık ve Tasarım Fakültesi Mimarlık Restorasyon l 4 ! i ; ; i : Deneysel ağır kuark fiziği alanın",
+     "Adli Tıp": ". 1s Tıp Fakültesi Dahili Tıp Bilimleri Adli Tıp 5 Dr.Öğr. Üvesi Adli Tıp uzmanı olmak. Adli Genet",
+     "Cerrahi": "ısmalar vapmıs olmak. 12* Tıp Fakültesi Cerrahi Tıp Bilimleri Kalp ve Damar Cerrahisi 5 Dr.Öğr. Ü",
+     "Yazılım Mühendisliği": "yapmış olmak. 14 Mühendislik Fakültesi Yazılım Mühendisliği Yazılım Mühendisliği ! Profesör Doçentlik ünvanın",
+     "Bilgisayar Bilimleri": "endisliği ! Profesör Doçentlik ünvanını Bilgisayar Bilimleri ve Mühendisliği bilim alanında almış olmak; derin",
+     "Bilgisayar Mühendisliği": "endisliği ! 3 Docent Doktora öğrenimini Bilgisayar Mühendisliği veya Yazılım Mühendisliği, Doçentlik ünvanını Bil",
+     "Siber Güvenlik": "alanında almış olmak. Biyoinformatik ve siber güvenlik alanlarında tecrübesi olmak. 16 Kocaeli Sağlık Hi",
+     "Ortez ve Protez": "eğitimini tamamlamış tıp doktoru olmak. Ortez ve protez uygulamaları ile nöroplastisite alanlarında bilim",
+     "Sağlık Hizmetleri": "“RESİM” “ÇEŞİTLİ İLANLAR” 4 17 Kocaeli Sağlık Hizmetleri MYO Tıbbi Hizmetler ve Teknikler Tıbbi Laboratuva",
+     "Tıbbi Laboratuvar Teknikleri": "etleri MYO Tıbbi Hizmetler ve Teknikler Tıbbi Laboratuvar Teknikleri 3 Docent Tıbbi Genetik ve Moleküler Biyoloji alan",
+     "Moleküler Biyoloji": "ar Teknikleri 3 Docent Tıbbi Genetik ve Moleküler Biyoloji alanında doktora yapmış olmak. Tıbbi Genetik bili",
+     "Elektrik": "s olmak. 19 Uzunçiftlik Nuh Çimento MYO Elektrik ve Enerji Alternatif Enerji Kaynakları Teknolojis",
+     "Alternatif Enerji Kaynakları Teknolojisi": "tlik Nuh Çimento MYO Elektrik ve Enerji Alternatif Enerji Kaynakları Teknolojisi 1 Profesör Doçentliğini Elektrik-Elektronik ve Ha",
+     "Elektrik-Elektronik": "arı Teknolojisi 1 Profesör Doçentliğini Elektrik-Elektronik ve Haberleşme Mühendisliği Bilim alanında almış o",
+     "Haberleşme Mühendisliği": "sör Doçentliğini Elektrik-Elektronik ve Haberleşme Mühendisliği Bilim alanında almış olup, Endüstriyel otomasyon,",
+     "Endüstriyel Otomasyon": "Mühendisliği Bilim alanında almış olup, Endüstriyel otomasyon, Elektrik Makineleri ve Enerji Dönüşümü üzerine ç",
+     "Metalurji Mühendisliği": "ine çalışmalar yapmış olmak. Malzeme ve Metalurji Mühendisliği alanında doçent ünvanına sahip olup, Ultra yüksek"
+    },
+    "bk": [
+     "Fotoğraf",
+     "Personel",
+     "Enerji",
+     "Malzeme"
+    ],
+    "l": "urt dışı araştırma deneyimine sahip olmak. i i | i Mimarlık lisans mezunu olmak. Restorasyon alanında yüksek lisans ve i doktora yapm"
    }
   },
   {
@@ -5984,7 +6382,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-15",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-64.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=hti0b7AE6xGKAT1ZzNWu06n11miIfs0JcLfxCWXB0TXOxB9BQPBbLm6SiioWYrCHjf6P589KwLN3NI%2bmYsIDur%2f3h36YTQo83Az6%2be2SqkXlUnv4YTRRvOqkekvtSaiU",
    "kontrol_edildi": false,
    "metin": "72d5aaaa3d87",
@@ -6037,7 +6435,8 @@
     "o": [
      "deneyim"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -6136,21 +6535,89 @@
   {
    "tarih": "2026-12-31",
    "kaynak": "kamuilan (SBB)",
-   "tur": "personel",
+   "tur": "akademik",
    "kurum": "Kahramanmaraş Sütçü İmam Üniversitesi",
    "baslik": "21 Alacak",
    "ozel_baslik": true,
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-60.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=6bKrsBIofTcgL5YFH0sHf5Dv8MboZsa7UK5w9R2OnMD32qkiplTNwpgC9l49b2Xv8et1vjfQGKCru2092TrHybzfbXEXy8RVdbBwPHa0Vh0hQlITkFj8ybrFgDGpdPof",
    "kontrol_edildi": false,
    "metin": "48510546fc48",
-   "mk": "pdf",
+   "mk": "rg",
+   "rgk": 1,
    "sart": {
     "v": 37,
-    "bos": 1
+    "b": {
+     "Biyoteknoloji": "nel Niealiği l ZİRAAT FAKÜLTESİ arımsal Biyoteknoloji Bölümü Doçentliğini Tarla Bitkileri Yetiştirme ve",
+     "Tarla Bitkileri": "ımsal Biyoteknoloji Bölümü Doçentliğini Tarla Bitkileri Yetiştirme ve Islahı alanında ZFO1 (Tarımsal Biyo",
+     "Tarımsal Biyoteknoloji": "eri Yetiştirme ve Islahı alanında ZFO1 (Tarımsal Biyoteknoloji Ana Bilim) Profesör) | 1 Jalmış olmak; pamukta ıs",
+     "Cerrahi": "on calısmaları bulunmak l TIP FAKULTESİ Cerrahi Tıp Bilimleri Bölümü Anesteziyoloji ve Reanimasyo",
+     "Makine Mühendisliği": "FILLINDIZLAR VE YEİYARLIR PARULLLDI ı X Makine Mühendisliği Bölümü Enerji Ana Bilim Dalı Dr. Öğr. Üyesi 1 I L",
+     "Bilgisayar Mühendisliği": "Konstrüksiyon ve İmalat Ana Bilim Dalı Bilgisayar Mühendisliği Bölümü Bilgisayar Yazılımı Ana Bilim Dalı Dr. Öğr",
+     "Psikoloji": "N VE TOPLUM BİLİMLERİ FAKULTESİ I İTFOL Psikoloji Bölümü Klinik Psikoloji Ana Bilim Dalı Dr. Öğr.|",
+     "Spor Yöneticiliği": "apmıs olmak. SPOR BİLİMLERİ FAKÜLTESİ | Spor Yöneticiliği Bölümü Spor Yöneticiliği Ana Bilim Dalı sar 1 I D",
+     "Spor Bilimleri": "ticiliği Ana Bilim Dalında yapmış olup, Spor Bilimleri bilim alanında doçent ünvanı almış ve spor yöneti",
+     "Ormancılık": "Dil Niteliği ANDIRIN MESLEK YÜKSEKOKULU Ormancılık Bölümü Ormancılık ve Orman Ürünleri Programı Öğr.",
+     "Ormancılık ve Orman Ürünleri": "IN MESLEK YÜKSEKOKULU Ormancılık Bölümü Ormancılık ve Orman Ürünleri Programı Öğr. Gör. (Ders Verecek) SAY, Muaf Orman",
+     "Orman Mühendisliği": "ramı Öğr. Gör. (Ders Verecek) SAY, Muaf Orman Mühendisliği ya da Orman Endüstri Mühendisliği Bölümü lisans m",
+     "Endüstri Mühendisliği": "AY, Muaf Orman Mühendisliği ya da Orman Endüstri Mühendisliği Bölümü lisans mezunu olup, bu bölümlerden birinde",
+     "Bilgisayar Programcılığı": "EKOKULU Bilgisayar Teknolojileri Bölümü Bilgisayar Programcılığı Programı Öğr. Gör. (Ders Verecek) 1 li SAY, Muaf",
+     "Bilgisayar": "Öğr. Gör. (Ders Verecek) 1 li SAY, Muaf Bilgisayar (o Mühendisliği, (o Yazılım Mühendisliği ya da Ya",
+     "Yazılım Mühendisliği": "AY, Muaf Bilgisayar (o Mühendisliği, (o Yazılım Mühendisliği ya da Yapay Zeka Mühendisliği o bölümlerinden bir",
+     "Yapay Zeka Mühendisliği": "ndisliği, (o Yazılım Mühendisliği ya da Yapay Zeka Mühendisliği o bölümlerinden birinden lisans o mezunu (Oolup,",
+     "Enformatik": "ndisliği, Yapay Zeka Mühendisliği ya da Enformatik Bölümlerinden birinde tezli yüksek lisans yapmış",
+     "Optisyenlik": "k.. Tıbbi Hizmetler ve Teknikler Bölümü Optisyenlik Programı Ojr. Gör. (Ders Verecek) SAY, Muaf Fizik",
+     "Fizik": "ramı Ojr. Gör. (Ders Verecek) SAY, Muaf Fizik ya da Fizik Mühendisliği lisans mezunu olup, opti",
+     "Fizik Mühendisliği": "r. (Ders Verecek) SAY, Muaf Fizik ya da Fizik Mühendisliği lisans mezunu olup, optik alanında tezli yüksek l",
+     "Dış Ticaret": "olmak, GOKSUN MESLEK YÜKSEKOKULU | www Dış Ticaret Bölümü Dış Ticaret Programı Öğr. Gör. (Ders Verec",
+     "Ekonomi": "ogramı Öğr. Gör. (Ders Verecek) EA Muaf Ekonomi, Ekonomi ve Finans, Finans ve Bankacılık, İktisat",
+     "Ekonomi ve Finans": "r. Gör. (Ders Verecek) EA Muaf Ekonomi, Ekonomi ve Finans, Finans ve Bankacılık, İktisat, İşletme, Uluslara",
+     "Finans ve Bankacılık": "ek) EA Muaf Ekonomi, Ekonomi ve Finans, Finans ve Bankacılık, İktisat, İşletme, Uluslararası Finans,Uluslarara",
+     "İktisat": "konomi ve Finans, Finans ve Bankacılık, İktisat, İşletme, Uluslararası Finans,Uluslararası Finans",
+     "İşletme": "Finans, Finans ve Bankacılık, İktisat, İşletme, Uluslararası Finans,Uluslararası Finans ve Banka",
+     "Uluslararası Finans": "Finans ve Bankacılık, İktisat, İşletme, Uluslararası Finans,Uluslararası Finans ve Bankacılık Uluslararası Ti",
+     "Uluslararası Finans ve Bankacılık": ", İktisat, İşletme, Uluslararası Finans,Uluslararası Finans ve Bankacılık Uluslararası Ticaret, Uluslararası Ticaret ve Fin",
+     "Uluslararası Ticaret": "inans,Uluslararası Finans ve Bankacılık Uluslararası Ticaret, Uluslararası Ticaret ve Finansman, Uluslararası",
+     "Uluslararası Ticaret ve Finansman": "ans ve Bankacılık Uluslararası Ticaret, Uluslararası Ticaret ve Finansman, Uluslararası Ticaret ve İşletmecilik, Uluslarara",
+     "Uluslararası Ticaret ve İşletmecilik": "ret, Uluslararası Ticaret ve Finansman, Uluslararası Ticaret ve İşletmecilik, Uluslararası Ticaret ve Lojistik, bölümlerinden",
+     "Uluslararası Ticaret ve Lojistik": ", Uluslararası Ticaret ve İşletmecilik, Uluslararası Ticaret ve Lojistik, bölümlerinden birinden lisans mezunu olup, dış t",
+     "İngilizce Öğretmenliği": ") 1 2 SAY, SÖZ. FA 85 Lisans derecesini İngilizce Öğretmenliği, İngiliz Dili ve Edebiyatı, Amerikan Kültürü ve E",
+     "İngiliz Dili ve Edebiyatı": "sans derecesini İngilizce Öğretmenliği, İngiliz Dili ve Edebiyatı, Amerikan Kültürü ve Edebiyatı, İngilizce Müterci",
+     "Amerikan Kültürü ve Edebiyatı": "ğretmenliği, İngiliz Dili ve Edebiyatı, Amerikan Kültürü ve Edebiyatı, İngilizce Mütercim ve Tercümanlık, İngiliz Dil B",
+     "İngilizce Mütercim ve Tercümanlık": "ebiyatı, Amerikan Kültürü ve Edebiyatı, İngilizce Mütercim ve Tercümanlık, İngiliz Dil Bilimi, Çeviri Bilim (İngilizce) böl",
+     "İngiliz Dil Bilimi": "atı, İngilizce Mütercim ve Tercümanlık, İngiliz Dil Bilimi, Çeviri Bilim (İngilizce) bölümlerinin birinden a",
+     "Coğrafya": "AN VE TOPLUM BİLİMLERİ FAKÜLTESİ | ii m Coğrafya Bölümü Bölgesel Coğrafya Ana Bilim Dalı Arş. Gör.",
+     "İnşaat Mühendisliği": "MÜHENDİSLİK VE MİMARLIK FAKÜLTESİ | | | İnşaat Mühendisliği Bölümü Geoteknik Ana Bilim Dalı Arş. Gör, 4 SAY,",
+     "Geoteknik": "ÜLTESİ | | | İnşaat Mühendisliği Bölümü Geoteknik Ana Bilim Dalı Arş. Gör, 4 SAY, 50 Inşaat mühendi",
+     "İnşaat": "Inşaat mühendisliği lisans mezunu olup, inşaat mühendisliğinde tezli yüksek lisans yapıyor olmak",
+     "Elektrik-Elektronik Mühendisliği": "inde tezli yüksek lisans yapıyor olmak. Elektrik Elektronik Mühendisliği Bölümü Elektrik Tesislleri Ana Bilim Dalı Arş. Gö",
+     "Elektrik": "Elektrik Elektronik Mühendisliği Bölümü Elektrik Tesislleri Ana Bilim Dalı Arş. Gör. 4 SAY. 50 Ele",
+     "Ebelik": "yor olmak. SAĞLIK BİLİMLERİ FAKÜLTESİ | Ebelik Bölümü Ebelik Ana Bilimleri Anabilim Dalı Arş. Gö",
+     "Uluslararası İlişkiler": "lgili dilde; yükseköğretim kurumlarının uluslararası ilişkiler ile yabancı dille ilgili uygulamalı birimlerinde"
+    },
+    "bk": [
+     "Yabancı Dil",
+     "Enerji",
+     "Bilgisayar",
+     "Makine",
+     "Tarih",
+     "Eğitim",
+     "Matematik",
+     "İngilizce"
+    ],
+    "l": "inik Psikoloji Ana Bilim Dalı Dr. Öğr.| , Üyesi I Psikoloji lisans mezunu olup, klinik psikoloji alanında yüksek lisans ve doktora de",
+    "y": [
+     35,
+     "doldurmamis",
+     0
+    ],
+    "o": [
+     "deneyim",
+     "dil"
+    ]
    }
   },
   {
@@ -6215,7 +6682,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-58.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2fjfRSewpsNJzI3Fajq2geYhe7N%2bV11EMbjP83OVhW5CKwCPwbsq6aRlQAoiV%2belysfh9cnxN5m9g1nAwhNYrKMHCuAzTNSLVk1BZjEQjho1K2GbOu7l1UnkGJpOouUUb",
    "kontrol_edildi": false,
    "metin": "3d9d0a3a25f6",
@@ -6278,7 +6745,8 @@
      "sertifika",
      "deneyim"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -6473,6 +6941,20 @@
   },
   {
    "tarih": "2026-12-31",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Harran Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Harran Üniversitesi Rektörlüğünden: Üniversitemizin aşağıda isimleri yazılı akademik birimlerinin anabilim dallarına / programlarına 2547 sayılı Yükseköğretim Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ile Harran Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesinin ilgi",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-45.pdf",
+   "metin": "94acb34e38ef",
+   "kontrol_edildi": false,
+   "sart": {
+    "v": 37
+   }
+  },
+  {
+   "tarih": "2026-12-31",
    "kaynak": "kamuilan (SBB)",
    "tur": "akademik",
    "kurum": "Harran Üniversitesi",
@@ -6566,6 +7048,50 @@
     ],
     "o": [
      "sertifika",
+     "deneyim",
+     "dil"
+    ]
+   }
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Gümüşhane Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Gümüşhane Üniversitesi Rektörlüğünden: Üniversitemizin aşağıda belirtilen birimlerine 2547 Sayılı Kanunun ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliğinin ilgili maddeleri uyarınca öğretim üyesi alınacaktır. Başvuracak adayların Üniversitemizin web sayfasında yayınlanan “Gümüşhane Üniversit",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-41.pdf",
+   "metin": "3f6a52f25841",
+   "kontrol_edildi": false,
+   "sart": {
+    "v": 37,
+    "b": {
+     "Spor Yöneticiliği": "DET ŞARTLARI 1 Spor Bilimleri Fakültesi Spor Yöneticiliği Bölümü Spor Yöneticiliği ABD Dr. Öğr. Üyesi 2 1 B",
+     "Laborant ve Veteriner Sağlık": "Meslek Yüksekokulu Veterinerlik Bölümü Laborant ve Veteriner Sağlık Programı Dr. Öğr. Üyesi 1 1 Biyomühendislik veya",
+     "Biyomühendislik": "iner Sağlık Programı Dr. Öğr. Üyesi 1 1 Biyomühendislik veya Gıda Mühendisliği Alanında doktora yapmış ol",
+     "Gıda Mühendisliği": "Dr. Öğr. Üyesi 1 1 Biyomühendislik veya Gıda Mühendisliği Alanında doktora yapmış olup polimerik nanopartik",
+     "Yazılım Mühendisliği": "r 70-SAY 50 Bilgisayar (Mühendisliği, o Yazılım Mühendisliği, Bilgisayar ve Yazılım Mühendisliği, Bilgisayar S",
+     "Bilgisayar ve Yazılım Mühendisliği": "(Mühendisliği, o Yazılım Mühendisliği, Bilgisayar ve Yazılım Mühendisliği, Bilgisayar Sistemleri Mühendisliği, Bilgisayar B",
+     "Bilgisayar": "ği, Bilgisayar ve Yazılım Mühendisliği, Bilgisayar Sistemleri Mühendisliği, Bilgisayar Bilimleri Müh",
+     "Bilgisayar Bilimleri Mühendisliği": "ği, Bilgisayar Sistemleri Mühendisliği, Bilgisayar Bilimleri Mühendisliği, Bilgisayar ve Enformatik Mühendisliği, Bilişim S",
+     "Bilgisayar ve Enformatik Mühendisliği": "iği, Bilgisayar Bilimleri Mühendisliği, Bilgisayar ve Enformatik Mühendisliği, Bilişim Sistemleri Mühendisliği ve Bilgisayar Bi",
+     "Bilişim Sistemleri Mühendisliği": "Bilgisayar ve Enformatik Mühendisliği, Bilişim Sistemleri Mühendisliği ve Bilgisayar Bilimi ve Mühendisliği lisans (o pr",
+     "Bilgisayar Bilimi ve Mühendisliği": "iği, Bilişim Sistemleri Mühendisliği ve Bilgisayar Bilimi ve Mühendisliği lisans (o programlarının — birinden mezun olmak v"
+    },
+    "bk": [
+     "Fotoğraf",
+     "Personel",
+     "Bilgisayar",
+     "Yabancı Dil",
+     "Eğitim"
+    ],
+    "l": "dan belirlenen uzmanlık alanlarına atanacak olanlarda en az lisans mezunu olup belgelendirmek kaydıyla ilgili alanda en az iki yıl te",
+    "y": [
+     35,
+     "doldurmamis",
+     0
+    ],
+    "o": [
      "deneyim",
      "dil"
     ]
@@ -6854,7 +7380,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-38.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=q%2b%2fzxnBY59tm9Wm3BnWIN%2b80PXY2qH1LDFEpuWWFa5jjemB9xwgTcPUDJv11ZNG6O1B%2bBxE3SQ8LValFN3H3L%2f5CWonng5KhNTVRZ6ze7SM3DQBRKh3%2fGiUh9ckiCWNK",
    "kontrol_edildi": false,
    "metin": "5d04f40784bf",
@@ -6920,7 +7446,8 @@
     "o": [
      "dil"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -6987,21 +7514,46 @@
   {
    "tarih": "2026-12-31",
    "kaynak": "kamuilan (SBB)",
-   "tur": "personel",
+   "tur": "akademik",
    "kurum": "Galatasaray Üniversitesi",
    "baslik": "3 Alacak",
    "ozel_baslik": true,
    "bas": "2026-12-31",
    "bit": "2027-01-15",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-43.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=LDQXFocSkYaIbuWVpUWk6EK49FhOAYyhL074NjnAjA4TzCLQeWilNCZU6GbOpe%2fqfJtrzfA%2fvInHCE3N6VMxCMX11ZBJd8K1Z4nadFlb1GGCgoe0cIvrmVHeVmcAJ9TD",
    "kontrol_edildi": false,
    "metin": "f522b47fdff2",
-   "mk": "pdf",
+   "mk": "rg",
+   "rgk": 1,
    "sart": {
     "v": 37,
-    "bos": 1
+    "b": {
+     "Fransız Dili ve Edebiyatı": "Sİ ALES PUAN TÜRÜ BAŞVURU YERİ AÇIKLAMA Fransız Dili ve Edebiyatı Araştırma Görevlisi 1 6 SÖZ Fen Edebiyat Fakültes",
+     "Fransızca Mütercim ve Tercümanlık": "si Dekanlığı Fransız Dili ve Edebiyatı, Fransızca Mütercim ve Tercümanlık, Fransız Dili Eğitimi Lisans Programlarından mezu",
+     "Çeviribilim": "atı, Fransızca Mütercim ve Tercümanlık, Çeviribilim alanlarında tezli yüksek lisans veya doktora prog",
+     "Uluslararası İlişkiler": "ra programına kayıtlı olmak. REKTÖRLÜK (ULUSLARARASI İLİŞKİLER OFİSİ KOORDİNATÖRLÜĞÜNDE GÖREVLENDİRİLMEK ÜZERE)",
+     "Fransız Dili": "ÖZ Yabancı Diller Yüksekokulu Müdürlüğü Fransız Dili, Fransız Dili ve Edebiyatı, Fransız Dili ve Kültü",
+     "Fransız Dili ve Kültürü": "ransız Dili, Fransız Dili ve Edebiyatı, Fransız Dili ve Kültürü, Fransızca Öğretmenliği veya Fransızca Mütercim T",
+     "Fransızca Öğretmenliği": "ve Edebiyatı, Fransız Dili ve Kültürü, Fransızca Öğretmenliği veya Fransızca Mütercim Tercümanlık Bölümü lisans",
+     "Mütercim Tercümanlık": ", Fransızca Öğretmenliği veya Fransızca Mütercim Tercümanlık Bölümü lisans mezunu olmak ve Fransız Dili, Frans",
+     "Resim": "ak. 31.12.2026 “PERŞEMBE” MWAMIK 13520 “RESİM” “ÇEŞİTLİ İLANLAR” 1 FEN EDEBİYAT FAKÜLTESİ VE RE"
+    },
+    "bk": [
+     "Fotoğraf",
+     "İngilizce",
+     "Yabancı Dil"
+    ],
+    "l": "zca Öğretmenliği veya Fransızca Mütercim Tercümanlık Bölümü lisans mezunu olmak ve Fransız Dili, Fransız Dili ve Edebiyatı, Fransız D",
+    "y": [
+     35,
+     "doldurmamis",
+     0
+    ],
+    "o": [
+     "deneyim"
+    ]
    }
   },
   {
@@ -7045,7 +7597,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-36.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=i0VMg6oyT8mg6grRG5pF00%2fn1RlyR6zm%2fxSXMlHzA6tfMYhZ4V7xY173N%2bUgBTYTe8txWZEAuQGqk%2bMPnanuRt%2bhamsJEYdwXpzamD2UHjk9HU%2bzTI1wzWSAj0XGIcgg",
    "kontrol_edildi": false,
    "metin": "c18e148fb555",
@@ -7114,7 +7666,8 @@
      "sertifika",
      "dil"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -7429,7 +7982,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-33.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=9MCDI74EF8crLCYztYObpD4%2fL7j3n%2f%2b1DRA8PwWHa6ntqN5jraFKwodw6qhiQ69x0nMSEvVIqZK%2bJtTNFMfTPxglRcWJV9QY7578JDrHhKwXVxPwxpr1dVp4%2bSQuzkym",
    "kontrol_edildi": false,
    "metin": "109bef04ab4d",
@@ -7476,7 +8029,8 @@
     "o": [
      "deneyim"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -7488,7 +8042,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-33.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2b3U6Vw0jE%2bb40h2TWFtFmcjPfj5bs3xWXS9K07QtwpvBiWRt8FXKkw87O9CjXXQV2lte8QXUNVxa8RrdX3d%2f1x0GB00zniaZ0SB2xUGUeHFH%2fyztJLGB3EfHgUjyUnN4",
    "kontrol_edildi": false,
    "metin": "7ede55b82849",
@@ -7557,7 +8111,8 @@
     ],
     "f": "olmak. Doçentliğini Kamu Yönetimi alanında almış olup, kamu İktisadi ve İdari Bilimler Fakültesi Siyaset Bilimi ve Kamu Yönetimi Yönetim Bilimleri Doçent 1 1 yönetiminde yapa",
     "l": "izlikleri alanında çalışmalar yapmış olmak. Hukuk Fakültesi lisans mezunu olup, Doktorasını Kamu Hukuku alanında almış olmak. Uluslar"
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -8140,14 +8695,81 @@
    "bas": "2026-12-31",
    "bit": "2027-01-15",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-21.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=g4Es4vtZJqkYPQ16DNDY75VusyNLk5qJv0jAfi6oyazI7lDnmh9NxnVG248Ee2RMBoSAracI6TA3YAd7EVqU4mjWU%2bBkrGp%2bqBE3P1DV67XS6HYzW8sSRHrG%2bK2Z%2fqDz",
    "kontrol_edildi": false,
    "metin": "4598ac12fcdc",
-   "mk": "pdf",
+   "mk": "rg",
+   "rgk": 1,
    "sart": {
     "v": 37,
-    "bos": 1
+    "b": {
+     "Karşılaştırmalı Edebiyat": "ş İngiliz Romanı, edebiyat kuramları ve karşılaştırmalı edebiyat alanları üzerine çalışmalar yapmış olmak. 26003 F",
+     "Kimya": "mış olmak. 26003 Fen-Edebiyat Fakültesi Kimya Biyokimya Profesör Kimya alanında Doçent unvanı a",
+     "Biyokimya": "mak. 26003 Fen-Edebiyat Fakültesi Kimya Biyokimya Profesör Kimya alanında Doçent unvanı almış olup",
+     "Moleküler Biyoloji": "mış olmak. 26004 Fen-Edebiyat Fakültesi Moleküler Biyoloji ve Genelik Genelik Prolesör Moleküler Biyoloji ve",
+     "Moleküler Biyoloji ve Genetik": "er Biyoloji ve Genelik Genelik Prolesör Moleküler Biyoloji ve Genetik alanında Doçenl unvanı almış olup alfa-sinüklein,",
+     "Sosyoloji": "mış olmak. 26005 Fen-Edebiyat Fakültesi Sosyoloji Sosyomelri 1 1 Profesör Sosyal Bilgiler Liğitimi",
+     "Türk Dili ve Edebiyatı": "h Lskiçağ Tarihi Fen-Edebiyat Fakültesi Türk Dili ve Edebiyatı Yeni Türk Edebiyatı 1 I 1 i) Profesör Profesör Es",
+     "Yeni Türk Edebiyatı": "ebiyat Fakültesi Türk Dili ve Edebiyatı Yeni Türk Edebiyatı 1 I 1 i) Profesör Profesör Eskiçağ Tarihi alanınd",
+     "Eskiçağ Tarihi": "rk Edebiyatı 1 I 1 i) Profesör Profesör Eskiçağ Tarihi alanında Doçent unvanı almış olup Doğu Anadolu Bö",
+     "İktisat": "İküsat İktisadi Gelişme ve Uluslararası İktisat I Profesör Iktisadi Gelişme ve Uluslararası Iktis",
+     "İslam Bilimleri": ". 26011 26012 Ilahiyat Fakültesi \"Temel İslam Bilimleri Hadis Mühendislik-Mimarlık Fakültesi Elektrik-Ele",
+     "Elektrik-Elektronik Mühendisliği": "ri Hadis Mühendislik-Mimarlık Fakültesi Elektrik-Elektronik Mühendisliği Elektrik Tesisleri I 1 Profesör Profesör Hadis al",
+     "Elektrik": "ültesi Elektrik-Elektronik Mühendisliği Elektrik Tesisleri I 1 Profesör Profesör Hadis alanında Do",
+     "İnşaat Mühendisliği": "k. 26013 Mühendislik-Mimarlık Fakültesi İnşaat Mühendisliği Yapı 1 1 Profesör Inşaat Mühendisliği alanında Do",
+     "İş Sağlığı ve Güvenliği": "olmak, 26014 Sağlık Bilimleri Fakültesi İş Sağlığı ve Güvenliği İş Güvenliği I Profesör Malzeme ve Metalurji (Müh",
+     "Metalürji": "liği İş Güvenliği I Profesör Malzeme ve Metalurji (Mühendisliği alanında Doçent unvanı almış olup e",
+     "Antrenörlük Eğitimi": "ş olmak. 26015 Spor Bilimleri Fakültesi Antrenörlük Eğitimi Antrenörlük Lğitimi 1 I Profesör Spor Bilimleri a",
+     "Spor Bilimleri": "ğitimi Antrenörlük Lğitimi 1 I Profesör Spor Bilimleri alanında Doçeni unvanı almış olup Diziksel aklivi",
+     "Performans": "amalarının motorik özellikler, bilişsel performans ve sportif başarı üzerindeki etkileri üzerine çal",
+     "Sosyal Bilimler": "e çalışmalar yapmış olmak. 26018 Bingöl Sosyal Bilimler MYO Büro Hizmetleri ve Sekreterlik Çağrı Merkezi",
+     "Sekreterlik": "Sosyal Bilimler MYO Büro Hizmetleri ve Sekreterlik Çağrı Merkezi IHizmetleri 1 ! Doçent Rehberlik Ov",
+     "Eğlence Hizmetleri": "l Sosyal Bilimler MYO Seyahat-Turizm ve Eğlence Hizmetleri “Turist Rehberliği ı ı Doçent Çeviribilim bilim a",
+     "Turist Rehberliği": "O Seyahat-Turizm ve Eğlence Hizmetleri “Turist Rehberliği ı ı Doçent Çeviribilim bilim alanında Doçent unva",
+     "Çeviribilim": "izmetleri “Turist Rehberliği ı ı Doçent Çeviribilim bilim alanında Doçent unvanı almış olmak. 26020 F",
+     "Biyoteknoloji": "Fakültesi Moleküler Biyoloji ve Genetik Biyoteknoloji I 3 Doçeni Biyoloji alanında Doçent unvanı almış",
+     "Biyoloji": "oji ve Genetik Biyoteknoloji I 3 Doçeni Biyoloji alanında Doçent unvanı almış olup bitki sistemati",
+     "Psikoloji": "mış olmak. 26021 Fen-Edebiyat Fakültesi Psikoloji Gelişim Psikolojisi ı l Doçent Rehberlik ve Psiko",
+     "Üretim": "Hayvancılık MYO Bitkisel ve Tlayvansal Üretim Tarla Bitkileri 1 2 Doçent “Tarla Bitkileri Yetiş",
+     "Tarla Bitkileri": "cılık MYO Bitkisel ve Tlayvansal Üretim Tarla Bitkileri 1 2 Doçent “Tarla Bitkileri Yetiştirme ve Islahı",
+     "İşletme Muhasebe": "26 İktisadi ve İdari Bilimler Fakültesi İşletme Muhasebe ve Finansman I 3 Doçeni Finans alanında Doçent un",
+     "İnşaat": "ltesi İnşaat Mühendisliği Yapı 3 Doçeni İnşaat o Mühendisliği alanında Doçent unvanı almış olup",
+     "Mimarlık": "Mekanik Mühendislik-Mimarlık Fakültesi Mimarlık Bina Bilgisi I 1 I 1 Doçenl Doçeni Makine Mühendi",
+     "Makine Mühendisliği": "rlık Bina Bilgisi I 1 I 1 Doçenl Doçeni Makine Mühendisliği alanında Doçent unvanı almış olup sürtünme kaynağ",
+     "Hemşirelik": "26032 26033 Sağlık Bilimleri Fakültesi Hemşirelik Çocuk Sağlığı ve TTastalıkları Temşireliği Sağlık",
+     "Sağlık Hizmetleri": "uk Sağlığı ve TTastalıkları Temşireliği Sağlık Hizmetleri MYO Tıbbi Ilizmetler ve Teknikler İlk ve Acil Yar",
+     "İlk ve Acil Yardım": "tleri MYO Tıbbi Ilizmetler ve Teknikler İlk ve Acil Yardım ı 3 Doçent Doçent Çocuk Sağlığı ve Hastalıkları H",
+     "Temel Bilimler": "yapmış olmak. 26036 Veteriner Fakültesi Temel Bilimler Velerinerlik Anatomisi ı 3 Doçent Veteriner o Ana",
+     "Muhasebe ve Vergi Uygulamaları": "l Sosyal Bilimler MYO Muhasebe ve Vergi Muhasebe ve Vergi Uygulamaları 1 5 Doktor Öğrelim Üyesi Matematik o Anabilim Dal",
+     "Aşçılık": "MYO Oltel, I.okanla ve İkram Hizmetler Aşçılık 5 Doktor Öğretim Üyesi Gastronomi alanında doktor",
+     "Gastronomi": "izmetler Aşçılık 5 Doktor Öğretim Üyesi Gastronomi alanında doktora yapmış olup nörogasironomi, gasl",
+     "Coğrafya": "mış olmak, 26039 Fen-Edebiyat Fakültesi Coğrafya Beşeri ve İktisadi Coğrafya 1 5 Doktor Öğretim Üy",
+     "Sağlık Bilimleri": "üzerine çalışmalar yapmış olmak. 26043 Sağlık Bilimleri Faküllesi İş Sağlığı ve Güvenliği İş Güvenliği 1",
+     "Yaşlı Bakımı": "Hizmetleri MYO Sağlık Bakım Hizmetleri Yaşlı Bakımı 4 Doktor Öğretim Üyesi Fizyoloji Anabilim Dalında",
+     "Zootekni": "yapmış olmak. 26049 Veteriner Faküllesi Zootekni ve Hayvan Besleme Hayvan Besleme ve Beslenme Hast",
+     "Beslenme": "kni ve Hayvan Besleme Hayvan Besleme ve Beslenme Hastalıkları ı 5 Doktor Öğretim Üyesi Hayvan Besl"
+    },
+    "bk": [
+     "Edebiyat",
+     "Sosyal",
+     "Tarih",
+     "Tarım",
+     "Eğitim",
+     "Malzeme",
+     "Enerji",
+     "Rehberlik",
+     "Turizm",
+     "Finans",
+     "Veteriner",
+     "Muhasebe",
+     "Matematik",
+     "Sanat"
+    ],
+    "f": "rma ve hücre kültürü üzerine çalışmalar yapmış olmak. 26009 İktisadi ve İdari Bilimler Fakültesi İküsat İktisadi Gelişme ve Uluslararası İktisat I Profesör Iktisadi Gelişme v",
+    "o": [
+     "dil"
+    ]
    }
   },
   {
@@ -8160,14 +8782,58 @@
    "bas": "2026-12-31",
    "bit": "2027-01-15",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-21.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=SWmtayml2dHcnza33bflS3eJX5JhblocusQKs9Y7onGLh5MzYkl61SjAkSUfaVXVkK9FptzEj7X4UUW%2ffForpjZh6DUY3buhOK3k2F54LDEMs19pLEx5fzxqNoSoULeJ",
    "kontrol_edildi": false,
    "metin": "b1df4d79c277",
-   "mk": "pdf",
+   "mk": "rg",
+   "rgk": 1,
    "sart": {
     "v": 37,
-    "bos": 1
+    "b": {
+     "İslami İlimler": "VAN YDS ALES veya Eşdeğeri ÖZEL ŞARTLAR İslami İlimler veya İlahiyat Fakültesi mezunu olup Kıraat İlmi a",
+     "Gazetecilik": "olojisi alanında doklora yapıyor olmak. Gazetecilik, Halkla İlişkiler ve Tanıtım, Halkla İlişkiler ve",
+     "Halkla İlişkiler ve Tanıtım": "nda doklora yapıyor olmak. Gazetecilik, Halkla İlişkiler ve Tanıtım, Halkla İlişkiler ve Reklamcılık, Radyo, Televizy",
+     "Halkla İlişkiler ve Reklamcılık": "zetecilik, Halkla İlişkiler ve Tanıtım, Halkla İlişkiler ve Reklamcılık, Radyo, Televizyon ve Sinema, Yeni Medya ve İleti",
+     "Sinema": "er ve Reklamcılık, Radyo, Televizyon ve Sinema, Yeni Medya ve İletişim, İletişim ve Tasarımı, Gö",
+     "Yeni Medya ve İletişim": "klamcılık, Radyo, Televizyon ve Sinema, Yeni Medya ve İletişim, İletişim ve Tasarımı, Görsel İletişim Tasarımı B",
+     "İletişim": "zyon ve Sinema, Yeni Medya ve İletişim, İletişim ve Tasarımı, Görsel İletişim Tasarımı Bölümü lisa",
+     "Görsel İletişim Tasarımı": "edya ve İletişim, İletişim ve Tasarımı, Görsel İletişim Tasarımı Bölümü lisans mezunu olup bu alanların birinde en",
+     "Yazılım Mühendisliği": "n az tezli yüksek lisans yapmış olmak. -Yazılım Mühendisliği Bölümü lisans mezunu olup Yazılım Mühendisliği An",
+     "Adli Bilişim Mühendisliği": "o Mühendisliği, o Yazılım Mühendisliği, Adli Bilişim Mühendisliği | Bilişim Sistemleri Mühendisliği, Sibeı Güvenlik",
+     "Bilişim Sistemleri Mühendisliği": "hendisliği, Adli Bilişim Mühendisliği | Bilişim Sistemleri Mühendisliği, Sibeı Güvenlik alanlarının birinde tezli yüksek",
+     "Uluslararası İlişkiler": "yetkili eğitim merkezinden kanıtlamak. Uluslararası İlişkiler, İngilizce Mütercii ve Tercümanlık, İngiliz Dili",
+     "İngilizce": "den kanıtlamak. Uluslararası İlişkiler, İngilizce Mütercii ve Tercümanlık, İngiliz Dili ve Lidebiya",
+     "İngiliz Dili": "ler, İngilizce Mütercii ve Tercümanlık, İngiliz Dili ve Lidebiyatı Çeviribilimi lisans mezunu olup bi",
+     "İktisat": "nında en az 5 yıl deneyime sahip olmak, İktisat Bölümü lisans mezunu olup en az tezli yüksek lisa",
+     "Sosyal Bilimler": "(Uygulamal Birim) 70 | 85 26055 Bingöl Sosyal Bilimler MYO Pazarlama ve Reklamcılık F-Ticarel ve Pazarla",
+     "Pazarlama ve Reklamcılık": "0 | 85 26055 Bingöl Sosyal Bilimler MYO Pazarlama ve Reklamcılık F-Ticarel ve Pazarlama 5 Öğretim Görevlisi 70 - B",
+     "Pazarlama": "O Pazarlama ve Reklamcılık F-Ticarel ve Pazarlama 5 Öğretim Görevlisi 70 - BAŞVURU/ÖN DEĞERLENDİRME"
+    },
+    "bk": [
+     "Veteriner",
+     "Bilgisayar",
+     "Güvenlik",
+     "Eğitim",
+     "Yabancı Dil",
+     "Fotoğraf"
+    ],
+    "l": "işim, İletişim ve Tasarımı, Görsel İletişim Tasarımı Bölümü lisans mezunu olup bu alanların birinde en az tezli yüksek lisans yapmış",
+    "y": [
+     35,
+     "doldurmamis",
+     1
+    ],
+    "ek": {
+     "bİktisat": [
+      "sertifika"
+     ]
+    },
+    "o": [
+     "sertifika",
+     "deneyim",
+     "dil"
+    ]
    }
   },
   {
@@ -8180,7 +8846,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-23.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=MUE6Xf0tEPxaHyFmYD6gX1k%2fAslFEGxTtlWaAtZh0kWHBe7zeSxQ7V6%2b5HDypzCJ0BNGX2B2RwM62yNF9XALd7Ht88HUggrc0P%2feb9vTMhArxAzqCX5zvVG9xOZAjiqh",
    "kontrol_edildi": false,
    "metin": "672a52d5366c",
@@ -8219,7 +8885,8 @@
      "doldurmamis",
      0
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -8231,7 +8898,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-23.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=X%2bvH8viQSG2J0JO0gMCNyCHAr7hW6rbXFYSnNiL%2f0x2Qihs2LQUnb6xY0%2bbZuRNlrkdBRf21YgetXmeo7PaN%2fGp9wgoZJhkGbUOCkQEkMm4JimRf60hUXL04wwqufIvu",
    "kontrol_edildi": false,
    "metin": "4c9d310c3f0f",
@@ -8274,7 +8941,8 @@
      "Turizm"
     ],
     "f": "BÖLÜM PROGRAM UNVAN DER. ADET İLANDA ARANAN ÖZEL ŞARTLAR NO İKTİSADİ VE İDARİ BİLİMLER İKTİSAT Makro İktisat alanında doçent ünvanı almış olup gelişme ekonomisi ve bölgesel iktisat 1 PROFESÖR 1 1 FAKÜLTESİ İKTİSADİ GELİŞME VE ULUSLARARASI İKTİSAT alanlarında bilimsel çalışmalar yapm"
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -8571,7 +9239,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-15",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-16.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=h3sD6Ghb3aRRTPRbydm6tnKXcT%2fjHZ9GKoBKC7J9jZ4tVfRSn4Ll1blkw0sTVKDpnqR5%2f5AXOalqhmDWQ2aWQMMmxhizPgdXN9Ft1SsasSpvX7i%2bVZqEJW%2fJ1b7z1KXJ",
    "kontrol_edildi": false,
    "metin": "51dfc9e08994",
@@ -8672,7 +9340,8 @@
      "sertifika",
      "deneyim"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -8684,14 +9353,15 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-17.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=upOMkYE1wIdi0qHWivcVz51UZ4Ka8q5Le7e20F5RGt3oQEY5sz2ct79YnuCnahNtVhzSubXUMQdcqLN1aoZpzSLait0kyX2uW34wsEl6h3oGZJ9smfy1ILUj%2bdrnvprX",
    "kontrol_edildi": false,
    "metin": "74a85398bb0e",
-   "mk": "pdf",
+   "mk": "rg",
+   "rgk": 1,
    "sart": {
     "v": 37,
-    "bos": 1
+    "dis": 1
    }
   },
   {
@@ -8704,11 +9374,12 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-17.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=iNX%2fuPQmgIXDdckB4KKzcsbo0INTS8QzQppwhjZ5Oj23Vx50UjmpHrxnBcldABmr4D1C2doWm%2b7F2hD1KwCALaRbJVsaiQyd%2bWmewOds%2fax1rJoFXrwduIu2dVmf%2f1oK",
    "kontrol_edildi": false,
    "metin": "fb98fb6d0580",
-   "mk": "pdf",
+   "mk": "rg",
+   "rgk": 1,
    "sart": {
     "v": 37,
     "bos": 1
@@ -9169,14 +9840,37 @@
    "bas": "2026-12-31",
    "bit": "2027-01-15",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-28.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Q%2fC%2fxbIPKVTnwvle2G%2bbRilTa%2fdJelIn8aTFw2UQYIBq0zt7dk0yfcVKBG9Fm4zF8xcW%2fIwHrAJSkiz0Jsfj%2fab9o1EtlLPXTOplQa1g4ACcKPfLXErWYXZZsQG4myLC",
    "kontrol_edildi": false,
    "metin": "0c2a5c243845",
-   "mk": "pdf",
+   "mk": "rg",
+   "rgk": 1,
    "sart": {
     "v": 37,
-    "bos": 1
+    "b": {
+     "İngiliz Dili ve Edebiyatı": "RESİ 2026- AGI Yabancı Diller Fakültesi İngiliz Dili ve Edebiyatı Bölümü İngiliz Dili ve Edebiyatı Ana Bilim Dalı I",
+     "İslam Bilimleri": ".tr/ 2026- AG2 İlahiyat Fakültesi Temel İslam Bilimleri Bölümü \"Tasavvuf Ana Bilim Dalı 7 Araştırma Görev",
+     "İlahiyat": "im Dalı 7 Araştırma Görevlisi 70 7MSÖZ) Ilahiyat veya Islami İlimler Fakültesi mezunu olmak. Tasav",
+     "Bilgisayar Mühendisliği": "örevlisi (Uygulamalı Birim) 65 70 (SAY) Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendi",
+     "Yazılım Mühendisliği": "m) 65 70 (SAY) Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Oo Yapay Oo Zek",
+     "Bilişim Sistemleri Mühendisliği": "yar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Oo Yapay Oo Zekâ Mühendisliği bölümünden lisans",
+     "İşletme": "disliği, o Yapay (o Zoka Mühendisliği o İşletme (o veya Yönetim alanlarından ( birinde https://pd",
+     "Grafik": "ans bölümlerinden birinden mezun olmak, Grafik 'Tasarım veya Görsel İletişim Tasarımı bölümlerin",
+     "Tasarım": "mlerinden birinden mezun olmak, Grafik 'Tasarım veya Görsel İletişim Tasarımı bölümlerinin birind",
+     "Görsel İletişim Tasarımı": "inden mezun olmak, Grafik 'Tasarım veya Görsel İletişim Tasarımı bölümlerinin birinden yüksek lisans mezunu olmak."
+    },
+    "bk": [
+     "Yabancı Dil",
+     "Fotoğraf",
+     "Sosyal Güvenlik",
+     "Yönetim",
+     "Eğitim"
+    ],
+    "l": "I 7 Araştırma Görevlisi 85 7MSÖZ) İngiliz Dili ve Edebiyatı lisans mezunu olmak, İngiliz Dili ve Edebiyatı veya İngiliz Dili Eğitimi",
+    "o": [
+     "deneyim"
+    ]
    }
   },
   {
@@ -9189,14 +9883,53 @@
    "bas": "2026-12-31",
    "bit": "2027-01-15",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-28.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=etvGltXeW82xdD2W3dAg%2fPfBcUMHJdksezgsIlb9n6EF2aR4O%2fAJ6jA4PSQ8v9cii495BtAqA9UGQUQWBQY9eYVvtOuoRb168TjygOrtWK%2f5g497SZfK%2fK%2bUQjCYOxdS",
    "kontrol_edildi": false,
    "metin": "b05ceda4a924",
-   "mk": "pdf",
+   "mk": "rg",
+   "rgk": 1,
    "sart": {
     "v": 37,
-    "bos": 1
+    "b": {
+     "Sosyal Bilimler": "89 sayılı kararı ile belirlenen “Ankara Sosyal Bilimler Üniversitesi Kuzey Kıbrıs Yerleşkesi Öğretim Üyel",
+     "Hukuk": "ltesi Kamu Hukuku Bölümü Milletlerarası Hukuk Ana Bilim Dalı (Kuzey Kıbrıs Yerleşkesi Rektörlüğ",
+     "Siber Güvenlik": "erarası Tahkim, Elektronik Yargılama ve Siber Güvenlik, Amerikan İllas Ilukuku. Karsılasırmalı Delil Ilu",
+     "İslam Bilimleri": "vapmıs olmak. İlahiyat Fakültesi Temel İslam Bilimleri Bölümü Hadis Ana Bilim Dalı Profesör Doktora ve d",
+     "İşletme": "mıs olmak. Siyasal Bilgiler Fakültesi » Işletme Bölümü Üretim Yönetimi ve Pazarlama Ana Bilim Dal",
+     "Üretim": "sal Bilgiler Fakültesi » Işletme Bölümü Üretim Yönetimi ve Pazarlama Ana Bilim Dalı Profesör 1 I",
+     "Pazarlama": "esi » Işletme Bölümü Üretim Yönetimi ve Pazarlama Ana Bilim Dalı Profesör 1 I Envanter Yönetimi, Fi",
+     "Siyaset Bilimi ve Kamu Yönetimi": "rında akademik çalışmalar vapmıs olmak. Siyaset Bilimi ve Kamu Yönetimi Bölümü Siyaset ve Sosyal Bilimler Ana Bilim Dalı",
+     "Siyaset Bilimi": "er Ana Bilim Dalı Profesör Doçentliğini Siyaset Bilimi alanından almış olmak. Kadın Çalışmaları, Karşıla",
+     "Kamu Yönetimi": "na Bilim Dalı Profesör I 1 Doçentliğini Kamu Yönetimi alanında almış olmak. Kamu Yöneliminde Stratejik",
+     "Performans": "öneliminde Stratejik Yönetim, Liderlik, Performans Yönetimi, Kamu Yönetiminde Etik, Katılım ve Yönet",
+     "Yerel Yönetimler": "Kentleşme Politikaları, Çevre Yönetimi, Yerel Yönetimler, İklim Değişikliği ve Su Yönetimi alanlarında aka",
+     "İktisat": "rında akademik çalışmalar yapmış olmak. İktisat Bölümü İktisadi Gelişme ve Uluslararası İktisat A",
+     "İstatistik": "alı Doktor Öğretim Üyesi 1 1 Uygulamalı Istatistik, Simülasyon Bazlı Hesaplamalı — İstatistik, (Meka",
+     "Uluslararası İlişkiler": "ında akademik çalışmaları yapmıs olmak. Uluslararası Ilişkiler Bölümü Uluslararası Siyaset Ana Bilim Dalı Doktor",
+     "Sosyoloji": "ak. Sosyal ve Beşeri Bilimler Fakültesi Sosyoloji Bölümü Kurumlar Sosyolojisi Ana Bilim Dalı Profes",
+     "Türk Dili ve Edebiyatı": "rında akademik çalışmalar yapmış olmak. Türk Dili ve Edebiyatı Bölümü Türk Halk Edebiyatı Ana Bilim Dalı Profesö",
+     "Türk Halk Bilimi": "Doçentliğini Türk Ilalk Mdebiyatı veya Türk Halk Bilimi alanında almış olmak. Halk Kültürünün Müzelerde T",
+     "Psikoloji": "rında akademik calısmalar yapmıs olmak. Psikoloji Bölümü Sosyal Psikoloji Ana Bilim Dalı (Kuzey Kıb",
+     "İngiliz Dili ve Edebiyatı": "yapmış olmak. Yabancı Diller Fakültesi Ingiliz Dili ve Edebiyatı Bölümü Profesör I Doçentliğini Ingiliz Dili ve Ed",
+     "Arapça Mütercim ve Tercümanlık": "s olmak. Mütercim ve Tercümanlık Bölümü Arapça Mütercim ve Tercümanlık Ana Bilim Dalı Doktor Öğretim Üyesi 1 3 Arapça Mü"
+    },
+    "bk": [
+     "Bilgisayar",
+     "Yabancı Dil",
+     "Fotoğraf",
+     "Sosyal Güvenlik",
+     "Güvenlik",
+     "Elektronik",
+     "Makine",
+     "Yönetim Bilimleri",
+     "Yönetim",
+     "Çevre",
+     "Sosyal",
+     "Rehberlik"
+    ],
+    "f": "orum Gelenekleri alanında akademik calısmalar vapmıs olmak. Siyasal Bilgiler Fakültesi » Işletme Bölümü Üretim Yönetimi ve Pazarlama Ana Bilim Dalı Profesör 1 I Env",
+    "l": "alı Doktor Öğretim Üyesi 1 3 Arapça Mütercim ve Tercümanlık lisans mezunu olmak, Arapça Mütercim ve Tercümanlık veya Çeviri ve Kültür"
    }
   },
   {
@@ -9410,7 +10143,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-18",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-15.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2bSCMX4uwRzg2TJzdk%2fNqbQ58SMXHO480Mwd4xpwpXpyAM1RBrmiirUGvicCgHdqpSftjKevcXp0xzQdgPvxwuEZ6PpLlvjTWSW9KRJ6CeNyxCrUwvCaudLlbySWZcphE",
    "kontrol_edildi": false,
    "metin": "ddeb1d9f6f0c",
@@ -9449,7 +10182,8 @@
      "doldurmamis",
      0
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -9746,7 +10480,7 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-11.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=QM88g2qLyxnDFtXk99h2Y%2b6zEOof%2bE4W3B03Qd5Mk7Sa75MBIaiFNgr7U2Gj9E164fW34BGkn97PI%2bdeISUEKsPKKDyi2GMLQgKtI34xftNpGi7ni6OhEHF2Ni5Yb0r9",
    "kontrol_edildi": false,
    "metin": "c69eeca487be",
@@ -9787,7 +10521,8 @@
     "o": [
      "sertifika"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-31",
@@ -10341,7 +11076,7 @@
    "bas": "2026-12-30",
    "bit": "2027-01-13",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-53.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=uMudAzFsoWDKzaYH%2bvtgrK2Qd4AgDEp1hbPsV5xd6JgbaD%2fQ79dDjWVc5hf5%2bQ8TpAespxQqMOd8TJkIHLeTBc0ZqLHZnx9sWcPkcNzqCFNkumAgTTfsAWOGKs7vvrcG",
    "kontrol_edildi": false,
    "metin": "5826ff027241",
@@ -10382,7 +11117,8 @@
     ],
     "f": "Başkanlığı, Doktor Öğretim Üyesi kadroları için Fen, Hukuk, İktisadi ve İdari Bilimler, Kültür ve Sosyal Bilimler ve Mühendislik Fakülteleri Dekanlıkları. Profesör ve Doçent kadrosuna* başvuracaklar için: -Adayların",
     "l": "onularında bilimsel çalışmalar yapmış olmak. İşletme Bölümü lisans mezunu olmak. Yüksek lisans ve doktorasını İktisadi ve İdari Dokto"
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-30",
@@ -11112,7 +11848,7 @@
    "bas": "2026-12-30",
    "bit": "2027-01-13",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-50.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RFKWEwtYREjI5IK8qJD9M1qcqnz9P2gmi0df8%2bJuVFM4POqTfJ%2fb6GJAO8UshaiEgYWzfdZT12IDSZk4xaXQTdvdRSnZCpfs4MF%2bi7usx49zFpoPcEOfowQcwfYHIjXL",
    "kontrol_edildi": false,
    "metin": "054c98742947",
@@ -11199,7 +11935,8 @@
      "Bilgisayar",
      "Makine"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-30",
@@ -11211,7 +11948,7 @@
    "bas": "2026-12-30",
    "bit": "2027-01-13",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-48.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=4zMcdlL4meTitip5WvBZ64V0YcDqwb7HInkYnyzed%2bj2VBW%2bMEGCGn1ot5ZB%2f2o2g4ZwM3vVyFz0dzLJFswEYk6uUoPwbxJtOjgDaPd6tsL33qVNEZ6jYkqgbHJD7MU0",
    "kontrol_edildi": false,
    "metin": "a85b340b6020",
@@ -11258,7 +11995,8 @@
     "o": [
      "deneyim"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-30",
@@ -11308,7 +12046,7 @@
    "bas": "2026-12-30",
    "bit": "2027-01-13",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-49.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=wwowm8kYGXep69mamNSVChXvR7u9M7os121qjWr7c0jaiYVspNh%2bqYgg4XEY0UTOnEPqVM8zG%2b2Ji1WDBjCWpFiTolmnQa2RpNUgdj7JwT66Ot09Fl1%2bd3hneqOOPJSP",
    "kontrol_edildi": false,
    "metin": "f6aca0047295",
@@ -11350,7 +12088,8 @@
      "Elektronik",
      "Muhasebe"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-30",
@@ -11362,7 +12101,7 @@
    "bas": "2026-12-30",
    "bit": "2027-01-13",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-49.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=cfCAvSqRN%2bPIkjFVt%2fPdjhCDvoj4vGszKmaCF5hexRattFcm9tFzUtW%2fjNzKyO5LkhThoV%2btqiv7f71BNr0QhEWK8BFD6YPC4s%2fRPSFSxvl5gL%2flaRPmTZP1nWeloqmn",
    "kontrol_edildi": false,
    "metin": "76a0f0da5bd3",
@@ -11394,7 +12133,8 @@
      "Tarih"
     ],
     "l": "Fakültesi Bilgisayar Mühendisliği veya Yazılım Mühendisliği lisans mezunu olmak, Teknoloji Fakültesi Bilgisayar Mühendisliği Bölümü 2"
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-30",
@@ -11406,7 +12146,7 @@
    "bas": "2026-12-30",
    "bit": "2027-01-15",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-47.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ityosmOktIl6eCqQyVq8Vq%2bRQA3u72lkR9Yk51K1DOL4y3s6XkukU0mq5vLrPXV3PFwB0Y04NkZZVlR2kvoeyNWsNeXWse0RK8S0QIkmdxpgEHJRLIcDSiMSPx9%2frDHi",
    "kontrol_edildi": false,
    "metin": "ff82e41108e2",
@@ -11467,7 +12207,8 @@
     "o": [
      "dil"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-30",
@@ -11479,7 +12220,7 @@
    "bas": "2026-12-30",
    "bit": "2027-01-15",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-82.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=6IDsSU%2b8yjaNJ%2fo%2frWVga1IwL4J62Yc9vwLPi7SAq%2fxt59ZynJb5kLoVSS3DwIaZDpniC8wf2B%2fzSECLhIZNcPKtq53sfPV3B1BYSWouZl8%2fSw%2bsTCVHIC3bfYY9vsZE",
    "kontrol_edildi": false,
    "metin": "77e6229f317c",
@@ -11499,7 +12240,8 @@
      "Personel"
     ],
     "l": "ik Uygulamalı Birim Görevlisi 5 1 70 50 Mühendisliği Bölümü Lisans Mezunu Olmak. İlgili (Yenilenebilir Enerji ve Batarya Teknolojiler"
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-30",
@@ -12292,7 +13034,8 @@
       }
      }
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-30",
@@ -12628,14 +13371,32 @@
    "bas": "2026-12-30",
    "bit": "2027-01-13",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-40.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=gC9xIObAF8X5jMubs69PFyUDfIdfNZzTd40xP8RwuZS2yma3kgUipJ3wc3PUKMqnTWnU%2f%2fFU6L%2fyjvC1mQlhMvj1KxaZphHMwAvAvD02kOJ5VZuv0JfgDPDJkmew8EbA",
    "kontrol_edildi": false,
    "metin": "529b8ddf0fdf",
-   "mk": "pdf",
+   "mk": "rg",
+   "rgk": 1,
    "sart": {
     "v": 37,
-    "bos": 1
+    "b": {
+     "Fizyoterapi": "Bilimleri Fakültesi Kas İskelet Öğretim Fizyoterapi ve | Fizyoterapisi Görevlisi Rehabilitasyon ve (U",
+     "Fizyoterapi ve Rehabilitasyon": "amalı Rehabilitasyon Birim) 1 ©) SAY 70 Fizyoterapi ve rehabilitasyon lisans mezunu olmak. Fizyoterapi ve rehabilitasyo",
+     "Kamu Yönetimi": "lamalı Üzere ii Birim) il SAY SÖZ EA 70 Kamu yönetimi bölümü lisans mezunu olup, aynı alanda tezli yüks",
+     "Endüstri Mühendisliği": "Uygulamalı Birim) 1 3 1 5 SAY 70 SAY 70 Endüstri mühendisliği lisans mezunu olup aynı alanda en az tezli yüksek",
+     "Moleküler Biyoloji": "i sonrası yükseköğretim 50 kurumlarının moleküler biyoloji laboratuvarlarında hücre kültürü uygulamalarına i",
+     "Biyokimya": "70 Sağlık alanında lisans mezunu olmak. Biyokimya alanında en az tezli yüksek lisans yapmış olmak.",
+     "Sağlık Bilimleri": "ve İletişim Bilgileri Rektörlük Kütahya Sağlık Bilimleri Universitesi Rektörlüğü Personel Daire Başkanlığı"
+    },
+    "bk": [
+     "Veteriner",
+     "İletişim",
+     "Yabancı Dil"
+    ],
+    "l": "bilitasyon Birim) 1 ©) SAY 70 Fizyoterapi ve rehabilitasyon lisans mezunu olmak. Fizyoterapi ve rehabilitasyon alanında en 59 |Z tezl",
+    "o": [
+     "deneyim"
+    ]
    }
   },
   {
@@ -12648,14 +13409,31 @@
    "bas": "2026-12-30",
    "bit": "2027-01-13",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-40.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=huMy9eRsPIHvwvt67XPx5MEDd1x7DUy2eLEIHZgWBOn8NH2xpKGQPYv%2fUZawNPn1HzYqEEaoUolE5ZfLHLz5OHob2o4e4gkqWZVM4wNjUllig7K91r6F82s4kApxm7ZE",
    "kontrol_edildi": false,
    "metin": "cadb7bff5e4f",
-   "mk": "pdf",
+   "mk": "rg",
+   "rgk": 1,
    "sart": {
     "v": 37,
-    "bos": 1
+    "b": {
+     "Cerrahi": "alışmalar yapmış olmak. 3 Tıp Fakültesi Cerrahi Tıp Bilimleri Genel Cerrahi Doçent 1 1 Genel cerr",
+     "Hemşirelik": "ıs olmak. 12 Sağlık Bilimleri Fakültesi Hemşirelik Çocuk Sağlığı ve Hastalıkları Hemşireliği Doçent",
+     "Ergoterapi": "bulunmak. 16 Sağlık Bilimleri Fakültesi Ergoterapi Ergoterapi Dr.Öğr Üyesi 1 5 Ergoterapi bölümü lis",
+     "Ebelik": "sı olmak. 18 Sağlık Bilimleri Fakültesi Ebelik Ebelik Dr.Öğr Üyesi 1 5 Ebelik lisans mezunu olup",
+     "Dil ve Konuşma Terapisi": "endirmek. 20 Sağlık Bilimleri Fakültesi Dil ve Konuşma Terapisi Dil ve Konuşma Terapisi Dr.Öğr.Üyesi 1 3 Yüksek l",
+     "Moleküler Biyoloji ve Genetik": "Mühendislik ve Doğa Bilimleri Fakültesi Moleküler Biyoloji ve Genetik Moleküler Biyoloji ve Genetik Dr.Öğr.Üyesi 1 5 Mo"
+    },
+    "bk": [
+     "Sanat",
+     "Yönetim"
+    ],
+    "l": "si Ergoterapi Ergoterapi Dr.Öğr Üyesi 1 5 Ergoterapi bölümü lisans mezunu olup, aynı alanda yüksek lisans ve doktora yapmış olmak. Ps",
+    "o": [
+     "sertifika",
+     "deneyim"
+    ]
    }
   },
   {
@@ -13009,7 +13787,7 @@
    "bas": "2026-12-30",
    "bit": "2027-01-13",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-33.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=VzuAg8uniPDOpIDs5dVWEKcYAG%2b%2bCOzQT99g3URmWT3bllqzq52FU2TdqoIBTHoIG2vVCji09AQpmcDULWVE7OwIxjtS5I7T%2fO8auRZ14TPgwiGq5dG3DErpI9R0R6ju",
    "kontrol_edildi": false,
    "metin": "3eb70c2618fd",
@@ -13038,7 +13816,8 @@
      "Tarım",
      "Makine"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-30",
@@ -14823,7 +15602,7 @@
    "bas": "2026-12-30",
    "bit": "2027-01-13",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-20.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=8r%2f6LjvagDjWs44o%2f8dE9w0JPykzmk8uXhi1bshXmRKI8BMoLW%2bpjbQYPdOjUGkzGkzCE7xkJYcJwczEbKTk%2f0%2bkw3wfz8snJLo7Vs79iYOAqZ20co194tTg%2bbT%2bhglw",
    "kontrol_edildi": false,
    "metin": "49815dda960b",
@@ -14874,7 +15653,8 @@
       "zi"
      ]
     }
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-30",
@@ -14886,7 +15666,7 @@
    "bas": "2026-12-30",
    "bit": "2027-01-13",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-20.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=0DcdiS08usJQxlftj9%2bCzA4VGgBOP2HBU2qGoUzJLAzxf1RDayt2bAUW59SP30ahT3qEg%2fY1DFDqbu46Xh%2fQ%2fNLhMdPCB0peIN4EWBVaMe14eFnufXCdcQTKo0LSehAp",
    "kontrol_edildi": false,
    "metin": "97d3daac5476",
@@ -14950,7 +15730,8 @@
      "sertifika",
      "deneyim"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-30",
@@ -15077,7 +15858,7 @@
    "bas": "2026-12-30",
    "bit": "2027-01-13",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-18.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Q3RHB1yFQi2XGSXupYjw9XdRFlrpxQIM0jv%2fYnyaVHfG8E8fHY%2f23D7vMECihab7Q7RS1V1%2bUQ3pW9wL4VuB8WudpRoXZzQ0tkBkqh0CxWSUgoW5KqAsbIcwzLlmUpz0",
    "kontrol_edildi": false,
    "metin": "0196351f8b59",
@@ -15112,7 +15893,8 @@
     "o": [
      "deneyim"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-30",
@@ -15124,7 +15906,7 @@
    "bas": "2026-12-30",
    "bit": "2027-01-13",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-18.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=NA9ltm2MwwoGzFYf5IEs7eKWOARjIJNGJE0v96wCkPVRPLzLb7Y7%2fxZNVKCbR%2fJnk9Ct2qTAaqkaF6W9wb%2fzBv6W1OX1G1tVtLl9mhsvOZ0VEfa9XsohnKMd2a1R5jPi",
    "kontrol_edildi": false,
    "metin": "8022a51f1aef",
@@ -15170,7 +15952,8 @@
     "o": [
      "deneyim"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-30",
@@ -15586,7 +16369,7 @@
    "bas": "2026-12-30",
    "bit": "2027-01-13",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-15.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=e1wb3SiN5YnNW2YjTLNyCMKdxnOZk9oYdigMZNBH8806UcY0wVysc0j0SD2hCMD9j5XgFTydt2Wd9o2e7I30NYXbuOpG4vTdAXg%2bH5QbQsqHRSgxSQA7puzYZry5R%2bJO",
    "kontrol_edildi": false,
    "metin": "074832bc5284",
@@ -15627,7 +16410,8 @@
     "o": [
      "deneyim"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-30",
@@ -15639,7 +16423,7 @@
    "bas": "2026-12-30",
    "bit": "2027-01-20",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-15.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=1y6iNf9kFH%2bihoUSusHp3D9VcQj2IUNCV0bcWaOEDX5Q4Shl4t%2fP9ZvoDxo%2f%2bQWOzjeBtmrmw3YFCL5Hpv43OmrkRjSQn0uCTDk30bXQTAQTlKRSHqEjtGwu7eOEuyse",
    "kontrol_edildi": false,
    "metin": "bb2a2b2cef52",
@@ -15663,7 +16447,8 @@
      "Muhasebe",
      "Çevre"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-30",
@@ -16586,6 +17371,83 @@
   },
   {
    "tarih": "2026-12-29",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Recep Tayyip Erdoğan Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Recep Tayyip Erdoğan Üniversitesi Rektörlüğünden: ÖĞRETİM ELEMANI ALIM İLANI Genel Bilgiler 2547 sayılı Kanun ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav İle Giriş Sınavlarına İlişkin Usul ve Tisaslar TTakkında Yönetmelik uyarınca Üniversitem",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-12.pdf",
+   "metin": "b988bcb27020",
+   "kontrol_edildi": false,
+   "sart": {
+    "v": 37,
+    "b": {
+     "Bilgisayar Mühendisliği": "02618 MÜHENDİSLİK VE MİMARLIK FAKÜLTESİ BİLGİSAYAR MÜHENDİSLİĞİ BILGISAYAR DONANIMI ANA RİTİM DATT ARAŞTIRMA GÖRE",
+     "Bilgisayar Donanımı": "ARLIK FAKÜLTESİ BİLGİSAYAR MÜHENDİSLİĞİ BILGISAYAR DONANIMI ANA RİTİM DATT ARAŞTIRMA GÖREVLİSİ 1 4 SAY/70 50",
+     "Gastronomi ve Mutfak Sanatları": "ŞARTI 2026/40 ARDEŞEN TURİZM FAKÜLTESİ GASTRONOMİ VE MUTFAK SANATLARI GASTRONOMİ VE MUTFAK SANATLARI ANA BİLİM DALI PRO",
+     "Eğitim Bilimleri": "yapmış olmak. 2026/41 EĞİTİM FAKÜLTESİ EĞİTİM BİLİMLERİ REHBERLİK VE PSİKOLOJİK DANIŞMANLIK ANA BİLİM DAL",
+     "Rehberlik ve Psikolojik Danışmanlık": "26/41 EĞİTİM FAKÜLTESİ EĞİTİM BİLİMLERİ REHBERLİK VE PSİKOLOJİK DANIŞMANLIK ANA BİLİM DALI PROFESÖR ı Rehberlik ve Psikolojik",
+     "Makine Mühendisliği": "N VE İMALAT ANA BİLİM DALI PROFESÖR 1 1 Makine Mühendisliği alanında doçent ünvanı almış olup hafil alaşımlar",
+     "Psikolojik Danışmanlık ve Rehberlik": "MANLIK ANA BİLİM DALI DOÇENT ı Tiğitnde Psikolojik Danışmanlık ve Rehberlik alanında doklora yapımış olup Rehberlik ve Psikol",
+     "Kimya": "ş olmak. 2026/49 TEN EDEBİYAT FAKÜLTESİ KİMYA ORGANİK KİMYA ANA BİLİM DALI DOÇENT ı ı Kimya ala",
+     "Fizik Tedavi ve Rehabilitasyon": "çalışmalar yapmış olmak 2026/50 GÜNEYSU FIZIK TEDAVİ VE REHABİLİTASYON YÜKSEKOKULU FİZYOTERAPİ VE REHABİLİTASYON MUSKULO",
+     "Fizyoterapi ve Rehabilitasyon": "IK TEDAVİ VE REHABİLİTASYON YÜKSEKOKULU FİZYOTERAPİ VE REHABİLİTASYON MUSKULOSKELETAL FİZYOTERAPİ ANA BİLİM DALI DOÇENT",
+     "Fizyoterapi": "ERAPİ VE REHABİLİTASYON MUSKULOSKELETAL FİZYOTERAPİ ANA BİLİM DALI DOÇENT ı 1 Fizyoterapi ve Rehabili",
+     "Beslenme ve Diyetetik": "mak. 2026/51 SAĞLIK BİLİMLERİ FAKÜLTESİ BESLENME VE DİYETETİK BESLENME VE DİYETETİK ANA BİLİM DALI DOÇENTİ ı ı",
+     "Beslenme": "VE DİYETETİK ANA BİLİM DALI DOÇENTİ ı ı Beslenme ve Diyeletik alanında doçent ünvanı almış olup di",
+     "Biyokimya": "TIP FAKÜLTESİ TEMEL TIP BİLİMLERİ TIBBİ BİYOKİMYA ANA BİLİM DALI DOÇENT 1 1 Tıbbi Biyokimya alanınd",
+     "Veri Bilimi ve Analitiği": "LGİSAYAR VE BİLİŞİM BİLİMLERİ FAKÜLTESİ VERİ BİLİMİ VE ANALİTİĞİ İSTATİSTİK VE VERİ ANALITIĞI ANABİLİM DALI ©) DOK",
+     "İstatistik": "LERİ FAKÜLTESİ VERİ BİLİMİ VE ANALİTİĞİ İSTATİSTİK VE VERİ ANALITIĞI ANABİLİM DALI ©) DOKTOR ÖĞRETİM",
+     "Yazılım Mühendisliği": "TİM ÜYESİ 2 13 Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Kontrol ve Bilg",
+     "Bilişim Sistemleri Mühendisliği": "yar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Kontrol ve Bilgisayar Mühendisliği, Matematik Mü",
+     "Kontrol ve Bilgisayar Mühendisliği": "sliği, Bilişim Sistemleri Mühendisliği, Kontrol ve Bilgisayar Mühendisliği, Matematik Mühendisliği, Bilgisayar Teknolojisi v",
+     "Matematik Mühendisliği": "ği, Kontrol ve Bilgisayar Mühendisliği, Matematik Mühendisliği, Bilgisayar Teknolojisi ve Bilişim Sistemleri, Ma",
+     "Bilgisayar Teknolojisi ve Bilişim Sistemleri": "r Mühendisliği, Matematik Mühendisliği, Bilgisayar Teknolojisi ve Bilişim Sistemleri, Matematik ve Bilgisayar Bilimleri, Bilgisayar Bi",
+     "Matematik ve Bilgisayar Bilimleri": "ayar Teknolojisi ve Bilişim Sistemleri, Matematik ve Bilgisayar Bilimleri, Bilgisayar Bilimleri, Bilişim Sistemleri ve Tekn",
+     "Bilgisayar Bilimleri": "eri, Matematik ve Bilgisayar Bilimleri, Bilgisayar Bilimleri, Bilişim Sistemleri ve Teknolojileri, İstatistik",
+     "Bilişim Sistemleri ve Teknolojileri": "isayar Bilimleri, Bilgisayar Bilimleri, Bilişim Sistemleri ve Teknolojileri, İstatistik veya Yönetim Bilişim Sistemleri lisan",
+     "Yönetim Bilişim Sistemleri": "mleri ve Teknolojileri, İstatistik veya Yönetim Bilişim Sistemleri lisans mezunu olup bu alanlardan birinde doktora",
+     "Özel Eğitim": "ı almış olmak. 2026/56 EĞİTİM FAKÜLTESİ ÖZEL EĞİTİM İŞİTME ENGELLİLER EĞİTİMİ ANA BİLİM DALI DOKTOR Ö",
+     "Eskiçağ Tarihi": "k. 2026/57 TEN EDTBİYAT TAKÜLTESİ TARİN ESKİÇAĞ TARİHİ ANA BİLİM DALI DOKTOR ÖĞRETİM ÜYESİ ı 3 Tarih Böl",
+     "Tarih": "ANA BİLİM DALI DOKTOR ÖĞRETİM ÜYESİ ı 3 Tarih Bölümü lisans mezunu olup Eskiçağ Tarihi Programı",
+     "Bilgisayar": "26/59 MÜHENDİSLİK VE MİMARLIK FAKÜLTESİ BİLGİSAYAR MÜTTENDİSLİĞİ BİLGİSAYAR DONANIMI ANA BİLİM DALI",
+     "Elektrik-Elektronik Mühendisliği": "ÜYTSİ 1 1 Bilgisayar Mühendisliği veya Elektrik- Elektronik Mühendisliği lisans mezunu olup Bilgisayar Mühendisliği alanın",
+     "Mimarlık": "ra yapıınş olak. 2026/61 MÜHENDİSLİK VE MİMARLIK TAKÜLTESİ MÜHENDİSLİĞİ KONSTRÜKSİYON VE İMALAT AN",
+     "Cerrahi": "P FAKÜLTESİ CERRAHİ TIP BİLİMLERİ GENEL CERRAHİ ANA BİLİM DALI DOKTOR ÖĞRTTİM ÜYESİ İlgili alanda",
+     "İşletme": "k) 1 KPSS P3 Yükseköğretim Kurumlarının İşletme, İktisat, Maliye, İşlelme- Maliye, İşletme ve Mal",
+     "İktisat": "P3 Yükseköğretim Kurumlarının İşletme, İktisat, Maliye, İşlelme- Maliye, İşletme ve Maliye, Mali",
+     "Maliye": "köğretim Kurumlarının İşletme, İktisat, Maliye, İşlelme- Maliye, İşletme ve Maliye, Maliye-Muhas",
+     "Kamu Yönetimi": "ye, İşletme ve Maliye, Maliye-Muhascbe, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi, Uluslararası İl",
+     "Siyaset Bilimi ve Kamu Yönetimi": "Maliye, Maliye-Muhascbe, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi, Uluslararası İlişkiler lisans programlarının bir",
+     "Uluslararası İlişkiler": "etimi, Siyaset Bilimi ve Kamu Yönetimi, Uluslararası İlişkiler lisans programlarının birinden mezun olmak. -2026"
+    },
+    "k": {
+     "P3": [
+      70,
+      70
+     ]
+    },
+    "bk": [
+     "Personel",
+     "Yabancı Dil",
+     "Türkçe",
+     "Bilgisayar",
+     "Turizm",
+     "Makine",
+     "Eğitim",
+     "Güvenlik"
+    ],
+    "f": "k etiği ile ilgili bilimsel galışmalar yapmış olmak 2026/43 IKTİSADİ VE İDARİ BİLİMLER FAKÜLTESİ ULUSLARARASI İLİŞKİLER DEVLETLER HUKUKU ANA BİLİM DALI PROFESÖR ı ı Avrupa Bi",
+    "l": "T ARAŞTIRMA GÖREVLİSİ 1 4 SAY/70 50 Bılgısayar Mühendisliği lisans mezunu olup Bilgisayar Mühendisliği Programında tezli yüksek lisan",
+    "o": [
+     "sertifika",
+     "deneyim"
+    ],
+    "kk": 1
+   }
+  },
+  {
+   "tarih": "2026-12-29",
    "kaynak": "kamuilan (SBB)",
    "tur": "akademik",
    "kurum": "Recep Tayyip Erdoğan Üniversitesi",
@@ -16990,7 +17852,7 @@
    "bas": "2026-12-29",
    "bit": "2027-01-12",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-11.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Xr9C%2fy7v1wXJNxOSDdLRsY1QdmDhdjNlsVKLramOyTxrqjs1LZlGUPCnlcrGE5rhCrEwkd8xDj%2brF7%2flEiouh5qwZYeY7DM6V40wgKfzpUqBotVRJvE6W8bayEiyPRgl",
    "kontrol_edildi": false,
    "metin": "684fa6513c8b",
@@ -17024,7 +17886,8 @@
     "o": [
      "deneyim"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-29",
@@ -17651,7 +18514,8 @@
       }
      }
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-28",
@@ -19058,37 +19922,16 @@
   },
   {
    "tarih": "2026-12-25",
-   "kaynak": "Resmî Gazete",
-   "tur": "personel",
-   "kurum": "İçişleri Bakanlığı",
-   "ozet": "İçişleri Bakanlığından: İÇİŞLERİ BAKANLIĞI DERNEKLER DENETÇİ YARDIMCISI GİRİŞ (SÖZLÜ) SINAV İLANI İçişleri Bakanlığı merkez teşkilatında Genel İdare Hizmetleri Sınıfında boş bulunan 15 adet İçişleri Bakanlığı Dernekler Denetçi Yardımcısı kadrosuna personel istihdam edilmek üzere 03-04 Mayıs 2027 tar",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-7.pdf",
-   "kontrol_edildi": false,
-   "metin": "d710e5092132",
-   "ilan_no": "2338452",
-   "mk": "ilan",
-   "baslik": "15 İçişleri Bakanlığı Dernekler Denetçi Yardımcısı Alacak",
-   "bas": "2027-03-29",
-   "bit": "2027-04-02",
-   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=LYRa0TSekO080cLYZbEVWSrr6VJsdKMS0jpP6kNs9D4k9lpGGRd3UtJS8srO%2bt%2f%2fiy4%2bnanLtKK4961WOAwqGZ55ArUXd7sVtvMLbhPW72oj9IKxlCXIxLsccFCHsTck",
-   "ozel_baslik": true,
-   "sart": {
-    "v": 37,
-    "bos": 1
-   },
-   "rgk": 1
-  },
-  {
-   "tarih": "2026-12-25",
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
    "kurum": "İçişleri Bakanlığı",
    "ozet": "",
-   "url": "https://www.ilan.gov.tr/ilan/2338450/ilan",
+   "url": "https://www.ilan.gov.tr/ilan/2338452/ilan",
    "kontrol_edildi": false,
-   "metin": "2672a489aee2",
-   "ilan_no": "2338450",
+   "metin": "d710e5092132",
+   "ilan_no": "2338452",
    "mk": "ilan",
+   "rgk": 1,
    "baslik": "10 Stajyer Kontrolör Alacak",
    "bas": "2027-03-22",
    "bit": "2027-03-26",
@@ -19097,13 +19940,34 @@
    "goruldu": true,
    "sart": {
     "v": 37,
+    "bos": 1
+   }
+  },
+  {
+   "tarih": "2026-12-25",
+   "kaynak": "Resmî Gazete",
+   "tur": "personel",
+   "kurum": "İçişleri Bakanlığı",
+   "ozet": "İçişleri Bakanlığından: İÇİŞLERİ BAKANLIĞI DERNEKLER DENETÇİ YARDIMCISI GİRİŞ (SÖZLÜ) SINAV İLANI İçişleri Bakanlığı merkez teşkilatında Genel İdare Hizmetleri Sınıfında boş bulunan 15 adet İçişleri Bakanlığı Dernekler Denetçi Yardımcısı kadrosuna personel istihdam edilmek üzere 03-04 Mayıs 2027 tar",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-7.pdf",
+   "kontrol_edildi": false,
+   "metin": "2672a489aee2",
+   "ilan_no": "2338450",
+   "mk": "ilan",
+   "baslik": "15 İçişleri Bakanlığı Dernekler Denetçi Yardımcısı Alacak",
+   "bas": "2027-03-29",
+   "bit": "2027-04-02",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=LYRa0TSekO080cLYZbEVWSrr6VJsdKMS0jpP6kNs9D4k9lpGGRd3UtJS8srO%2bt%2f%2fiy4%2bnanLtKK4961WOAwqGZ55ArUXd7sVtvMLbhPW72oj9IKxlCXIxLsccFCHsTck",
+   "ozel_baslik": true,
+   "sart": {
+    "v": 37,
     "b": {
      "Hukuk": "En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve",
      "İktisat": "eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerin",
      "İşletme": "veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden veya"
     },
     "k": {
-     "P9": [
+     "P23": [
       70,
       70
      ]
@@ -19116,8 +19980,7 @@
     "dg": [
      "1992-01-02",
      "9999-12-31"
-    ],
-    "kk": 1
+    ]
    }
   },
   {
@@ -19159,6 +20022,44 @@
     "dg": [
      "1992-01-02",
      "9999-12-31"
+    ]
+   }
+  },
+  {
+   "tarih": "2026-12-25",
+   "kaynak": "Resmî Gazete",
+   "tur": "personel",
+   "kurum": "İçişleri Bakanlığı",
+   "baslik": "Personel alımı ilanı",
+   "ozet": "İçişleri Bakanlığından: İÇİŞLERİ BAKANLIĞI DERNEKLER DENETÇİ YARDIMCISI GİRİŞ (SÖZLÜ) SINAV İLANI İçişleri Bakanlığı merkez teşkilatında Genel İdare Hizmetleri Sınıfında boş bulunan 15 adet İçişleri Bakanlığı Dernekler Denetçi Yardımcısı kadrosuna personel istihdam edilmek üzere 03-04 Mayıs 2027 tar",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-9.pdf",
+   "metin": "2672a489aee2",
+   "kontrol_edildi": false,
+   "sart": {
+    "v": 37,
+    "b": {
+     "Hukuk": "En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve",
+     "İktisat": "eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerin",
+     "İşletme": "veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden veya"
+    },
+    "k": {
+     "P23": [
+      70,
+      70
+     ]
+    },
+    "bk": [
+     "Personel",
+     "Fotoğraf"
+    ],
+    "f": "ı taşımak, 2- En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden veya bunlara denkliği yetkili makamlarca kabul edilen yurt içi ve yurt",
+    "sr": [
+     {
+      "k": "kadrosart",
+      "a": "Kadroya özel şart",
+      "t": "Bazı kadrolarda isteniyor: doğum tarihi sınırı",
+      "q": "Bu ilanda birden çok kadro olabilir. Bazılarında şunlar isteniyor: doğum tarihi sınırı. Resmî ilana bak: öğrenimine uyan kadronun şartlarını taşıyor musun?"
+     }
     ]
    }
   },
@@ -19687,6 +20588,54 @@
        ]
       }
      }
+    ]
+   }
+  },
+  {
+   "tarih": "2026-12-25",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Gebze Teknik Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Gebze Teknik Üniversitesi Rektörlüğünden: ÖĞRETİM ELEMANI ALIM İLANI Üniversitemize bağlı birimlerde istihdam edilmek üzere, 2547 sayılı Yükseköğretim Kanunu'nun 50'd maddesi ile \"Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav İle Giriş Sınavlarına",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-14.pdf",
+   "metin": "1ecea144cfbe",
+   "kontrol_edildi": false,
+   "sart": {
+    "v": 37,
+    "b": {
+     "Kimya": "DRO DER. ALES DİL ÖZEL ŞARTLAR 20261220 Kimya Anorganik Kimya Araştırma Görevlisi I 7 70 65 “Ki",
+     "Moleküler Biyoloji": "e ağitiminin ilk yılında olmak 20261221 Moleküler Biyoloji Genetik Moleküler Biyoloji Araştırma Görevlisi 1",
+     "Moleküler Biyoloji ve Genetik": "Biyoloji Araştırma Görevlisi 1 7 70 65 -Moleküler Biyoloji ve Genetik Bölümü lisans mezunu olmak “Moleküler Biyoloji ve",
+     "Biyoloji": "261222 Moleküler Biyoloji Genetik Genel Biyoloji Araştırma Görevlisi I 7 70 65 “Moleküler Biyoloji",
+     "Elektronik Mühendisliği": "lojileri Araştırma Görevlisi 1 7 70 65 -Elektronik Mühendisliği, Elekirik- Elektronik Mühendisliği veya Elektroni",
+     "Elektronik ve Haberleşme Mühendisliği": "Elekirik- Elektronik Mühendisliği veya Elektronik ve Haberleşme Mühendisliği bölümlerinin birinden lisans mezunu olmak -Bu ala",
+     "İnşaat Mühendisliği": "ü'nde görevlendirilmek üzere 1 Ni 70 85 İnşaat Mühendisliği Bölümü lisans mezunu olmak “Herhangi bir mühendis",
+     "Bilgisayar Mühendisliği": "m Dalı Unvan Adet Özel Şartlar 20261215 Bilgisayar Mühendisliği Bilgisayar Donanımı Doktor Öğretim Üyesi 1 - Bilg",
+     "Bilgisayar Donanımı": "artlar 20261215 Bilgisayar Mühendisliği Bilgisayar Donanımı Doktor Öğretim Üyesi 1 - Bilgisayar Mühendisliği",
+     "Elektrik-Elektronik Mühendisliği": "Üyesi 1 - Bilgisayar Mühendisliği veya Elektrik- Elektronik Mühendisliği bölümlerinin birinden lisans mezunu olmak. -İlgil",
+     "Şehir ve Bölge Planlama": "m Dalı Unvan Adet Özel Şartlar 20261216 Şehir ve Bölge Planlama Bölge Planlama Doktor Öğretim Üyesi 1 -Şehir ve B",
+     "Ekoloji": "olmak -Mekansal Planlama Sistemleri ve Ekoloji Temelli Planlama Yaklaşımları konularında çalışma",
+     "İktisat": "m Dalı Unvan Adet Özel Şartlar 20261217 İktisat İktisat Politikası Doçent 1 - Makro İktisat alanı",
+     "Ekonomi": "olmak -Sürdürülebilir finans, finansal ekonomi ve uygulamalı mikro ekonometri alanlarında yayınl",
+     "Ekonometri": "s, finansal ekonomi ve uygulamalı mikro ekonometri alanlarında yayınlar yapmış olmak -Doktora sonras"
+    },
+    "bk": [
+     "Yabancı Dil",
+     "Eğitim",
+     "Tarih",
+     "İletişim",
+     "Makine",
+     "Finans"
+    ],
+    "l": "Anorganik Kimya Araştırma Görevlisi I 7 70 65 “Kimya Bölümü lisans mezunu olmak “Anorganik Kimya alanında tezli yüksek lisans ya da d",
+    "y": [
+     35,
+     "doldurmamis",
+     0
+    ],
+    "o": [
+     "deneyim"
     ]
    }
   },
@@ -25395,7 +26344,8 @@
       }
      }
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-23",
@@ -25955,7 +26905,8 @@
     "o": [
      "ehliyet"
     ]
-   }
+   },
+   "rgk": 1
   },
   {
    "tarih": "2026-12-23",

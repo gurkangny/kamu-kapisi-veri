@@ -1,0 +1,20 @@
+Sanayi ve Teknoloji Bakanlığından;
+YATIRIM ALANI İLANI
+01/12/2018 tarihli ve 30612 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Yatırım
+Alanlarının Belirlenmesine Dair Yönetmeliğin “Yatırım Alanı Yerinin Kesinleştirilmesi” başlıklı
+13 üncü maddesinin ikinci fıkrası kapsamında; sınırları ve koordinatları ekte gösterilen alan,
+Çorum Yatırım Alanı olarak ilan edilmiştir.
+Projeksiyon: UTM 3“
+Datum: ITRF96
+Dilim Orta Meridyeni: 36
+4505000.000 $ * ; #
+4502500.000 ID 5 *
+579 Z
+4500000.000 ş » 5
+4497500.000 ; m m
+Dn p p İK
+& 3 sİ Ş
+3 8 3 8
+2 © b 2
+8 8 3 Ss
+13427/1-1
