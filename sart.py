@@ -7,7 +7,7 @@ uygulama boş bırakılanı uygun saymaz. Çıktı alanları:
  k: KPSS {tür: [en düşük, en yüksek taban]}                      o: ilanda geçen özel şartlar   e: ehliyet sınıfları   c: yalnızca bu cinsiyet   dg: doğum tarihi aralığı
  y: [yaş, 'doldurmamis'|'gun', herkes_için_mi]"""
 import datetime, json, os, re
-SURUM = 36
+SURUM = 37
 AY = 'ocak subat mart nisan mayis haziran temmuz agustos eylul ekim kasim aralik'.split()
 _CEV = str.maketrans('çğışöüâîû', 'cgisouaiu')
 def nor(s): return s.replace('İ', 'i').replace('I', 'ı').lower().translate(_CEV)
@@ -25,7 +25,7 @@ OZEL = {   # ilanın bir yerinde istenen özel şartlar
  'guvenlik': r'guvenlik (?:gorevlisi )?(?:kimlik|sertifika)|5188 sayili',
  'ehliyet': r'surucu (?:belge|sertifika)\S*(?: \S+){0,4} (?:sahip|olmak)',
  'sertifika': r'sertifika(?:si|sina|larina|ya)?(?: \S+){0,3} sahip|ustalik belge|mesleki yeterlilik belge|bilgisayar isletmenligi',
- 'deneyim': r'(?:en az|asgari) (?:\S+ ){1,4}yil(?:lik)? (?:\S+ ){0,6}?(?:deneyim|tecrube|calismis)|(?:deneyim|tecrube)(?:li|ye|ye| sahibi| sahip)[^.]{0,30}ol(?:mak|masi)',
+ 'deneyim': r'(?:en az|asgari) (?:\S+ ){1,4}yil(?:lik)? (?:\S+ ){0,6}?(?:deneyim|tecrube|calismis)|(?:deneyim|tecrube)(?:li|ye|ye| sahibi| sahip)[^.]{0,30}ol(?:mak|masi)|calistigini (?:\S+ )?belge|\b(?:gun|yil|ay)\)?(?:lik)? (?:deneyim|tecrube) sahibi|\byil(?: \S+){0,4} calis(?:mis ol|tigini)',
  'dil': r'\b(?:yds|yokdil|e ?yds)(?! bilgi)',
  'ruhsat': r'ruhsat\w* sahip',
  'boy': r'(?:boy uzunlugu|\d{3} ?cm|1[.,]\d\d ?m)',
@@ -138,6 +138,7 @@ def cikar(ham, baslik='', parca=False):
             s['dg'] = [min(ta['sonra']) if 'sonra' in ta else '0000-01-01', min(ta['once']) if 'once' in ta else '9999-12-31']
             if 'sonra' in ta: s.pop('y', None)   # acik tarih yastan kesindir
     if re.search(r'osym tarafindan yapilacak merkezi yerlestirme', n) and 'tercih kilavuz' in n: s = {'v': SURUM, 'b': {}, 'g': {}, 'k': {}, 'm': 2}   # sartlar OSYM kilavuzunda
+    if re.search(r'yeterlik belgesi sinav', nor(baslik)): s['m'] = 1; s.pop('dis', None)   # belge sinavi: personel alimi degil
     if re.search(r'personel alim ilani olmayip', n): s['m'] = 1; s.pop('dis', None)
     if re.search(r'osym tarafindan (?:merkezi )?yerlestirme|merkezi yerlestirme', n) and not s['b'] and not s['g'] and not s.get('f'): s.setdefault('m', 1)
     if len(n) < 3500 and not s['b'] and not s['g'] and not s.get('f') and not s['k']: s['dis'] = 1
