@@ -32,22 +32,45 @@
    "ilan_no": "2345704",
    "kontrol_edildi": false,
    "metin": "eed8aad4d66c",
-   "mk": "ilan"
-  },
-  {
-   "tarih": "2027-01-02",
-   "goruldu": true,
-   "kaynak": "ilan.gov.tr",
-   "tur": "personel",
-   "kurum": "Trabzon Üniversitesi Rektörlüğü",
-   "baslik": "Trabzon Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
-   "ozel_baslik": true,
-   "ozet": "",
-   "url": "https://www.ilan.gov.tr/ilan/2345952/ilan",
-   "ilan_no": "2345952",
-   "kontrol_edildi": false,
-   "metin": "49af5a0b4dc6",
-   "mk": "ilan"
+   "mk": "ilan",
+   "sart": {
+    "v": 37,
+    "b": {
+     "Ağız ve Diş Sağlığı": "n Nitelik Puan Türü 1 Sağlık Teknikeri (Ağız ve Diş Sağlığı) 3 Diş Hekimliği Fakültesi -Ağız Diş Sağlığı, Ağı",
+     "Ağız Diş Sağlığı": "Diş Sağlığı) 3 Diş Hekimliği Fakültesi -Ağız Diş Sağlığı, Ağız ve Diş Sağlığı, Diş Hekimliği-Hijyen, Diş T",
+     "Diş Hekimliği-Hijyen": "-Ağız Diş Sağlığı, Ağız ve Diş Sağlığı, Diş Hekimliği-Hijyen, Diş Teknik Sekreterliği ön lisans programlarının",
+     "Diş Teknik Sekreterliği": "z ve Diş Sağlığı, Diş Hekimliği-Hijyen, Diş Teknik Sekreterliği ön lisans programlarının birinden mezun olmak. 20",
+     "Elektrik-Elektronik": "mezun olmak. 2026 KPSS P93 2 Teknisyen (Elektrik-Elektronik Teknisyeni) 1 Turgut Özal Tıp Merkezi Başhekimliğ",
+     "Elektrik-Elektronik Teknolojisi": "aşhekimliği a) Ortaöğretim Kurumlarının Elektrik-Elektronik Teknolojisi Alanı ve Dallarından, Endüstriyel Otomasyon Tekno",
+     "Endüstriyel Otomasyon Teknolojileri": "ronik Teknolojisi Alanı ve Dallarından, Endüstriyel Otomasyon Teknolojileri Alanı-Endüstriyel Elektronik Dalından veya Endüst",
+     "Endüstriyel Elektronik": "düstriyel Otomasyon Teknolojileri Alanı-Endüstriyel Elektronik Dalından veya Endüstriyel Otomasyon Teknolojileri",
+     "Elektrik": "itenin bina, tesis ve altyapılarına ait elektrik sistemlerinin işletilmesi, bakım ve onarımı ile a",
+     "Peyzaj": "üzenlemesi yapmak, çim biçmek, çiçek ve peyzaj bakımı, budama, sulama işlemlerini yürütmek, 5.Gö"
+    },
+    "g": {
+     "ortaogretim": "1 İdari Birimler a) Ortaöğretim kurumlarının herhangi bir alanından mezun olmak. b) Üniversitenin tüm yerleşkelerinin iç ve dış"
+    },
+    "k": {
+     "P93": [
+      60,
+      60
+     ],
+     "P94": [
+      60,
+      60
+     ]
+    },
+    "bk": [
+     "Personel",
+     "Endüstri",
+     "Güvenlik",
+     "Sosyal Güvenlik",
+     "Elektronik"
+    ],
+    "o": [
+     "deneyim"
+    ]
+   }
   },
   {
    "tarih": "2027-01-02",
@@ -70,21 +93,6 @@
    "goruldu": true,
    "kaynak": "ilan.gov.tr",
    "tur": "personel",
-   "kurum": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi Rektörlüğü",
-   "baslik": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
-   "ozel_baslik": true,
-   "ozet": "",
-   "url": "https://www.ilan.gov.tr/ilan/2345778/ilan",
-   "ilan_no": "2345778",
-   "kontrol_edildi": false,
-   "metin": "3490371ea990",
-   "mk": "ilan"
-  },
-  {
-   "tarih": "2027-01-02",
-   "goruldu": true,
-   "kaynak": "ilan.gov.tr",
-   "tur": "personel",
    "kurum": "Adalet Bakanlığı",
    "baslik": "Adalet Bakanlığı Muhtelif Kadrolara İlişkin Yazılı Yarışma Sınavı ve Mülakat Yapılacaktır",
    "ozel_baslik": true,
@@ -93,7 +101,26 @@
    "ilan_no": "2346039",
    "kontrol_edildi": false,
    "metin": "75a8e3095718",
-   "mk": "ilan"
+   "mk": "ilan",
+   "sart": {
+    "v": 37,
+    "b": {
+     "Hukuk": "yısının yüzde yirmisini geçmemek üzere, hukuk bilgisine programlarında yeterince yer veren siya",
+     "İktisat": "veren siyasal bilgiler, idari bilimler, iktisat ve maliye alanlarında en az dört yıllık yüksek öğ",
+     "Maliye": "al bilgiler, idari bilimler, iktisat ve maliye alanlarında en az dört yıllık yüksek öğrenim yapm"
+    },
+    "bk": [
+     "İdari Bilimler"
+    ],
+    "y": [
+     45,
+     "doldurmamis",
+     0
+    ],
+    "o": [
+     "deneyim"
+    ]
+   }
   },
   {
    "tarih": "2026-12-31",
@@ -652,11 +679,26 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-50.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=o4bvNLPuKvC7XWYMbkdjDz1KPM2YeZRELYkrRtXCrocGMGc%2bPemj7RHxaJiyuSYGj%2bqb9A6VtLcc6DJQtecSDtv8II8DKYKpcKshSHTG15ghRa%2f4YevObA2HzgEjWZRJ",
    "kontrol_edildi": false,
    "metin": "5d964ab29943",
-   "mk": "pdf"
+   "mk": "pdf",
+   "rgk": 1,
+   "sart": {
+    "v": 37,
+    "bk": [
+     "Fotoğraf",
+     "Yabancı Dil",
+     "Personel"
+    ],
+    "l": "usunda Aranan Nitelikler Puan Koşulu Koşulu Hukuk Fakültesi lisans mezunu olmak. Kamu Hukuku Anayasa Hukuku Anabilim Araştırma ÖE2026",
+    "y": [
+     35,
+     "doldurmamis",
+     0
+    ]
+   }
   },
   {
    "tarih": "2026-12-31",
@@ -1339,7 +1381,24 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=oMUEvsdDWtWaCAbsEcC%2bA56reRP%2ffnOQ5jGFY4riSkg1e%2bENbZiauwarFv69WTcwda2b14hhgb929udF9ncBs6N5dEy6kWXjitLzVYDcB4V8RczxYwmjB%2ber9Xfy3kqx",
    "kontrol_edildi": false,
    "metin": "a4a985b8e83f",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 37,
+    "b": {
+     "Elektrik Mühendisliği": "NI ADET DRC ALES AÇIKLAMA veya EŞDEĞERİ Elektrik mühendisliği lisans mezunu olmak. Hibrid ve Elektrik tesisleri",
+     "Elektrik": "ndisliği lisans mezunu olmak. Hibrid ve Elektrik tesisleri alanında tezli yüksek lisans Malatya OS",
+     "Uluslararası İlişkiler": "lgili dilde; yükseköğretim kurumlarının uluslararası ilişkiler ile yabancı dille ilgili uygulamalı birimlerinde"
+    },
+    "bk": [
+     "Yabancı Dil",
+     "Eğitim"
+    ],
+    "l": "ADET DRC ALES AÇIKLAMA veya EŞDEĞERİ Elektrik mühendisliği lisans mezunu olmak. Hibrid ve Elektrik tesisleri alanında tezli yüksek l",
+    "o": [
+     "deneyim",
+     "dil"
+    ]
+   }
   },
   {
    "tarih": "2026-12-31",
@@ -1355,7 +1414,17 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=cVWiipBCcptvRYsdHjL1WA%2fR44CgZ%2fqj2HKu%2bKHM7HHe%2budAzr1S10fJFh9KCumhX7DrGLf%2bH2SK5GSX%2b1Ktj5%2f4rHb%2bUjBjKfClGSyFFZ9e2z%2be%2fBR10xl2HWzy4ULm",
    "kontrol_edildi": false,
    "metin": "959f4e9f1139",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 37,
+    "b": {
+     "Kimya": "ABİLİM DALI UNVANI ADET DRC AÇIKLAMA NO Kimya alanında doktora mezunu olmak. Fen-Edebiyat Dokto"
+    },
+    "bk": [
+     "İletişim",
+     "Edebiyat"
+    ]
+   }
   },
   {
    "tarih": "2026-12-31",
@@ -2078,7 +2147,76 @@
    "bit": "2027-02-16",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nITNBJNUWG4pQtcK6DxW2hfMwSjCpc40Jap9Xkh%2b0uIR%2bICkH9ze0v%2fhqaPjLJzSu%2fD1s7DBK8FJUHgsSLsEHtTPFIpCxzLUvDVjvHuoJ1kfaznxExW0uyRl9BgCLNC7",
    "metin": "739db5a1d056",
-   "mk": "ilan"
+   "mk": "ilan",
+   "sart": {
+    "v": 37,
+    "b": {
+     "Kamu Yönetimi": "En az dört yıllık lisans eğitimi veren kamu yönetimi veya siyaset bilimi ve kamu yönetimi programların",
+     "Siyaset Bilimi ve Kamu Yönetimi": "lisans eğitimi veren kamu yönetimi veya siyaset bilimi ve kamu yönetimi programlarından veya bunlara denkliği/eşdeğerliği",
+     "Ekonomi": "En az dört yıllık lisans eğitimi veren ekonomi, iktisat veya maliye programlarından veya bunlara",
+     "İktisat": "rt yıllık lisans eğitimi veren ekonomi, iktisat veya maliye programlarından veya bunlara denkliği",
+     "Maliye": "ans eğitimi veren ekonomi, iktisat veya maliye programlarından veya bunlara denkliği/eşdeğerliği"
+    },
+    "k": {
+     "P4": [
+      80,
+      80
+     ],
+     "P29": [
+      80,
+      80
+     ],
+     "P30": [
+      80,
+      80
+     ],
+     "P31": [
+      80,
+      80
+     ],
+     "P32": [
+      80,
+      80
+     ],
+     "P33": [
+      80,
+      80
+     ],
+     "P16": [
+      80,
+      80
+     ],
+     "P17": [
+      80,
+      80
+     ],
+     "P18": [
+      80,
+      80
+     ],
+     "P21": [
+      80,
+      80
+     ],
+     "P22": [
+      80,
+      80
+     ],
+     "P23": [
+      80,
+      80
+     ]
+    },
+    "bk": [
+     "Bilgisayar"
+    ],
+    "y": [
+     35,
+     "doldurmamis",
+     1
+    ],
+    "kk": 1
+   }
   },
   {
    "tarih": "2026-12-31",
@@ -2432,7 +2570,7 @@
   {
    "tarih": "2026-12-31",
    "kaynak": "kamuilan (SBB)",
-   "tur": "personel",
+   "tur": "akademik",
    "kurum": "Yalova Üniversitesi",
    "baslik": "1 Düzeltme İlanı",
    "ozel_baslik": true,
@@ -2443,7 +2581,12 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=GGaybeYbYBJgxaG9fkvRplHyYmu0FHN9HBf2%2bV%2frnLx6h5YwVUGtKkYCiwNI5bnj6dVoKKRhNSaafDwxSzAL23sYrnPrB6NQSP8t7yWgAh6Al9Z9dnlFtUHrQTzX12Od",
    "kontrol_edildi": false,
    "metin": "a903b61bf6c8",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 37,
+    "m": 1,
+    "duz": 1
+   }
   },
   {
    "tarih": "2026-12-31",
@@ -3092,9 +3235,10 @@
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-96.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Hi59O9QJgGzK33whyfVvmaufGenK9OthDKQ%2bokAK%2bTC2cmkJf%2fdCEwtu%2flUP2ebRShc3edCag6LIt23cM9XjFIEWiNGnhB%2fW0OaHMLcszeairvD2Uva5Q7V4IsEC0MsO",
    "kontrol_edildi": false,
-   "metin": "ab32877f92b8",
-   "mk": "rg",
+   "metin": "49af5a0b4dc6",
+   "mk": "ilan",
    "rgk": 1,
+   "ilan_no": "2345952",
    "sart": {
     "v": 37,
     "g": {
@@ -3106,7 +3250,7 @@
      "Personel",
      "Eğitim"
     ],
-    "l": "t Aranan Şartlar ve Nitelikler Canlı Model (Kadın) I -En az lise mezunu olmak -KPSS şartı aranmamaktadır, adaylar mülakat sonucuna",
+    "l": "t Aranan Şartlar ve Nitelikler Canlı Model (Kadın) 1 -En az lise mezunu olmak -KPSS şartı aranmamaktadır, adaylar mülakat sonucuna",
     "ks": 1,
     "kd": [
      {
@@ -5592,7 +5736,134 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=i4CK7NCQrSTJb6x1pJ1CLjvnreSUvj%2fxduVSKkEA6OIUSBN%2fGfyhmeDthfJzfWuuPISQFAX9vRJFcTHVeCmdqW1ORhjaBBLiQ7JICWMCxRi2ycoRFOGtHuP7i8C2CCGn",
    "kontrol_edildi": false,
    "metin": "7a87b3937fd0",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 37,
+    "b": {
+     "Seramik": "/Program Kadro Ünvanı Derece İlan Metni Seramik ve heykel alanında eğitim almış olmak. Heykel eği",
+     "Heykel": "dro Ünvanı Derece İlan Metni Seramik ve heykel alanında eğitim almış olmak. Heykel eğitimi ile i",
+     "Eğitim Bilimleri": "pmış olmak. Çoklu sanat, sanat eğitimi, eğitim bilimlerine ilişkin lisans ve lisansüstü düzeyde ders vermi",
+     "Resim-İş Eğitimi": "Eğitim Fakültesi Güzel Sanatlar Eğitimi Resim-İş Eğitimi Dr.Öğr.Üyesi 1 Kurumlarında Lisans eğitiminde en",
+     "Türk Dili ve Edebiyatı": ", yüksek lisans ve doktora derecelerini Türk Dili ve Edebiyatı alanında almış olmak. Klasik Türk Edebiyatı alanı",
+     "Eski Türk Edebiyatı": "ğitimi Dr.Öğr.Üyesi 1 yayımlamış olmak. Eski Türk Edebiyatı alanında yeniden yazım ve eser üretimi üzerine ça",
+     "Hukuk": "doktora düzeylerinde ders vermiş olmak. Hukuk alanında lisans, özel hukuk alanında yüksek lisan",
+     "Uluslararası İlişkiler": "az 85 puan almış olmak. AB Siyaseti ve Uluslararası İlişkiler alanında doktora derecesine sahip olmak. Avrupa i",
+     "Cerrahi": "iatrik hastalarda odontojenik kistlerin cerrahi tedavisi konularında tecrübe ve bilimsel özgün ça",
+     "Kimya": "sel çalışmalar yapmış olmak. Farmasötik Kimya Alanında tezli yüksek lisans ve doktora yapmış ol",
+     "Eczacılık": "da Doçent 26.01.161 Eczacılık Fakültesi Eczacılık Meslek Bilimleri Farmasötik Kimya Profesör 1 unva",
+     "Sanat Tarihi": "nt ünvanına sahip olmak; batı ve çağdaş sanat tarihi alanında, Türkiye'de modern ve çağdaş sanatın tar",
+     "Plastik Sanatlar": "ersler vermiş olmak. Doçentlik unvanını Plastik Sanatlar alanında almış olmak. Temel Sanat Eğitimi alanınd",
+     "Çalışma Ekonomisi ve Endüstri İlişkileri": "elik Sosyal 26.01.174 İktisat Fakültesi Çalışma Ekonomisi ve Endüstri İlişkileri Çalışma Ekonomisi Profesör 1 Politikalar ve Çalış",
+     "Çalışma Ekonomisi": "alışma Ekonomisi ve Endüstri İlişkileri Çalışma Ekonomisi Profesör 1 Politikalar ve Çalışma Hayatında Kuşak",
+     "İktisat": "gilerde yayın yapmış olmak. Doktorasını İktisat (İngilizce) alanında tamamlamış olmak. Firmaların",
+     "Siyaset Bilimi": "vlarının birinden en az 85 almış olmak. Siyaset Bilimi alanında Doçent ünvanı almış olmak. Siyaset ve İk",
+     "Ekonomi": "Siyaset ve İktisat Sosyolojisi, Politik Ekonomi ve Kalkınma 26.01.176 İktisat Fakültesi İktisat İ",
+     "Felsefe": "e çocukluk 26.01.178 İlahiyat Fakültesi Felsefe ve Din Bilimleri Din Eğitimi Profesör 1 dönemi di",
+     "Din Bilimleri": "26.01.178 İlahiyat Fakültesi Felsefe ve Din Bilimleri Din Eğitimi Profesör 1 dönemi din eğitimi ile din",
+     "Psikoloji": "nda doçent ünvanına sahip olmak. İslami psikoloji ile maneviyat psikolojisi üzerine bilimsel çalışm",
+     "İlahiyat": "doçent ünvanına sahip olmak, İngilizce İlahiyat 26.01.180 İlahiyat Fakültesi İslam Tarihi ve Sana",
+     "İslam Bilimleri": "vvuf 26.01.184 İlahiyat Fakültesi Temel İslam Bilimleri Tasavvuf Profesör 1 literatürü üzerine bilimsel ç",
+     "Halkla İlişkiler": "msel çalışmaları bulunmak. Doçentliğini Halkla İlişkiler alanında almış olmak. Sürdürülebilir afet ve kriz",
+     "Halkla İlişkiler ve Tanıtım": "ler, çevik 26.01.186 İletişim Fakültesi Halkla İlişkiler ve Tanıtım Halkla İlişkiler Profesör 1 iletişim, etik ve kur",
+     "Yeni Medya ve İletişim": "syal medya 26.01.187 İletişim Fakültesi Yeni Medya ve İletişim Yeni Medya ve İletişim Dr.Öğr.Üyesi 1 yorgunluğu",
+     "Coğrafya": "e ders vermiş olmak. Beşeri ve İktisadi Coğrafya alanında doçent unvanına sahip olmak. Ziraat coğr",
+     "Ziraat": "a alanında doçent unvanına sahip olmak. Ziraat coğrafyası, siyasi coğrafya, yer 26.01.188 İnsan",
+     "Çeviribilim": "ermiş ve lisansüstü tez yönetmiş olmak. Çeviribilim (Mütercim-Tercümanlık) alanında doçentliğini almı",
+     "Mütercim Tercümanlık": "nsüstü tez yönetmiş olmak. Çeviribilim (Mütercim-Tercümanlık) alanında doçentliğini almış olmak. Çeviri sosyol",
+     "İngilizce Mütercim ve Tercümanlık": "mleri Fakültesi Mütercim ve Tercümanlık İngilizce Mütercim ve Tercümanlık Profesör 1 çözümlemesi ve eski Türk dillerinde çe",
+     "İstatistik": "üstü düzeylerde araştırma yöntemleri ve istatistik dersleri vermiş olmak. Tamamlanmış lisansüstü tez",
+     "Genel Türk Tarihi": "alışmaları bulunmak. Doçentlik unvanını Genel Türk Tarihi alanında almış olmak. İslamiyet öncesi Türk Tarih",
+     "Sigortacılık": "smanlı/Türk finans tarihi, Osmanlı/Türk sigortacılık tarihi, katılım finans alanlarında yayınlar yapmı",
+     "İşletme": ". “Tüketici 26.01.200 İşletme Fakültesi İşletme Pazarlama Profesör 1 Davranışı”, “Perakende Yönet",
+     "Pazarlama": "ici 26.01.200 İşletme Fakültesi İşletme Pazarlama Profesör 1 Davranışı”, “Perakende Yönetimi”, “Paz",
+     "Bilgisayar Mühendisliği": "nden buna eşdeğer bir puan almış olmak. Bilgisayar Mühendisliği alanında yüksek lisans ve doktora yapmış olmak. M",
+     "Yönetim Bilişim Sistemleri": "rında en az 26.01.203 İşletme Fakültesi Yönetim Bilişim Sistemleri Yönetim Bilişim Sistemleri Dr.Öğr.Üyesi 1 lisans",
+     "Endüstriyel Tasarım": "dışı araştırma tecrübesine sahip olmak. Endüstriyel Tasarım bilim alanında doçentlik ünvanı almış olmak. Kaps",
+     "Tasarım": "doçentlik ünvanı almış olmak. Kapsayıcı tasarım ve artırılmış gerçeklik 26.01.204 Mimarlık ve Tas",
+     "Mimarlık": "sarım ve artırılmış gerçeklik 26.01.204 Mimarlık ve Tasarım Fakültesi Endüstriyel Tasarım Endüstri",
+     "Çevre Mühendisliği": "lanında doçentlik unvanına sahip olmak. Çevre Mühendisliği alanında lisans derecesi almış olmak. Lisans ve l",
+     "Coğrafi Bilgi Sistemleri": "zce ders verme tecrübesine sahip olmak. Coğrafi Bilgi Sistemlerinin çevre mühendisliğine uygulamaları, katı atık y",
+     "Atık Yönetimi": "çevre mühendisliğine uygulamaları, katı atık yönetimi ve atıksu çamurlarının anaerobik çürütülmesi 26.0",
+     "İnşaat Mühendisliği": "emik araştırma tecrübesine sahip olmak. İnşaat Mühendisliği alanında lisans mezunu olmak ve doktora tezini Ya",
+     "İnşaat": "pı İşletmesi alanında tamamlamış olmak. İnşaat sektöründe yüklenici seçimi, yapay zekâ uygulamal",
+     "Performans": "me ve mevcut betonarme yapıların sismik performans değerlendirmesi konularında SCI/SCI-E kapsamındak",
+     "Kimya Mühendisliği": "l sınavından en az 85 puan almış olmak. Kimya Mühendisliği alanında lisans, yüksek lisans ve doktora derecel",
+     "Fermantasyon": "er ve kompozitlerinin üretimi, çevre ve fermantasyon 26.01.211 Mühendislik Fakültesi Kimya Mühendisliğ",
+     "Makine Mühendisliği": "zce alanında en az 85 puan almış olmak. Makine Mühendisliği alanında lisans; enerji bilimi alanında yüksek li",
+     "Sosyoloji": "nusunda bilimsel yayınlar yapmış olmak. Sosyoloji (İngilizce) alanında yüksek lisans yapmış olmak.",
+     "Sosyal Bilimler": "nında doktora yapmış olmak. Hesaplamalı sosyal bilimler, göç, demografi, halk sağlığı ve kentsel eşitsizl",
+     "Ebelik": "me 26.01.219 Sağlık Bilimleri Fakültesi Ebelik Ebelik Profesör 1 konularında bilimsel çalışmalar",
+     "Hemşirelik": "ğı 26.01.221 Sağlık Bilimleri Fakültesi Hemşirelik Halk Sağlığı Hemşireliği Doçent 1 Hemşireliği, Ep",
+     "Model": "üğü ve kitap editörlüğü yapmış, faydalı model tesciline sahip olmak. Bilgisayar, Elektronik ve",
+     "Bilgisayar": "ş, faydalı model tesciline sahip olmak. Bilgisayar, Elektronik ve Endüstri Mühendisliği veya Bilgisa",
+     "Elektronik": "odel tesciline sahip olmak. Bilgisayar, Elektronik ve Endüstri Mühendisliği veya Bilgisayar Programc",
+     "Endüstri Mühendisliği": "sahip olmak. Bilgisayar, Elektronik ve Endüstri Mühendisliği veya Bilgisayar Programcılığı alanında lisans mez",
+     "Bilgisayar Programcılığı": "lektronik ve Endüstri Mühendisliği veya Bilgisayar Programcılığı alanında lisans mezunu olmak, 26.01.223 Sağlık Bi",
+     "Sağlık Yönetimi": "k, 26.01.223 Sağlık Bilimleri Fakültesi Sağlık Yönetimi Sağlık Bilişimi ve Teknolojileri Dr.Öğr.Üyesi 1 s",
+     "Siyaset Bilimi ve Kamu Yönetimi": "\", 26.01.224 Siyasal Bilgiler Fakültesi Siyaset Bilimi ve Kamu Yönetimi Siyaset ve Sosyal Bilimler Profesör 1 \"Transnasyo",
+     "Yerel Yönetimler": "me 26.01.225 Siyasal Bilgiler Fakültesi Yerel Yönetimler Yerel Yönetimler Dr.Öğr.Üyesi 1 ve yönetişim alan",
+     "Sekreterlik": "r Meslek Yüksekokulu Büro Hizmetleri ve Sekreterlik Ofis Teknolojileri ve Veri Yönetimi Dr.Öğr.Üyesi",
+     "Ofis Teknolojileri ve Veri Yönetimi": "sekokulu Büro Hizmetleri ve Sekreterlik Ofis Teknolojileri ve Veri Yönetimi Dr.Öğr.Üyesi 1 bilimsel çalışmaları olmak. Yüksek",
+     "Eğlence Hizmetleri": "er Meslek Yüksekokulu Seyahat-Turizm ve Eğlence Hizmetleri Turizm ve Seyahat Hizmetleri Doçent 1 bilimsel ça",
+     "Turizm ve Seyahat Hizmetleri": "lu Seyahat-Turizm ve Eğlence Hizmetleri Turizm ve Seyahat Hizmetleri Doçent 1 bilimsel çalışmalar yapmış olmak. Web of",
+     "Antrenörlük Eğitimi": "t ve 26.01.228 Spor Bilimleri Fakültesi Antrenörlük Eğitimi Hareket ve Antrenman Bilimleri Profesör 1 Antrenm",
+     "Spor Bilimleri": "ilimleri alanında çalışmaları bulunmak. Spor Bilimleri alanında doçent olmak. Futbol branşında UEFA Fitn",
+     "Bilgisayar Bilimleri": "nde ders verme tecrübesine sahip olmak. Bilgisayar Bilimleri ve Mühendisliği alanında doçent unvanına sahip ol",
+     "Yazılım Mühendisliği": "i alanında doçent unvanına sahip olmak; yazılım mühendisliği, makine 26.01.231 Teknoloji Fakültesi Bilgisayar",
+     "Siber Güvenlik": "oloji Fakültesi Bilgisayar Mühendisliği Siber Güvenlik Dr.Öğr.Üyesi 1 makine unutması konularında SCI-Ex",
+     "Mekatronik": "amındaki dergilerde yayın yapmış olmak. Mekatronik mezunu olmak, Mekatronik mühendisliğinde doktora",
+     "Mekatronik Mühendisliği": "rı olmak. 26.01.235 Teknoloji Fakültesi Mekatronik Mühendisliği Kontrol ve Otomasyon Sistemleri Dr.Öğr.Üyesi 1 Yü",
+     "Otomasyon": "tesi Mekatronik Mühendisliği Kontrol ve Otomasyon Sistemleri Dr.Öğr.Üyesi 1 Yükseköğretim kurumları",
+     "Metalurji ve Malzeme Mühendisliği": "-Expanded 26.01.237 Teknoloji Fakültesi Metalurji ve Malzeme Mühendisliği Seramik Dr.Öğr.Üyesi 1 kapsamındaki dergilerde ya",
+     "Radyoloji": "mak. Radyoloji uzmanı olmak. Girişimsel radyoloji alanında klinik tecrübe sahibi olmak ve uluslarar",
+     "Biyokimya": "/Program Kadro Ünvanı Derece İlan Metni Biyokimya doktorası yapmış olmak ve Tıbbi Biyokimya Doçenti",
+     "Sağlık Hizmetleri": "arda sağlık etiği ve kırılgan grupların sağlık hizmetlerine erişimi konularında çalışmalar yapmış olmak. Ge",
+     "Basım Teknolojileri": "26.01.259 Uygulamalı Bilimler Fakültesi Basım Teknolojileri Basım Teknolojileri Profesör 1 fonksiyonel ambala",
+     "Görsel İletişim Tasarımı": "alışmaları bulunmak. Doçentlik unvanını Görsel İletişim Tasarımı alanında almış olmak. Basım Teknolojileri alanınd",
+     "Metalurji Mühendisliği": "bilimsel yayınları bulunmak. Malzeme ve Metalurji Mühendisliği alanında doçent unvanına sahip olmak; fonksiyonel",
+     "Kuyumculuk ve Mücevher Tasarımı": "26.01.262 Uygulamalı Bilimler Fakültesi Kuyumculuk ve Mücevher Tasarımı Kuyumculuk ve Mücevher Tasarımı Profesör 1 yöntem",
+     "Latin Dili ve Edebiyatı": "erine bilimsel çalışmalar yapmış olmak. Latin Dili ve Edebiyatı alanında lisans derecesine sahip olmak. Antik Yun",
+     "Gastronomi": "Uygulamalı Bilimler Fakültesi Turizm ve Gastronomi Yönetimi Turizm İşletmeciliği Dr.Öğr.Üyesi 1 kuru",
+     "Turizm İşletmeciliği": "Fakültesi Turizm ve Gastronomi Yönetimi Turizm İşletmeciliği Dr.Öğr.Üyesi 1 kurumlarında en az 3 yıl ders verm",
+     "Gıda Mühendisliği": "hip olmak. Yüksek lisans ve doktorasını Gıda Mühendisliği alanında tamamlamış olmak. Modifiye nanokillerin",
+     "Geleneksel Türk Sanatları": "/Program Kadro Ünvanı Derece İlan Metni Geleneksel Türk Sanatları alanında lisans, yüksek lisans ve doktora derecel",
+     "Hat Sanatı": "ns ve doktora derecelerine sahip olmak. Hat sanatı ve rik'a 26.01.265 Atatürk Eğitim Fakültesi Güzel",
+     "Tekstil": "eğitimini Güzel Sanatlar Fakültelerinin Tekstil bölümlerinde veya Endüstriyel Sanatlar Yüksekokul",
+     "Moda Tasarımı": "Endüstriyel Sanatlar Yüksekokullarının Moda Tasarımı bölümlerinde tamamlamış olmak. Yüksek lisansını G",
+     "Fen Bilimleri": "Tekstil Dr.Öğr.Üyesi 1 dallarında veya Fen Bilimleri Enstitülerinin Moda Tasarımı programlarında yapmı",
+     "Beden Eğitimi ve Spor Öğretmenliği": "rında bilimsel çalışmalar yapmış olmak. Beden Eğitimi ve Spor Öğretmenliği lisans mezunu olmak. Beden Eğitimi ve Spor alanın"
+    },
+    "bk": [
+     "Yabancı Dil",
+     "Eğitim",
+     "Sanat",
+     "Matematik",
+     "Tarih",
+     "Türkçe",
+     "İngilizce",
+     "İletişim",
+     "Enerji",
+     "Sosyal Politika",
+     "Sosyal",
+     "Bilgisayar",
+     "Finans",
+     "Makine",
+     "Çevre",
+     "Muhasebe",
+     "Turizm",
+     "Elektronik",
+     "Malzeme",
+     "Yunanca",
+     "Endüstri"
+    ],
+    "f": "sahip olmak. \"Dış Politikada Ekonomik Aktörler\", 26.01.224 Siyasal Bilgiler Fakültesi Siyaset Bilimi ve Kamu Yönetimi Siyaset ve Sosyal Bilimler Profesör 1 \"Transn",
+    "l": "viri etkinlikleri alanlarında yayın yapmış olmak. Psikoloji lisans mezunu olmak. Psikoloji alanında yüksek lisans ve doktora yapmış o",
+    "o": [
+     "sertifika",
+     "deneyim",
+     "dil"
+    ]
+   }
   },
   {
    "tarih": "2026-12-31",
@@ -5608,7 +5879,73 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=E7kd8ygXsHodLjRl0b7XxNZWn7fhwj2e7KsjaOkTCxNgD1yWrbkoKPXqbBf%2fecJyoi9CiPRdIvpxMVrhrRFgLUkRSamAll82qMBky%2fuaqYDCQAm6yCpImJZSzDwdziIr",
    "kontrol_edildi": false,
    "metin": "5c2b97f886d5",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 37,
+    "b": {
+     "Yeni Medya ve İletişim": "ACAĞI UNVANI ŞEKLİ TÜRÜ İNTERNET ADRESİ Yeni Medya ve İletişim veya Medya ve İletişim sistemleri programında tez",
+     "Medya ve İletişim Sistemleri": "RNET ADRESİ Yeni Medya ve İletişim veya Medya ve İletişim sistemleri programında tezli yüksek lisanshttps://iletisim.m",
+     "Yeni Medya": "m Arş.Gör. 4 Online EA öğrencisi olmak. Yeni medya alanında yayınlanmış akademik çalışması olmak. Ps",
+     "Psikoloji": "a yayınlanmış akademik çalışması olmak. Psikoloji lisans mezunu olmak. Klinik Psikoloji alanında te",
+     "Şehir ve Bölge Planlama": "a.edu.tr/ 85 ve üzeri puan almış olmak. Şehir ve Bölge Planlama lisans bölümünden mezun olmak. Yüksek lisansını K",
+     "Tasarım": "r/ 26.02.014 Rektörlük - - 1 Online SAY Tasarım alanında yapmış olmak. Doktora derecesini Şehir v",
+     "Mimarlık": "mak. Öğretim Görevlisi Lisans eğitimini Mimarlık alanında tamamlamış olmak. Mimarlık Röleve-Restor",
+     "Restorasyon": "nında tamamlamış olmak. Mimarlık Röleve-Restorasyon 26.02.015 Rektörlük - - 2 Online SAY https://pdb.",
+     "Gastronomi": "lmak. Lisans ve yüksek lisans eğitimini Gastronomi alanında tamamlamış olmak. Gıda atıklarının Öğret",
+     "Kimya": "eneyimine sahip olmak. Lisans eğitimini Kimya Mühendisliğinde tamamlamış olmak. Yüksek Lisans v",
+     "İşletme": "Lisans ve Öğretim Görevlisi Doktorasını İşletme alanında yapmış olmak. İstatistiksel Kalite Kontr",
+     "Kalite Kontrol": "me alanında yapmış olmak. İstatistiksel Kalite Kontrol, Yüksek Öğretim https://pdb.marmara.edu.tr/ 26.02",
+     "Sağlık Yönetimi": "rdinatörlüğünde beş yıl çalışmış olmak. Sağlık Yönetimi veya Yönetim Bilişim Sistemleri alanlarından lisa",
+     "Yönetim Bilişim Sistemleri": "ıl çalışmış olmak. Sağlık Yönetimi veya Yönetim Bilişim Sistemleri alanlarından lisans mezun olmak. Sağlık 26.02.018",
+     "Turizm ve Otel İşletmeciliği": "i alanında yüksek lisans yapıyor olmak. Turizm ve Otel İşletmeciliği bölümünden lisans mezunu olmak. İşletme bilim dal",
+     "Sosyal Bilimler": "https://sbmyo.marmara.edu.tr/ 26.02.019 Sosyal Bilimler Meslek Yüksekokulu Büro Hizmetleri ve Sekreterliğ",
+     "Ofis Teknolojileri ve Veri Yönetimi": "ekokulu Büro Hizmetleri ve Sekreterliği Ofis Teknolojileri ve Veri Yönetimi 1 Online EA-SÖZ (Ders Verecek) performansına sosy",
+     "Bilgisayar Mühendisliği": "eş yıl çalışma tecrübesine sahip olmak. Bilgisayar Mühendisliği, Elektrik-Elektronik Mühendisliği veya Mekatronik",
+     "Elektrik-Elektronik Mühendisliği": "e sahip olmak. Bilgisayar Mühendisliği, Elektrik-Elektronik Mühendisliği veya Mekatronik Mühendisliğihttps://teknoloji.mar",
+     "Mekatronik": ", Elektrik-Elektronik Mühendisliği veya Mekatronik Mühendisliğihttps://teknoloji.marmara.edu.tr/ 26.",
+     "Mekatronik Mühendisliği": "a.edu.tr/ 26.02.020 Teknoloji Fakültesi Mekatronik Mühendisliği Kontrol ve Otomasyon Sistemleri Arş.Gör. 4 Online",
+     "Otomasyon": "tesi Mekatronik Mühendisliği Kontrol ve Otomasyon Sistemleri Arş.Gör. 4 Online SAY alanlarında yüks",
+     "Yazılım Mühendisliği": ", Elektrik-Elektronik Mühendisliği veya Yazılım Mühendisliği 26.02.021 Teknoloji Fakültesi Siber Güvenlik Mühe",
+     "Siber Güvenlik Mühendisliği": "endisliği 26.02.021 Teknoloji Fakültesi Siber Güvenlik Mühendisliği Siber Güvenlik Mühendisliği Arş.Gör. 4 Online SAY",
+     "Elektrik": "mezunu olmak. Bilgisayar Mühendisliği, Elektrik-Elektronikhttps://teknoloji.marmara.edu.tr/ veya",
+     "Dijital Oyun Tasarımı": "inde tezli yüksek lisans yapıyor olmak. Dijital Oyun Tasarımı, Elektrik Elektronik Mühendisliği, Bilgisayar Müh",
+     "İşletme Yönetimi": "etişim, Yönetim Bilişim Sistemleri veya İşletme Yönetimi ve Organizasyon alanların birinde Yüksek lisans y",
+     "Gastronomi ve Mutfak Sanatları": "ERNET ADRESİ Lisans ve Yüksek Lisansını Gastronomi ve Mutfak sanatları alanında tamamlamış olmak. 26.02.023 Uygulamalı B",
+     "Turizm İşletmeciliği": "Fakültesi Turizm ve Gastronomi Yönetimi Turizm İşletmeciliği Arş.Gör. 4 Online EA-SÖZ https://ubf.marmara.edu.",
+     "Almanca Öğretmenliği": "oktora yapıyor olmak. Lisans derecesini Almanca Öğretmenliği, Alman Dili ve Edebiyatı veya Almanca Mütercim ve",
+     "Alman Dili ve Edebiyatı": "Lisans derecesini Almanca Öğretmenliği, Alman Dili ve Edebiyatı veya Almanca Mütercim ve Tercümanlık bölümlerinde",
+     "Almanca Mütercim ve Tercümanlık": "etmenliği, Alman Dili ve Edebiyatı veya Almanca Mütercim ve Tercümanlık bölümlerinden birinden almış olmak. Alanında tezl",
+     "İngilizce Öğretmenliği": "bir puan almış olmak. Lisans derecesini İngilizce Öğretmenliği, İngiliz Dili ve Edebiyatı, İngiliz Dilbilimi, Am",
+     "İngiliz Dili ve Edebiyatı": "sans derecesini İngilizce Öğretmenliği, İngiliz Dili ve Edebiyatı, İngiliz Dilbilimi, Amerikan Kültürü ve Edebiyatı",
+     "Amerikan Kültürü ve Edebiyatı": "z Dili ve Edebiyatı, İngiliz Dilbilimi, Amerikan Kültürü ve Edebiyatı, İngilizce Mütercim ve Tercümanlık veya Çeviribil",
+     "İngilizce Mütercim ve Tercümanlık": "lbilimi, Amerikan Kültürü ve Edebiyatı, İngilizce Mütercim ve Tercümanlık veya Çeviribilim (İngilizce), Batı Dilleri ve Ede",
+     "Çeviribilim": "İngilizce Mütercim ve Tercümanlık veya Çeviribilim (İngilizce), Batı Dilleri ve Edebiyatı (İngilizce",
+     "İngilizce": "tercim ve Tercümanlık veya Çeviribilim (İngilizce), Batı Dilleri ve Edebiyatı (İngilizce) bölümleri",
+     "Batı Dilleri": "rcümanlık veya Çeviribilim (İngilizce), Batı Dilleri ve Edebiyatı (İngilizce) bölümlerinden birinden m",
+     "Sinema": "İletişim Fakültesi Radyo, Televizyon ve Sinema Bölümü lisans mezunu olmak. Radyo-TV Öğretim Göre",
+     "Radyo-Tv": "n ve Sinema Bölümü lisans mezunu olmak. Radyo-TV Öğretim Görevlisi programında tezli yüksek lisans",
+     "İktisat": "ne Birim) sahip olmak. Lisans eğitimini İktisat, yüksek lisans eğitimini Sosyoloji, doktora eğiti",
+     "Sosyoloji": "timini İktisat, yüksek lisans eğitimini Sosyoloji, doktora eğitimini Çalışma Öğretim Görevlisi Ekon"
+    },
+    "bk": [
+     "Eğitim",
+     "İletişim",
+     "İngilizce",
+     "Sosyal",
+     "Turizm",
+     "Yabancı Dil",
+     "Endüstri"
+    ],
+    "l": "ya alanında yayınlanmış akademik çalışması olmak. Psikoloji lisans mezunu olmak. Klinik Psikoloji alanında tezli yüksek lisans progra",
+    "y": [
+     35,
+     "doldurmamis",
+     0
+    ],
+    "o": [
+     "deneyim"
+    ]
+   }
   },
   {
    "tarih": "2026-12-31",
@@ -5834,11 +6171,31 @@
    "bas": "2026-12-31",
    "bit": "2027-01-14",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-75.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=e97KEASsFQiJAF595Y7vfpQZs%2bcqUBXih9JK7gEvSStVPYCra9aTjOEbSaRRdeLI8NHgMdTSm0%2bU2CsVOYzz5YJFbLJLvrMxl9WvdwT671SJAixj60hlcfXyVcqhya0%2f",
    "kontrol_edildi": false,
    "metin": "cefdeb2ed032",
-   "mk": "pdf"
+   "mk": "pdf",
+   "rgk": 1,
+   "sart": {
+    "v": 37,
+    "b": {
+     "Bilgisayar Bilimleri": "BAŞVURUDA ARANACAK ÖZEL ŞARTLAR ÜNVANI Bilgisayar Bilimleri, Bilgisayar Bilimleri Mühendisliği, Bilgisayar Mü",
+     "Bilgisayar Bilimleri Mühendisliği": "EL ŞARTLAR ÜNVANI Bilgisayar Bilimleri, Bilgisayar Bilimleri Mühendisliği, Bilgisayar Mühendisliği, Bilişim Sistemleri Mühe",
+     "Bilgisayar Mühendisliği": "eri, Bilgisayar Bilimleri Mühendisliği, Bilgisayar Mühendisliği, Bilişim Sistemleri Mühendisliği, Kontrol ve Bilg",
+     "Bilişim Sistemleri Mühendisliği": "Mühendisliği, Bilgisayar Mühendisliği, Bilişim Sistemleri Mühendisliği, Kontrol ve Bilgisayar Mühendisliği, Matematik ve",
+     "Kontrol ve Bilgisayar Mühendisliği": "sliği, Bilişim Sistemleri Mühendisliği, Kontrol ve Bilgisayar Mühendisliği, Matematik ve Bilgisayar Bilimleri, Yapay Zeka Mü",
+     "Matematik ve Bilgisayar Bilimleri": "ği, Kontrol ve Bilgisayar Mühendisliği, Matematik ve Bilgisayar Bilimleri, Yapay Zeka Mühendisliği, 1 KULA MESLEK YÜKSEKOKU",
+     "Yapay Zeka Mühendisliği": "iği, Matematik ve Bilgisayar Bilimleri, Yapay Zeka Mühendisliği, 1 KULA MESLEK YÜKSEKOKULU BİLİŞİM GÜVENLİĞİ TEKN",
+     "Bilişim Güvenliği Teknolojisi": "Mühendisliği, 1 KULA MESLEK YÜKSEKOKULU BİLİŞİM GÜVENLİĞİ TEKNOLOJİSİ ÖĞRETİM GÖREVLİSİ 6 2 Yapay Zeka ve Veri Mühendis",
+     "Yapay Zeka ve Veri Mühendisliği": "NLİĞİ TEKNOLOJİSİ ÖĞRETİM GÖREVLİSİ 6 2 Yapay Zeka ve Veri Mühendisliği veya Yazılım Mühendisliği programlarının birinden",
+     "Yazılım Mühendisliği": "2 Yapay Zeka ve Veri Mühendisliği veya Yazılım Mühendisliği programlarının birinden lisans mezunu olup, bu al"
+    },
+    "bk": [
+     "Yabancı Dil"
+    ],
+    "l": "t Çıktısı) (İlan Şartlarında Doktora Öğrencisi ya da Yüksek Lisans Mezunu Olmak Şartı Var İse Gönderilecektir) - Yüksek Lisans / Dokt"
+   }
   },
   {
    "tarih": "2026-12-31",
@@ -7318,15 +7675,16 @@
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-39.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=7YYPuE1ElsnfH7rQFcM19y2wtax8ISkloR402gS%2bY9EUNTUpFr%2fGDKSRpUcZShwRuTqLY1IVheBKVJHB2jm3WiTiIFFF7iLG0rVTQa%2b2NqcwyEnxdZPr8KnmcqYD%2fr63",
    "kontrol_edildi": false,
-   "metin": "8c559bb2c847",
-   "mk": "pdf",
+   "metin": "3490371ea990",
+   "mk": "ilan",
    "rgk": 1,
+   "ilan_no": "2345778",
    "sart": {
     "v": 37,
     "b": {
-     "Makine Mühendisliği": "/Cinsiyet Kpss Puan Türü 1-Fakültelerin Makine Mühendisliği Bölümünden mezun olmak. Lisans 2-2026 Kamu Person",
-     "Bilgisayar Programcılığı": "iş olmak. 1- Yükseköğretim kurumlarının Bilgisayar Programcılığı ön lisans programından mezun olmak. TK4 Tekniker",
-     "İnşaat Teknolojisi": "mamış olmak. 1-Ortaöğretim Kurumlarının İnşaat Teknolojisi Alanı ve Dallarından mezun olmak. 2-2026 Kamu Per"
+     "Makine Mühendisliği": "rkek) Lisans (KPSS P3) 1 1-Fakültelerin Makine Mühendisliği Bölümünden mezun olmak. 2-2026 Kamu Personeli Seç",
+     "Bilgisayar Programcılığı": "SS P93) 1 1- Yükseköğretim kurumlarının Bilgisayar Programcılığı ön lisans programından mezun olmak. 2- 2026 Kamu",
+     "İnşaat Teknolojisi": "(KPSS P94) 1 1-Ortaöğretim Kurumlarının İnşaat Teknolojisi Alanı ve Dallarından mezun olmak. 2-2026 Kamu Per"
     },
     "k": {
      "P3": [
@@ -7356,7 +7714,75 @@
     "o": [
      "deneyim"
     ],
-    "kk": 1
+    "kk": 1,
+    "kd": [
+     {
+      "ad": "Mühendis",
+      "n": 1,
+      "s": {
+       "b": {
+        "Makine Mühendisliği": "rkek) Lisans (KPSS P3) 1 1-Fakültelerin Makine Mühendisliği Bölümünden mezun olmak. 2-2026 Kamu Personeli Seç"
+       },
+       "k": {
+        "P3": [
+         60,
+         60
+        ]
+       },
+       "y": [
+        35,
+        "doldurmamis",
+        1
+       ],
+       "c": "erkek"
+      }
+     },
+     {
+      "ad": "Tekniker",
+      "n": 1,
+      "s": {
+       "b": {
+        "Bilgisayar Programcılığı": "SS P93) 1 1- Yükseköğretim kurumlarının Bilgisayar Programcılığı ön lisans programından mezun olmak. 2- 2026 Kamu"
+       },
+       "k": {
+        "P93": [
+         60,
+         60
+        ]
+       },
+       "y": [
+        35,
+        "doldurmamis",
+        1
+       ],
+       "o": [
+        "deneyim"
+       ],
+       "c": "erkek"
+      }
+     },
+     {
+      "ad": "Teknisyen",
+      "n": 1,
+      "s": {
+       "b": {
+        "İnşaat Teknolojisi": "(KPSS P94) 1 1-Ortaöğretim Kurumlarının İnşaat Teknolojisi Alanı ve Dallarından mezun olmak. 2-2026 Kamu Per"
+       },
+       "k": {
+        "P94": [
+         60,
+         60
+        ]
+       },
+       "y": [
+        35,
+        "doldurmamis",
+        1
+       ],
+       "c": "erkek"
+      }
+     }
+    ]
    }
   },
   {
@@ -7652,11 +8078,40 @@
    "bas": "2026-12-31",
    "bit": "2027-01-15",
    "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-43.pdf",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Y0CJYpb8LUbvn%2fyRLywBSuEf2JNDjK3WTJYQqmWcPPg8diMXKSLPvWMRHAG16VOokCvSQDvWoc451J0tx%2f98ZOee%2fst10r2STq1RP%2fTOsp7WqqKB1qn1hsCCjOEglZLx",
    "kontrol_edildi": false,
    "metin": "275584df8190",
-   "mk": "pdf"
+   "mk": "rg",
+   "rgk": 1,
+   "sart": {
+    "v": 37,
+    "b": {
+     "Fransız Dili ve Edebiyatı": "Sİ ALES PUAN TÜRÜ BAŞVURU YERİ AÇIKLAMA Fransız Dili ve Edebiyatı Araştırma Görevlisi 1 6 SÖZ Fen Edebiyat Fakültes",
+     "Fransızca Mütercim ve Tercümanlık": "si Dekanlığı Fransız Dili ve Edebiyatı, Fransızca Mütercim ve Tercümanlık, Fransız Dili Eğitimi Lisans Programlarından mezu",
+     "Çeviribilim": "atı, Fransızca Mütercim ve Tercümanlık, Çeviribilim alanlarında tezli yüksek lisans veya doktora prog",
+     "Uluslararası İlişkiler": "ra programına kayıtlı olmak. REKTÖRLÜK (ULUSLARARASI İLİŞKİLER OFİSİ KOORDİNATÖRLÜĞÜNDE GÖREVLENDİRİLMEK ÜZERE)",
+     "Fransız Dili": "ÖZ Yabancı Diller Yüksekokulu Müdürlüğü Fransız Dili, Fransız Dili ve Edebiyatı, Fransız Dili ve Kültü",
+     "Fransız Dili ve Kültürü": "ransız Dili, Fransız Dili ve Edebiyatı, Fransız Dili ve Kültürü, Fransızca Öğretmenliği veya Fransızca Mütercim T",
+     "Fransızca Öğretmenliği": "ve Edebiyatı, Fransız Dili ve Kültürü, Fransızca Öğretmenliği veya Fransızca Mütercim Tercümanlık Bölümü lisans",
+     "Mütercim Tercümanlık": ", Fransızca Öğretmenliği veya Fransızca Mütercim Tercümanlık Bölümü lisans mezunu olmak ve Fransız Dili, Frans",
+     "Resim": "ak. 31.12.2026 “PERŞEMBE” MWAMIK 13520 “RESİM” “ÇEŞİTLİ İLANLAR” 1 FEN EDEBİYAT FAKÜLTESİ VE RE"
+    },
+    "bk": [
+     "Fotoğraf",
+     "İngilizce",
+     "Yabancı Dil"
+    ],
+    "l": "zca Öğretmenliği veya Fransızca Mütercim Tercümanlık Bölümü lisans mezunu olmak ve Fransız Dili, Fransız Dili ve Edebiyatı, Fransız D",
+    "y": [
+     35,
+     "doldurmamis",
+     0
+    ],
+    "o": [
+     "deneyim"
+    ]
+   }
   },
   {
    "tarih": "2026-12-31",
@@ -7818,7 +8273,43 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=qPhpIkHGqne2i6gnawxhEmF%2f78%2bKCW1ZFT4RFDKejLo69gDCO20slcMECNqBV9Hzq2xu1nkpt4QqsvFIQiYe7y4Z0dBPh6knnRmoTbkzefkAIQQNE6HipQ5tyYCvrkj5",
    "kontrol_edildi": false,
    "metin": "a7d2a251ebeb",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 37,
+    "b": {
+     "Harita Mühendisliği": "ans düzeyinde eğitim veren fakültelerin harita mühendisliği, jeodezi ve fotogrametri mühendisliği, geomatik 1",
+     "Jeodezi ve Fotogrametri Mühendisliği": "veren fakültelerin harita mühendisliği, jeodezi ve fotogrametri mühendisliği, geomatik 1 Mühendis TH 8 1 Kadın/Erkek P3 65 müh",
+     "Mimarlık": "ans düzeyinde eğitim veren fakültelerin mimarlık 2 Mimar TH 8 1 programından mezun olmak. Kadın/Er"
+    },
+    "k": {
+     "P3": [
+      65,
+      65
+     ]
+    },
+    "bk": [
+     "Eğitim",
+     "İnsan Kaynakları",
+     "İletişim"
+    ],
+    "ek": {
+     "bHarita Mühendisliği": [
+      "ehliyet"
+     ],
+     "bJeodezi ve Fotogrametri Mühendisliği": [
+      "ehliyet"
+     ],
+     "bMimarlık": [
+      "ehliyet"
+     ]
+    },
+    "e": [
+     "b"
+    ],
+    "o": [
+     "ehliyet"
+    ]
+   }
   },
   {
    "tarih": "2026-12-31",
@@ -19912,14 +20403,38 @@
    "kontrol_edildi": false,
    "metin": "90c7fa4b5cb3",
    "ilan_no": "2338452",
-   "mk": "ilan",
+   "mk": "rg",
    "rgk": 1,
    "baslik": "10 Stajyer Kontrolör Alacak",
    "bas": "2027-03-22",
    "bit": "2027-03-26",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2bFFPY7roCU27eUU8wOQLH7pxylkBEr%2fUM9ZlklHACUbx0RUoLZ50PIPMKbwf1sw%2bhFzJu5zFFmP1N9pbVZp8K1e9MNCnsygoZUaa73%2bxigkGskL4KKC8rE7OmbCxhjr%2f",
    "ozel_baslik": true,
-   "goruldu": true
+   "goruldu": true,
+   "sart": {
+    "v": 37,
+    "b": {
+     "Hukuk": "En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve",
+     "İktisat": "eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerin",
+     "İşletme": "veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden veya"
+    },
+    "k": {
+     "P9": [
+      70,
+      70
+     ]
+    },
+    "bk": [
+     "Personel",
+     "Fotoğraf"
+    ],
+    "f": "ı taşımak, 2- En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden veya bunlara denkliği yetkili makamlarca kabul edilen yurt içi ve yurt",
+    "dg": [
+     "1992-01-02",
+     "9999-12-31"
+    ],
+    "kk": 1
+   }
   },
   {
    "tarih": "2026-12-25",
@@ -31731,7 +32246,44 @@
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=XxPda2vLjxDBxgqQLlAQbd0OrbWzOs2NcNjX09qsIY%2fXBMyH1IDoj3fHT%2bB%2fvrU7dwesNt4vZKWIVCJUfEeRpRCrDpY3pU10KFT5hZY6wg0lxFHRzH%2bhQ2g4GyAE9PIm",
    "kontrol_edildi": false,
    "metin": "d45766997028",
-   "mk": "pdf"
+   "mk": "pdf",
+   "sart": {
+    "v": 37,
+    "b": {
+     "Siyaset Bilimi ve Uluslararası İlişkiler": "ans düzeyinde eğitim veren fakültelerin siyaset bilimi ve uluslararası ilişkiler, kamu yönetimi, 1 Memur GİH 9 2 Kadın/Erkek P3 60",
+     "Kamu Yönetimi": "yaset bilimi ve uluslararası ilişkiler, kamu yönetimi, 1 Memur GİH 9 2 Kadın/Erkek P3 60 uluslararası i",
+     "Uluslararası İlişkiler": "timi, 1 Memur GİH 9 2 Kadın/Erkek P3 60 uluslararası ilişkiler bölümlerinden mezun olmak. En az (B) sınıfı sürüc"
+    },
+    "k": {
+     "P3": [
+      60,
+      60
+     ]
+    },
+    "bk": [
+     "Eğitim",
+     "Fotoğraf",
+     "İnsan Kaynakları",
+     "İletişim"
+    ],
+    "ek": {
+     "bSiyaset Bilimi ve Uluslararası İlişkiler": [
+      "ehliyet"
+     ],
+     "bKamu Yönetimi": [
+      "ehliyet"
+     ],
+     "bUluslararası İlişkiler": [
+      "ehliyet"
+     ]
+    },
+    "e": [
+     "b"
+    ],
+    "o": [
+     "ehliyet"
+    ]
+   }
   }
  ]
 }
