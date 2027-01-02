@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-02T05:56Z",
+ "guncelleme": "2027-01-02T09:01Z",
  "hatalar": [],
  "gizli": [
   "2307838",
@@ -21,6 +21,36 @@
  "duyurular": [
   {
    "tarih": "2027-01-02",
+   "goruldu": true,
+   "kaynak": "ilan.gov.tr",
+   "tur": "personel",
+   "kurum": "İnönü Üniversitesi Rektörlüğü",
+   "baslik": "İnönü Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
+   "ozel_baslik": true,
+   "ozet": "",
+   "url": "https://www.ilan.gov.tr/ilan/2345704/ilan",
+   "ilan_no": "2345704",
+   "kontrol_edildi": false,
+   "metin": "eed8aad4d66c",
+   "mk": "ilan"
+  },
+  {
+   "tarih": "2027-01-02",
+   "goruldu": true,
+   "kaynak": "ilan.gov.tr",
+   "tur": "personel",
+   "kurum": "Trabzon Üniversitesi Rektörlüğü",
+   "baslik": "Trabzon Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "ozel_baslik": true,
+   "ozet": "",
+   "url": "https://www.ilan.gov.tr/ilan/2345952/ilan",
+   "ilan_no": "2345952",
+   "kontrol_edildi": false,
+   "metin": "49af5a0b4dc6",
+   "mk": "ilan"
+  },
+  {
+   "tarih": "2027-01-02",
    "kaynak": "Resmî Gazete",
    "tur": "akademik",
    "kurum": "Mardin Artuklu Üniversitesi Rektörlüğü",
@@ -34,6 +64,36 @@
     "m": 1,
     "duz": 1
    }
+  },
+  {
+   "tarih": "2027-01-02",
+   "goruldu": true,
+   "kaynak": "ilan.gov.tr",
+   "tur": "personel",
+   "kurum": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi Rektörlüğü",
+   "baslik": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
+   "ozel_baslik": true,
+   "ozet": "",
+   "url": "https://www.ilan.gov.tr/ilan/2345778/ilan",
+   "ilan_no": "2345778",
+   "kontrol_edildi": false,
+   "metin": "3490371ea990",
+   "mk": "ilan"
+  },
+  {
+   "tarih": "2027-01-02",
+   "goruldu": true,
+   "kaynak": "ilan.gov.tr",
+   "tur": "personel",
+   "kurum": "Adalet Bakanlığı",
+   "baslik": "Adalet Bakanlığı Muhtelif Kadrolara İlişkin Yazılı Yarışma Sınavı ve Mülakat Yapılacaktır",
+   "ozel_baslik": true,
+   "ozet": "",
+   "url": "https://www.ilan.gov.tr/ilan/2346039/ilan",
+   "ilan_no": "2346039",
+   "kontrol_edildi": false,
+   "metin": "75a8e3095718",
+   "mk": "ilan"
   },
   {
    "tarih": "2026-12-31",
@@ -581,6 +641,22 @@
      }
     ]
    }
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "İzmir Demokrasi Üniversitesi",
+   "baslik": "1 Araştırma Görevlisi Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-31",
+   "bit": "2027-01-14",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=o4bvNLPuKvC7XWYMbkdjDz1KPM2YeZRELYkrRtXCrocGMGc%2bPemj7RHxaJiyuSYGj%2bqb9A6VtLcc6DJQtecSDtv8II8DKYKpcKshSHTG15ghRa%2f4YevObA2HzgEjWZRJ",
+   "kontrol_edildi": false,
+   "metin": "5d964ab29943",
+   "mk": "pdf"
   },
   {
    "tarih": "2026-12-31",
@@ -1248,6 +1324,38 @@
      "deneyim"
     ]
    }
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "İnönü Üniversitesi",
+   "baslik": "1 Öğretim Elemanı Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-31",
+   "bit": "2027-01-14",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=oMUEvsdDWtWaCAbsEcC%2bA56reRP%2ffnOQ5jGFY4riSkg1e%2bENbZiauwarFv69WTcwda2b14hhgb929udF9ncBs6N5dEy6kWXjitLzVYDcB4V8RczxYwmjB%2ber9Xfy3kqx",
+   "kontrol_edildi": false,
+   "metin": "a4a985b8e83f",
+   "mk": "pdf"
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "İnönü Üniversitesi",
+   "baslik": "1 Öğretim Üyesi Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-31",
+   "bit": "2027-01-14",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=cVWiipBCcptvRYsdHjL1WA%2fR44CgZ%2fqj2HKu%2bKHM7HHe%2budAzr1S10fJFh9KCumhX7DrGLf%2bH2SK5GSX%2b1Ktj5%2f4rHb%2bUjBjKfClGSyFFZ9e2z%2be%2fBR10xl2HWzy4ULm",
+   "kontrol_edildi": false,
+   "metin": "959f4e9f1139",
+   "mk": "pdf"
   },
   {
    "tarih": "2026-12-31",
@@ -1970,76 +2078,7 @@
    "bit": "2027-02-16",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nITNBJNUWG4pQtcK6DxW2hfMwSjCpc40Jap9Xkh%2b0uIR%2bICkH9ze0v%2fhqaPjLJzSu%2fD1s7DBK8FJUHgsSLsEHtTPFIpCxzLUvDVjvHuoJ1kfaznxExW0uyRl9BgCLNC7",
    "metin": "739db5a1d056",
-   "mk": "pdf",
-   "sart": {
-    "v": 37,
-    "b": {
-     "Kamu Yönetimi": "En az dört yıllık lisans eğitimi veren kamu yönetimi veya P29, P30, siyaset bilimi ve kamu yönetimi pr",
-     "Siyaset Bilimi ve Kamu Yönetimi": "timi veren kamu yönetimi veya P29, P30, siyaset bilimi ve kamu yönetimi programlarından veya A-2 P31, P32, bunlara denkli",
-     "Ekonomi": "En az dört yıllık lisans eğitimi veren ekonomi, iktisat veya P16, P17, maliye programlarından ve",
-     "İktisat": "rt yıllık lisans eğitimi veren ekonomi, iktisat veya P16, P17, maliye programlarından veya bunlar",
-     "Maliye": "i veren ekonomi, iktisat veya P16, P17, maliye programlarından veya bunlara denkliği/eşdeğerliği"
-    },
-    "k": {
-     "P4": [
-      80,
-      80
-     ],
-     "P29": [
-      80,
-      80
-     ],
-     "P30": [
-      80,
-      80
-     ],
-     "P31": [
-      80,
-      80
-     ],
-     "P32": [
-      80,
-      80
-     ],
-     "P33": [
-      80,
-      80
-     ],
-     "P16": [
-      80,
-      80
-     ],
-     "P17": [
-      80,
-      80
-     ],
-     "P18": [
-      80,
-      80
-     ],
-     "P21": [
-      80,
-      80
-     ],
-     "P22": [
-      80,
-      80
-     ],
-     "P23": [
-      80,
-      80
-     ]
-    },
-    "bk": [
-     "Bilgisayar"
-    ],
-    "y": [
-     35,
-     "doldurmamis",
-     1
-    ],
-    "kk": 1
-   }
+   "mk": "ilan"
   },
   {
    "tarih": "2026-12-31",
@@ -2389,6 +2428,22 @@
      "deneyim"
     ]
    }
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Yalova Üniversitesi",
+   "baslik": "1 Düzeltme İlanı",
+   "ozel_baslik": true,
+   "bas": "2026-12-31",
+   "bit": "2027-01-25",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=GGaybeYbYBJgxaG9fkvRplHyYmu0FHN9HBf2%2bV%2frnLx6h5YwVUGtKkYCiwNI5bnj6dVoKKRhNSaafDwxSzAL23sYrnPrB6NQSP8t7yWgAh6Al9Z9dnlFtUHrQTzX12Od",
+   "kontrol_edildi": false,
+   "metin": "a903b61bf6c8",
+   "mk": "pdf"
   },
   {
    "tarih": "2026-12-31",
@@ -5527,6 +5582,38 @@
    "tarih": "2026-12-31",
    "kaynak": "kamuilan (SBB)",
    "tur": "akademik",
+   "kurum": "Marmara Üniversitesi",
+   "baslik": "133 Öğretim Üyesi Alacak",
+   "ozel_baslik": true,
+   "bas": "2027-01-06",
+   "bit": "2027-01-20",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=i4CK7NCQrSTJb6x1pJ1CLjvnreSUvj%2fxduVSKkEA6OIUSBN%2fGfyhmeDthfJzfWuuPISQFAX9vRJFcTHVeCmdqW1ORhjaBBLiQ7JICWMCxRi2ycoRFOGtHuP7i8C2CCGn",
+   "kontrol_edildi": false,
+   "metin": "7a87b3937fd0",
+   "mk": "pdf"
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Marmara Üniversitesi",
+   "baslik": "17 Öğretim Elemanı Alacak",
+   "ozel_baslik": true,
+   "bas": "2027-01-06",
+   "bit": "2027-01-20",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=E7kd8ygXsHodLjRl0b7XxNZWn7fhwj2e7KsjaOkTCxNgD1yWrbkoKPXqbBf%2fecJyoi9CiPRdIvpxMVrhrRFgLUkRSamAll82qMBky%2fuaqYDCQAm6yCpImJZSzDwdziIr",
+   "kontrol_edildi": false,
+   "metin": "5c2b97f886d5",
+   "mk": "pdf"
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
    "kurum": "Mardin Artuklu Üniversitesi",
    "baslik": "5 Öğretim Elemanı Alacak (Arş. Gör. Öğr. Gör.)",
    "ozel_baslik": true,
@@ -5736,6 +5823,22 @@
      "deneyim"
     ]
    }
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
+   "kurum": "Manisa Celal Bayar Üniversitesi",
+   "baslik": "3 Öğretim Elemanı Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-31",
+   "bit": "2027-01-14",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=e97KEASsFQiJAF595Y7vfpQZs%2bcqUBXih9JK7gEvSStVPYCra9aTjOEbSaRRdeLI8NHgMdTSm0%2bU2CsVOYzz5YJFbLJLvrMxl9WvdwT671SJAixj60hlcfXyVcqhya0%2f",
+   "kontrol_edildi": false,
+   "metin": "cefdeb2ed032",
+   "mk": "pdf"
   },
   {
    "tarih": "2026-12-31",
@@ -7543,6 +7646,22 @@
    "tarih": "2026-12-31",
    "kaynak": "kamuilan (SBB)",
    "tur": "akademik",
+   "kurum": "Galatasaray Üniversitesi",
+   "baslik": "2 Öğretim Görevlisi ve 1 Araştırma Görevlisi Alacak",
+   "ozel_baslik": true,
+   "bas": "2026-12-31",
+   "bit": "2027-01-15",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Y0CJYpb8LUbvn%2fyRLywBSuEf2JNDjK3WTJYQqmWcPPg8diMXKSLPvWMRHAG16VOokCvSQDvWoc451J0tx%2f98ZOee%2fst10r2STq1RP%2fTOsp7WqqKB1qn1hsCCjOEglZLx",
+   "kontrol_edildi": false,
+   "metin": "275584df8190",
+   "mk": "pdf"
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "akademik",
    "kurum": "Eskişehir Teknik Üniversitesi",
    "baslik": "3 Adet Öğretim Üyesi Alımı",
    "ozel_baslik": true,
@@ -7684,6 +7803,22 @@
      "dil"
     ]
    }
+  },
+  {
+   "tarih": "2026-12-31",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Ermenek Belediye Başkanlığı",
+   "baslik": "1 Mimar, 1 Mühendis Alınacaktır.",
+   "ozel_baslik": true,
+   "bas": "2027-02-15",
+   "bit": "2027-02-19",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=qPhpIkHGqne2i6gnawxhEmF%2f78%2bKCW1ZFT4RFDKejLo69gDCO20slcMECNqBV9Hzq2xu1nkpt4QqsvFIQiYe7y4Z0dBPh6knnRmoTbkzefkAIQQNE6HipQ5tyYCvrkj5",
+   "kontrol_edildi": false,
+   "metin": "a7d2a251ebeb",
+   "mk": "pdf"
   },
   {
    "tarih": "2026-12-31",
@@ -19777,38 +19912,14 @@
    "kontrol_edildi": false,
    "metin": "90c7fa4b5cb3",
    "ilan_no": "2338452",
-   "mk": "rg",
+   "mk": "ilan",
    "rgk": 1,
    "baslik": "10 Stajyer Kontrolör Alacak",
    "bas": "2027-03-22",
    "bit": "2027-03-26",
    "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2bFFPY7roCU27eUU8wOQLH7pxylkBEr%2fUM9ZlklHACUbx0RUoLZ50PIPMKbwf1sw%2bhFzJu5zFFmP1N9pbVZp8K1e9MNCnsygoZUaa73%2bxigkGskL4KKC8rE7OmbCxhjr%2f",
    "ozel_baslik": true,
-   "goruldu": true,
-   "sart": {
-    "v": 37,
-    "b": {
-     "Hukuk": "En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve",
-     "İktisat": "eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerin",
-     "İşletme": "veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden veya"
-    },
-    "k": {
-     "P9": [
-      70,
-      70
-     ]
-    },
-    "bk": [
-     "Personel",
-     "Fotoğraf"
-    ],
-    "f": "ı taşımak, 2- En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden veya bunlara denkliği yetkili makamlarca kabul edilen yurt içi ve yurt",
-    "dg": [
-     "1992-01-02",
-     "9999-12-31"
-    ],
-    "kk": 1
-   }
+   "goruldu": true
   },
   {
    "tarih": "2026-12-25",
@@ -31605,6 +31716,22 @@
     ],
     "kk": 1
    }
+  },
+  {
+   "tarih": "2026-11-30",
+   "kaynak": "kamuilan (SBB)",
+   "tur": "personel",
+   "kurum": "Çeşme Belediye Başkanlığı",
+   "baslik": "2 Memur Alacak",
+   "ozel_baslik": true,
+   "bas": "2027-02-15",
+   "bit": "2027-02-17",
+   "ozet": "",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=XxPda2vLjxDBxgqQLlAQbd0OrbWzOs2NcNjX09qsIY%2fXBMyH1IDoj3fHT%2bB%2fvrU7dwesNt4vZKWIVCJUfEeRpRCrDpY3pU10KFT5hZY6wg0lxFHRzH%2bhQ2g4GyAE9PIm",
+   "kontrol_edildi": false,
+   "metin": "d45766997028",
+   "mk": "pdf"
   }
  ]
 }
