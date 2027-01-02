@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-01T14:57Z",
+ "guncelleme": "2027-01-02T05:56Z",
  "hatalar": [],
  "gizli": [
   "2307838",
@@ -19,6 +19,22 @@
   "kisi": 29061
  },
  "duyurular": [
+  {
+   "tarih": "2027-01-02",
+   "kaynak": "Resmî Gazete",
+   "tur": "akademik",
+   "kurum": "Mardin Artuklu Üniversitesi Rektörlüğü",
+   "baslik": "Akademik personel ilanı",
+   "ozet": "Mardin Artuklu Üniversitesi Rektörlüğünden: DÜZELTME İLANI 31.12.2026 tarih ve 33477 sayılı Resmî Gazete’de aslına uygun olarak yayımlanan Öğretim Üyesi ve Öğretim Elemanı alım ilanında belirtilen açıklama metni aşağıdaki şekliyle düzeltilmiştir. ÖĞRETİM ELEMANI İLAN EDİLEN KADROYA AİT ARANAN NİTELİ",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270102-4-1.pdf",
+   "metin": "ff2fd0d4e484",
+   "kontrol_edildi": false,
+   "sart": {
+    "v": 37,
+    "m": 1,
+    "duz": 1
+   }
+  },
   {
    "tarih": "2026-12-31",
    "kaynak": "kamuilan (SBB)",
@@ -31588,53 +31604,6 @@
      "dil"
     ],
     "kk": 1
-   }
-  },
-  {
-   "tarih": "2026-11-17",
-   "kaynak": "kamuilan (SBB)",
-   "tur": "personel",
-   "kurum": "Mudurnu Belediye Başkanlığı",
-   "baslik": "1 Sözleşmeli Personel Alacak",
-   "ozel_baslik": true,
-   "bas": "2026-12-14",
-   "bit": "2026-12-25",
-   "ozet": "",
-   "url": "https://kamuilan.sbb.gov.tr/",
-   "kontrol_edildi": false,
-   "pdf": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=0ehholofKlzhHZwoRVllDjFKhuAmkdDSnAoc0gUXLyyax8dslPM7sUvcVQZadIxkbJ1lS%2f6wyoVORPsPyJ%2ff57qgG9O4p1tzEaBLZfhlJh8CEhLZpg0isiyJhWsnUwcd",
-   "metin": "c24a1d57c8f6",
-   "sart": {
-    "v": 37,
-    "b": {
-     "Harita Mühendisliği": "ans düzeyinde eğitim veren fakültelerin harita mühendisliği, jeodezi En az ve fotogrametri Kadın/ 75 1 Mühend",
-     "Jeodezi": "veren fakültelerin harita mühendisliği, jeodezi En az ve fotogrametri Kadın/ 75 1 Mühendis TH 5 1"
-    },
-    "k": {
-     "P3": [
-      0,
-      0
-     ]
-    },
-    "bk": [
-     "Personel",
-     "Eğitim",
-     "Fotoğraf"
-    ],
-    "ek": {
-     "bHarita Mühendisliği": [
-      "ehliyet"
-     ],
-     "bJeodezi": [
-      "ehliyet"
-     ]
-    },
-    "e": [
-     "b"
-    ],
-    "o": [
-     "ehliyet"
-    ]
    }
   }
  ]
